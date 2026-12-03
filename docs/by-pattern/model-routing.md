@@ -13,19 +13,19 @@ Every catalogued example of this decision — 43 of them, official first, then r
   <sub>`Official docs` · `Py` · `choice`</sub>
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)** — Three independently installable Claude Code plugins — guardrails, model router and skill suggestion — each with its own hooks and tests.
-  <sub>`Plugin` · ★34,196 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★34,730 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[@langchain/typesafe](https://github.com/langchain-ai/langchainjs)** — The JavaScript counterpart of the LangChain integration, with the same classifier and middleware shapes.
-  <sub>`Integration` · ★18,366 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★18,379 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)** — Nine agent skills plus a CLI covering model routing, memory filtering, turn retention, one-of-many skill selection and next-action choice.
-  <sub>`Plugin` · ★1,366 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★1,376 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[jev-review](https://github.com/devagrawal09/jev-review)** — Pre-screens code review with Jev to surface high-risk changes for a more expensive model or a person, with a local dashboard.
-  <sub>`Project` · ★708 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★709 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[jevrouter](https://github.com/BillionsBobby/JevRouter)** — A router for models, tools and subagents.
-  <sub>`Project` · ★473 · billionsbobby · `TS`</sub>
+  <sub>`Project` · ★475 · billionsbobby · `TS`</sub>
 
 - **[Astra-Ares](https://github.com/miuuyy/Astra-Ares)** — Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.
   <sub>`Plugin` · ★316 · miuuyy · `JS`</sub>
@@ -34,13 +34,13 @@ Every catalogued example of this decision — 43 of them, official first, then r
   <sub>`Plugin` · ★275 · `JS` · `choice` · `score` · ⚠ `archived`</sub>
 
 - **[jev-eval-agent](https://github.com/vinilana/jev-eval-agent)** — An agent that routes evaluation work through typed decisions.
-  <sub>`Project` · ★111 · vinilana · `TS` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★110 · vinilana · `TS` · ⚠ `no licence`</sub>
 
 - **[jev-use](https://github.com/shitianfang/jev-use)** — An agent plugin that hands steps needing no text output to Jev instead of the main model.
   <sub>`Plugin` · ★86 · shitianfang · `JS`</sub>
 
 - **[stuntd](https://github.com/bladedevoff/stuntd)** — Local proxy that learns your app's typed LLM decisions and answers them with a Laya head. Jev and OpenAI compatible.
-  <sub>`Project` · ★76 · bladedevoff · `Py`</sub>
+  <sub>`Project` · ★77 · bladedevoff · `Py`</sub>
 
 - **[jevonian](https://github.com/xinyao27/jevonian)** — A local endpoint between a coding agent and its providers that routes each turn to the most cost-effective capable model, manages quota and cache, and logs every routing decision to a local ledger.
   <sub>`Project` · ★30 · xinyao27 · `TS`</sub>
@@ -57,17 +57,17 @@ Every catalogued example of this decision — 43 of them, official first, then r
 - **[jev-router](https://github.com/prismhq/jev-router)** — Open-source LLM router that uses TypeSafe's Jev to pick a model, on top of LiteLLM
   <sub>`Project` · ★15 · prismhq · `Py`</sub>
 
+- **[Codex Jev Router](https://github.com/suenot/codex-jev-router)** — Uses Jev Choice and Noul judgments on short task summaries to select a Codex subagent model and reasoning effort with a Sol fallback.
+  <sub>`Project` · ★13 · suenot · `JS` · `choice` · `noul` · ⚠ `AI-written`</sub>
+
 - **[jev-router](https://github.com/rajdhakad9826/jev-router)** — LLM router that picks the cheapest model capable of handling a query, using TypeSafe's Jev for fast classification instead of an LLM call.
   <sub>`Project` · ★13 · rajdhakad9826 · `TS`</sub>
 
-- **[Codex Jev Router](https://github.com/suenot/codex-jev-router)** — Uses Jev Choice and Noul judgments on short task summaries to select a Codex subagent model and reasoning effort with a Sol fallback.
-  <sub>`Project` · ★12 · suenot · `JS` · `choice` · `noul` · ⚠ `AI-written`</sub>
+- **[jev-auto-router](https://github.com/miniLV/Jev-Auto-Router)** — Jev Auto Router (Jev Router): experimental per-call GPT model routing for Codex via TypeSafe Jev and a local Responses proxy, with independent task verification.
+  <sub>`Plugin` · ★11 · minilv · `TS`</sub>
 
 - **[pi-jev](https://github.com/iefnaf/pi-jev)** — Pi extension suite powered by Jev: selective context compaction and model routing
   <sub>`Plugin` · ★11 · iefnaf · `TS`</sub>
-
-- **[jev-auto-router](https://github.com/miniLV/Jev-Auto-Router)** — Jev Auto Router (Jev Router): experimental per-call GPT model routing for Codex via TypeSafe Jev and a local Responses proxy, with independent task verification.
-  <sub>`Plugin` · ★10 · minilv · `TS`</sub>
 
 - **[slo-router](https://github.com/zeeshan8281/slo-router)** — SLO-aware LLM inference router with Jev decisions, live queue metrics, counterfactual evaluation, and reproducible latency/cost benchmarks
   <sub>`Project` · ★10 · zeeshan8281 · `Py` · ⚠ `no licence`</sub>
@@ -84,6 +84,9 @@ Every catalogued example of this decision — 43 of them, official first, then r
 - **[jev-codex-pilot](https://github.com/Charlyhno-eng/jev-codex-pilot)** — Smart Codex overlay with JEV model routing, context optimization & Kanban automation. Reduce tokens, keep control
   <sub>`Plugin` · ★6 · charlyhno-eng · `TS` · `choice` · `score` · `noul`</sub>
 
+- **[jev-harness-router](https://github.com/JoacoMarc/jev-harness-router)** — Per-turn router for agent harnesses: one 350ms Jev call picks the model tier, effort, tools and skill, behind a hard deadline with a regex fallback. Claude Agent SDK adapter included.
+  <sub>`SDK` · ★5 · joacomarc · `TS`</sub>
+
 - **[jev-smart-router](https://github.com/rmosleydb/jev-smart-router)** — JEV Smart Router — a Databricks App that uses TypeSafe JEV to pick which model answers each message, then runs inference on the chosen Databricks Foundation Model API endpoint.
   <sub>`Project` · ★5 · rmosleydb · `Py`</sub>
 
@@ -92,9 +95,6 @@ Every catalogued example of this decision — 43 of them, official first, then r
 
 - **[jev-gate](https://github.com/MongLong0214/jev-gate)** — Not every coding task needs your best model. Experimental Jev-powered model routing for Claude Code — V3 prototype runs today, V4 routes at the task boundary.
   <sub>`Plugin` · ★4 · monglong0214 · `TS`</sub>
-
-- **[jev-harness-router](https://github.com/JoacoMarc/jev-harness-router)** — Per-turn router for agent harnesses: one 350ms Jev call picks the model tier, effort, tools and skill, behind a hard deadline with a regex fallback. Claude Agent SDK adapter included.
-  <sub>`SDK` · ★4 · joacomarc · `TS`</sub>
 
 - **[jev-model-router](https://github.com/Mandrilsquad1441/jev-model-router)** — Pick the best AI model and reasoning effort for any task in ~1s. Plugin for Claude Code, Claude Desktop and Codex, powered by TypeSafe's Jev decision model and live OpenRouter pricing. Balance intelligence, speed and cost, or choose your priority.
   <sub>`Plugin` · ★4 · mandrilsquad1441 · `TS`</sub>

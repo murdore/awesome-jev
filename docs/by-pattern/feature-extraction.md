@@ -10,13 +10,13 @@ Every catalogued example of this decision — 8 of them, official first, then ro
   <sub>`Official docs` · `Py`</sub>
 
 - **[nimble](https://github.com/bespokelabsai/nimble)** — Local typed decisions, contrastive data curation, and model evaluation.
-  <sub>`Project` · ★2,327 · bespokelabsai · `Py` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★2,332 · bespokelabsai · `Py` · ⚠ `no licence`</sub>
 
 - **[jev-align](https://github.com/sutro-sh/jev-align)** — Builds calibrated decision functions from human feedback.
-  <sub>`Project` · ★323 · sutro-sh · `Py`</sub>
+  <sub>`Project` · ★324 · sutro-sh · `Py`</sub>
 
 - **[Prism](https://github.com/irfndi/prism-liquidity-agent)** — Does not place orders. It judges market conditions such as toxic flow and mean reversion, and hands the assessment to the existing strategy.
-  <sub>`Project` · ★135 · `TS` · `choice` · `score`</sub>
+  <sub>`Project` · ★136 · `TS` · `choice` · `score`</sub>
 
 - **[jev-curate](https://github.com/AkashPriyadarshii/jev-curate)** — Curates training data: JSONL and Parquet rows are judged on quality, relevance and risk before deciding what reaches downstream training.
   <sub>`Project` · ★116 · `Rs` · `score` · `noul`</sub>

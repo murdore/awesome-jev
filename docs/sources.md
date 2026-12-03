@@ -77,10 +77,10 @@ Declared licences across the catalog's linked repositories:
 <!-- licences:start -->
 | Licence | Repositories |
 | --- | --- |
-| MIT | 745 |
+| MIT | 746 |
 | None declared | 192 |
-| Apache-2.0 | 130 |
-| NOASSERTION (non-standard terms) | 48 |
+| Apache-2.0 | 131 |
+| NOASSERTION (non-standard terms) | 46 |
 | AGPL-3.0 | 7 |
 | GPL-3.0 | 6 |
 | BSD-3-Clause | 2 |
