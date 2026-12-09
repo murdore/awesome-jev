@@ -13,25 +13,25 @@ _在输出到达用户前，按评分标准检查模型产出。_
   <sub>`官方文档` · `Py` · `noul` · `score`</sub>
 
 - **[latitude-llm](https://github.com/latitude-dev/latitude-llm)** — 面向 AI 智能体的开源可观测性：定位智能体在哪里失败。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★4,765 · latitude-dev · `TS`</sub>
+  <sub>`开源项目` · ★4,768 · latitude-dev · `TS`</sub>
 
 - **[reticle](https://github.com/reticlehq/reticle)** — AI 智能体能生成代码，却仍难以理解自己构建的东西。Reticle 用 TypeSafe Jev 路由验证流程，并由 Jev 驱动对页面的探索。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★1,342 · reticlehq · `TS`</sub>
+  <sub>`开源项目` · ★1,352 · reticlehq · `TS`</sub>
 
 - **[atomic](https://github.com/bastani-inc/atomic)** — 可验证的编程智能体运行时：用自然语言定义智能体的流程。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★888 · bastani-inc · `TS`</sub>
+  <sub>`开源项目` · ★891 · bastani-inc · `TS`</sub>
 
 - **[JevRev](https://github.com/Alex314618-create/JevRev)** — LLM 身边的决策层：Jev 负责筛选方案、检查进度，把注意力留在值得继续的工作上；LLM 负责广度和具体实现。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★706 · alex314618-create · `TS`</sub>
 
 - **[abide](https://github.com/coldteadotai/abide)** — 让你的编码智能体遵守项目里的所有规则。 <sub>(机翻)</sub>
-  <sub>`插件` · ★635 · coldteadotai · `TS`</sub>
+  <sub>`插件` · ★636 · coldteadotai · `TS`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)** — 现成的 Agent 判断工具箱：事实核验、内容筛查、语义排序、分类和信息提取，各自独立成工具。
-  <sub>`插件` · ★599 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`插件` · ★602 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[vexjoy-agent](https://github.com/notque/vexjoy-agent)** — 带 Jev 智能路由的 AI 智能体：把大白话请求分派给合适的专家智能体。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★452 · notque · `Py`</sub>
+  <sub>`开源项目` · ★453 · notque · `Py`</sub>
 
 - **[perch: semantic code linting](https://github.com/lakeday-org/perch)** — 先用 tree-sitter 找出并排序方法，再把用户自写的 YAML 规则编译成 noul；严重度取评分量表的期望值，而不是概率最高的那一档。
   <sub>`开源项目` · ★306 · `JS` · `choice` · `score` · `noul`</sub>
@@ -40,13 +40,13 @@ _在输出到达用户前，按评分标准检查模型产出。_
   <sub>`插件` · ★260 · niazmorshed2007 · `TS`</sub>
 
 - **[fastbrowse](https://github.com/agent-labs-dev/fastbrowse)** — 快速浏览器智能体：Jev 从页面现有内容里挑动作，LLM 负责阅读与规划。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★235 · agent-labs-dev · `Py`</sub>
+  <sub>`开源项目` · ★237 · agent-labs-dev · `Py`</sub>
 
 - **[supercov](https://github.com/supercorp-ai/supercov)** — 给编程智能体用的代码质量与覆盖率判断，Rust 实现。
-  <sub>`开源项目` · ★176 · supercorp-ai · `Rs`</sub>
+  <sub>`开源项目` · ★181 · supercorp-ai · `Rs`</sub>
 
 - **[jev-guard](https://github.com/leepokai/jev-guard)** — 给所有编程智能体做的自动模式：结合会话上下文给每次工具调用打风险分（拒绝／询问／放行）。 <sub>(机翻)</sub>
-  <sub>`插件` · ★156 · leepokai · `JS`</sub>
+  <sub>`插件` · ★159 · leepokai · `JS`</sub>
 
 - **[jev-lint](https://github.com/mizchi/jev-lint)** — 用 Jev 打分器给代码中的文本做 lint。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★142 · mizchi · `TS`</sub>
@@ -55,13 +55,13 @@ _在输出到达用户前，按评分标准检查模型产出。_
   <sub>`开源项目` · ★137 · `TS` · `noul` · `score`</sub>
 
 - **[jev-eval-agent](https://github.com/vinilana/jev-eval-agent)** — 一个把评测工作通过类型化决策来路由的智能体。
-  <sub>`开源项目` · ★110 · vinilana · `TS` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★111 · vinilana · `TS` · ⚠ `无许可证`</sub>
 
 - **[formanator](https://github.com/timrogers/formanator)** — 从命令行和 MCP 客户端提交福利报销单。 <sub>(机翻)</sub>
-  <sub>`插件` · ★105 · timrogers · `Rs`</sub>
+  <sub>`插件` · ★107 · timrogers · `Rs`</sub>
 
 - **[oxlint-plugin-jev](https://github.com/wobsoriano/oxlint-plugin-jev)** — oxlint 插件：一条规则就是针对函数、调用、JSX 元素或整个文件的是非题；每个匹配都交给 Jev，当“是”的概率超过阈值时报错。 <sub>(机翻)</sub>
-  <sub>`插件` · ★97 · wobsoriano · `TS`</sub>
+  <sub>`插件` · ★98 · wobsoriano · `TS`</sub>
 
 - **[jev-libero](https://github.com/Dimweaker/jev-libero)** — 精细的机器人控制，带物理预览与可配置的 LIBERO 任务。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★87 · dimweaker · `Py`</sub>
@@ -73,13 +73,13 @@ _在输出到达用户前，按评分标准检查模型产出。_
   <sub>`开源项目` · ★63 · keeltrace · `Py`</sub>
 
 - **[jev-code](https://github.com/FrancoisChastel/jev-code)** — 把 Jev 作为工具接入多个编程智能体。 <sub>(机翻)</sub>
-  <sub>`插件` · ★63 · francoischastel · `TS`</sub>
+  <sub>`插件` · ★62 · francoischastel · `TS`</sub>
 
 - **[jev-recruiter](https://github.com/skeptrunedev/jev-recruiter)** — 由 Jev 驱动的领英招聘智能体：浏览相关档案并保存链接。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★55 · skeptrunedev · `Py`</sub>
 
 - **[vibecheck](https://github.com/RafalWilinski/vibecheck)** — Chrome 扩展：发推之前先用 Jev 给你的帖子做个氛围检查。 <sub>(机翻)</sub>
-  <sub>`插件` · ★50 · rafalwilinski · `JS` · ⚠ `无许可证`</sub>
+  <sub>`插件` · ★51 · rafalwilinski · `JS` · ⚠ `无许可证`</sub>
 
 - **[jev-reviewer](https://github.com/choxos/jev-reviewer)** — 系统综述的数据抽取：让 Jev 从论文及其补充材料里按抽取表取值，并附原文引用。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★47 · choxos · `JS`</sub>
@@ -115,13 +115,13 @@ _在输出到达用户前，按评分标准检查模型产出。_
   <sub>`开源项目` · ★21 · qew7 · `Rb`</sub>
 
 - **[jev-rag-benchmark](https://github.com/erendikmenn/jev-rag-benchmark)** — 可复现的基准：衡量 Jev 在 RAG 里的重排质量、延迟与成本。 <sub>(机翻)</sub>
-  <sub>`基准测试` · ★20 · erendikmenn · `Py`</sub>
+  <sub>`基准测试` · ★21 · erendikmenn · `Py`</sub>
 
 - **[typed_evals](https://github.com/TrustifAI/typed_evals)** — 为 LLM 与智能体输出提供快速、带类型、经校准的评估，由 Jev 驱动，附带简单且与框架无关的 Python API。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★19 · trustifai · `Py`</sub>
+  <sub>`开源项目` · ★20 · trustifai · `Py`</sub>
 
 - **[jev-e2e](https://github.com/perixtar/jev-e2e)** — 为网页应用编写自然语言的端到端测试，由 Jev 与 Playwright 驱动。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★18 · perixtar · `TS`</sub>
+  <sub>`开源项目` · ★19 · perixtar · `TS`</sub>
 
 - **[jev-commit](https://github.com/valentynkit/jev-commit)** — 一个 pre-commit 钩子：一次调用判断提交信息与 diff 是否相符。
   <sub>`开源项目` · ★17 · valentynkit · `Py`</sub>
@@ -150,6 +150,9 @@ _在输出到达用户前，按评分标准检查模型产出。_
 - **[jev-spec](https://github.com/nozomi-koborinai/jev-spec)** — 每次提交都检查规格漂移：用 Jev 对照你的 Markdown 规格检查代码。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★13 · nozomi-koborinai · `TS`</sub>
 
+- **[lintus](https://github.com/virolea/lintus)** — 一个用自然语言写规则的代码检查器。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★13 · virolea · `Rs`</sub>
+
 - **[pi-heed](https://github.com/Nyarlathoteppppp/pi-heed)** — 给 pi 编程智能体的运行时约束：每个有副作用的工具调用执行前，先对照你说过的话检查。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★13 · nyarlathoteppppp · `TS`</sub>
 
@@ -158,9 +161,6 @@ _在输出到达用户前，按评分标准检查模型产出。_
 
 - **[citation-verifier](https://github.com/MarissaFamularo/citation-verifier)** — 核查每篇被引论文是否支持引用它的那句话：一个模型证明引文，Jev 打分，人来裁定。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★12 · marissafamularo · `JS`</sub>
-
-- **[lintus](https://github.com/virolea/lintus)** — 一个用自然语言写规则的代码检查器。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★12 · virolea · `Rs`</sub>
 
 - **[taste-lint](https://github.com/mblode/taste-lint)** — 在发布前拦住 AI 水文。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★12 · mblode · `TS`</sub>
@@ -177,14 +177,14 @@ _在输出到达用户前，按评分标准检查模型产出。_
 - **[JevPR](https://github.com/HexyeDEV/JevPR)** — 由 Jev 自动完成的 PR 风险审查。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★10 · hexyedev · `Py`</sub>
 
+- **[diffjury](https://github.com/raihankhan-rk/diffjury)** — PR 风险路由器兼代码审查教练。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★9 · raihankhan-rk · `TS` · ⚠ `无许可证`</sub>
+
 - **[jevgate](https://github.com/Tech-Byte-Frontier/jevgate)** — 面向 CI 与编码智能体的代码审查关卡：就函数、文件、测试与依赖向 TypeSafe Jev 提出小而具体的类型化问题。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★9 · tech-byte-frontier · `Rs`</sub>
 
 - **[riff](https://github.com/scale-venture-partners/riff)** — 小而快的文风 linter：ruff 式的规则编码，由 Jev 支撑。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★9 · scale-venture-partners · `Py`</sub>
-
-- **[diffjury](https://github.com/raihankhan-rk/diffjury)** — PR 风险路由器兼代码审查教练。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★8 · raihankhan-rk · `TS` · ⚠ `无许可证`</sub>
 
 - **[jev-block-android-ad](https://github.com/ufec/jev-block-android-ad)** — Android 上的通知与短信过滤：不是匹配关键词，而是由模型判断。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★8 · ufec · `Kt`</sub>
@@ -249,11 +249,17 @@ _在输出到达用户前，按评分标准检查模型产出。_
 - **[jev-oas-sentinel](https://github.com/ShuhanSun/jev-oas-sentinel)** — 用确定性检查加 Jev 语义判断，揪出藏在 OpenAPI 描述文字里的破坏性变更。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★4 · shuhansun · `Py`</sub>
 
+- **[jev-resume-analyzer](https://github.com/awun8191/jev-resume-analyzer)** — 用 Jev、React 与 FastAPI 做简历诊断与岗位匹配。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★4 · awun8191 · `Py` · ⚠ `无许可证`</sub>
+
 - **[jev-rust-review](https://github.com/kindintelligence/jev-rust-review)** — 给 Claude Code 与编程智能体的 Rust 感知代码审查。 <sub>(机翻)</sub>
   <sub>`插件` · ★4 · kindintelligence · `Rs`</sub>
 
 - **[jev-suite](https://github.com/klauswg/jev-suite)** — 基于 Jev（TypeSafe System One）的四个决策质量工具：Jev 回答结构化问题，最终决定权留在确定性代码手里。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★4 · klauswg · `Java`</sub>
+
+- **[jevsume](https://github.com/unownone/jevsume)** — 由 Jev 驱动的 ATS 友好简历评审。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★4 · unownone · `TS` · ⚠ `无许可证`</sub>
 
 - **[jevtest](https://github.com/realZachi/jevtest)** — 面向 Vitest 与 Jest 的语义测试匹配器，由 TypeSafe Jev 模型驱动。用自然语言写期望。 <sub>(机翻)</sub>
   <sub>`SDK` · ★4 · realzachi · `TS`</sub>
@@ -267,14 +273,8 @@ _在输出到达用户前，按评分标准检查模型产出。_
 - **[jev-preflight](https://github.com/muse0509/jev-preflight)** — 给 Claude Code 的有界 Jev 风险检查：八个风险维度、一次请求。 <sub>(机翻)</sub>
   <sub>`插件` · ★3 · muse0509 · `Go`</sub>
 
-- **[jev-resume-analyzer](https://github.com/awun8191/jev-resume-analyzer)** — 用 Jev、React 与 FastAPI 做简历诊断与岗位匹配。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3 · awun8191 · `Py` · ⚠ `无许可证`</sub>
-
 - **[jev-review-action](https://github.com/fatwang2/jev-review-action)** — 可配置的 GitHub 提交审查与 PR 分类，不使用任何文本生成模型。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · fatwang2 · `JS`</sub>
-
-- **[jevsume](https://github.com/unownone/jevsume)** — 由 Jev 驱动的 ATS 友好简历评审。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3 · unownone · `TS` · ⚠ `无许可证`</sub>
 
 - **[jod](https://github.com/mateonunez/jod)** — 构建在 Jev 之上的语义 schema：先在本地校验状态，再投影出类型化答案。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · mateonunez · `TS`</sub>
@@ -345,9 +345,6 @@ _在输出到达用户前，按评分标准检查模型产出。_
 - **[jev-the-janitor](https://github.com/kylehovance-ai/jev-the-janitor)** — 由 Jev 驱动的 Markdown 知识库清洁工：Jev 对每篇笔记投票，你的代码负责归档。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★1 · kylehovance-ai · `Py`</sub>
 
-- **[jev-verify](https://github.com/StillOSdev/jev-verify)** — 检查一份公开的 Jev 输出是否真的由 Jev 产生，并标记可疑的发布内容。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★1 · stillmarcus24 · `JS`</sub>
-
 - **[jevguard](https://github.com/Jhonnyr97/JevGuard)** — Claude Code 与 Codex CLI 插件：用 System One 判断校验智能体是否遵守项目规则。 <sub>(机翻)</sub>
   <sub>`插件` · ★1 · jhonnyr97 · `TS`</sub>
 
@@ -389,6 +386,9 @@ _在输出到达用户前，按评分标准检查模型产出。_
 
 - **[jev-shadcn-lint-eval](https://github.com/blas0/jev-shadcn-lint-eval)** — 给某 lint 工具做的二次评估：用 Jev 评判 linter 的判断。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★0 · blas0 · `JS`</sub>
+
+- **[jev-verify](https://github.com/StillOSdev/jev-verify)** — 检查一份公开的 Jev 输出是否真的由 Jev 产生，并标记可疑的发布内容。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★0 · stillmarcus24 · `JS`</sub>
 
 - **[JevTest](https://github.com/CorieW/JevTest)** — 用 Jev 做有边界的探索式浏览器测试，配合确定性断言和可回放的证据。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★0 · coriew · `TS` · ⚠ `无许可证`</sub>

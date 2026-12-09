@@ -19,46 +19,46 @@ Every catalogued example of this decision — 119 of them, official first, then 
   <sub>`Official docs` · `Py`</sub>
 
 - **[worldmonitor: news threat classification](https://github.com/koala73/worldmonitor)** — Two Choice questions over threat level and category, held in shadow mode after a blind evaluation found Jev merely tied the incumbent model.
-  <sub>`Benchmark` · ★91,430 · `TS` · `choice` · ⚠ `shadow mode`</sub>
+  <sub>`Benchmark` · ★91,825 · `TS` · `choice` · ⚠ `shadow mode`</sub>
 
 - **[json-render](https://github.com/vercel-labs/json-render)** — Vercel Labs' generative UI framework. In its Jev experiment the model does not write JSON token by token — it only picks components, props and layout.
-  <sub>`Project` · ★19,956 · Vercel Labs · `TS` · `choice`</sub>
+  <sub>`Project` · ★20,016 · Vercel Labs · `TS` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)** — Seven distinct email decisions, each with its own separately chosen threshold, falling back to the normal LLM on any error.
-  <sub>`Project` · ★13,208 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★13,282 · `TS` · `choice` · `noul`</sub>
 
 - **[pg-jev](https://github.com/realZachi/pg-jev)** — A real PostgreSQL extension exposing the primitives as SQL functions, so a semantic decision can appear in a WHERE clause over any row type.
-  <sub>`Project` · ★1,324 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★1,329 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)** — A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.
-  <sub>`Plugin` · ★599 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★602 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[docjev](https://github.com/jerryjliu/docjev)** — A very fast document classifier/splitter using Jev
-  <sub>`Project` · ★567 · jerryjliu · `Py`</sub>
+  <sub>`Project` · ★566 · jerryjliu · `Py`</sub>
 
 - **[tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier)** — Tax document page classifier built on Jev decisions. 100% strict accuracy across 261 IRS forms, ~$0.001 per page.
-  <sub>`Project` · ★521 · kyotofin · `TS`</sub>
+  <sub>`Project` · ★522 · kyotofin · `TS`</sub>
 
 - **[classifier-dev](https://github.com/mrmps/classifier-dev)** — Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.dev
-  <sub>`Plugin` · ★440 · mrmps · `TS`</sub>
+  <sub>`Plugin` · ★442 · mrmps · `TS`</sub>
 
 - **[unclutter](https://github.com/kitze/unclutter)** — A browser extension that removes page clutter, with reusable template rules.
-  <sub>`Project` · ★397 · kitze · `TS`</sub>
+  <sub>`Project` · ★398 · kitze · `TS`</sub>
 
 - **[perch: semantic code linting](https://github.com/lakeday-org/perch)** — Tree-sitter finds and ranks methods, then user-authored YAML rules compile into nouls, with severity read as the rubric's expected value rather than the top band.
   <sub>`Project` · ★306 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[Jev-X-Sentiment-Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis)** — An on-demand crypto market terminal: pick a coin and a tweet sample, and Jev turns market data, funding rates and social sentiment into a Buy, Sell, Hold or Take Profit decision card. It never places trades.
-  <sub>`Project` · ★240 · brainstormity · `Py`</sub>
+  <sub>`Project` · ★243 · brainstormity · `Py`</sub>
 
 - **[Probing Jev's behaviour with repeated API calls](https://github.com/ahastudio/til)** — Independent Korean-language notes reporting that reversing the order of options shifted a probability enough to flip a 0.9 threshold.
-  <sub>`Benchmark` · ★197 · `Py` · ⚠ `no licence` `unverified claims`</sub>
+  <sub>`Benchmark` · ★198 · `Py` · ⚠ `no licence` `unverified claims`</sub>
 
 - **[332_lab-jev-chat](https://github.com/Liyucheng1997/332_lab-jev-chat)** — A Windows WeChat assistant: Jev judges the intent of each incoming message and DeepSeek suggests replies.
-  <sub>`Project` · ★176 · liyucheng1997 · `Kt`</sub>
+  <sub>`Project` · ★177 · liyucheng1997 · `Kt`</sub>
 
 - **[taskuary](https://github.com/ldbumble/taskuary)** — Automate your job: local-first AI task hub. Email, Teams, Slack & reports -> one timeline -> AI triage -> your coding agents (Claude Code, Codex, Gemini) do the work, you approve.
-  <sub>`Plugin` · ★156 · ldbumble · `Py`</sub>
+  <sub>`Plugin` · ★157 · ldbumble · `Py`</sub>
 
 - **[Prism](https://github.com/irfndi/prism-liquidity-agent)** — Does not place orders. It judges market conditions such as toxic flow and mean reversion, and hands the assessment to the existing strategy.
   <sub>`Project` · ★136 · `TS` · `choice` · `score`</sub>
@@ -67,28 +67,28 @@ Every catalogued example of this decision — 119 of them, official first, then 
   <sub>`Benchmark` · ★127 · nanmicoder · `JS`</sub>
 
 - **[youtube-sponsor-detection](https://github.com/trungdq88/youtube-sponsor-detection)** — Detect youtube sponsor segment with live audio and transcript powered by Jev
-  <sub>`Project` · ★118 · trungdq88 · `JS` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★119 · trungdq88 · `JS` · ⚠ `no licence`</sub>
 
 - **[Blink](https://github.com/ellipsis-dev/blink)** — Uses Jev as a codebase navigator: at each directory level it decides which files are most relevant to the question, then descends.
   <sub>`Project` · ★106 · `TS` · `choice` · ⚠ `no licence`</sub>
 
 - **[typesafe-adblock](https://github.com/realZachi/typesafe-adblock)** — A Chrome extension that asks whether a DOM element is an advert.
-  <sub>`Project` · ★97 · realzachi · `JS`</sub>
+  <sub>`Project` · ★95 · realzachi · `JS`</sub>
 
 - **[ha-jev](https://github.com/AboveColin/HA-Jev)** — A Home Assistant integration: typed answers as sensors, with actions for automations.
-  <sub>`Integration` · ★92 · abovecolin · `Py`</sub>
+  <sub>`Integration` · ★93 · abovecolin · `Py`</sub>
 
 - **[SemDecide](https://github.com/sharziki/semdecide)** — Jev as a command-line tool: classify, score and filter straight from a shell, for crawlers, CI and data pipelines.
-  <sub>`Plugin` · ★87 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★88 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[JevIntent](https://github.com/Nisaka520/JevIntent)** — A WeChat plugin (FkWeChat): long-press a message to analyse its intent, emotion and a suggested reply stance, shown only as a local hint the sender never sees.
-  <sub>`Project` · ★72 · nisaka520 · `Java`</sub>
+  <sub>`Project` · ★73 · nisaka520 · `Java`</sub>
 
 - **[jgrep (npm: jevgrep)](https://github.com/kyu1204/jgrep)** — grep for what code does: one Noul per code chunk, diff hunk or CSV row, printed as file:line hits with probabilities. --diff gates a PR in CI on a rule written in English (exit 0 match / 1 clean / 2 error); --tests lists the test files a diff can affect.
   <sub>`Project` · ★64 · kyu1204 · `TS` · `noul` · `choice` · `score` · ⚠ `unverified claims`</sub>
 
 - **[jev-code](https://github.com/FrancoisChastel/jev-code)** — Jev, TypeSafe's System One classifier, as a tool inside Claude Code, Codex, Pi, and OpenCode: typed classify, check, score, rank, and ask, plus one-command setup.
-  <sub>`Plugin` · ★63 · francoischastel · `TS`</sub>
+  <sub>`Plugin` · ★62 · francoischastel · `TS`</sub>
 
 - **[pg_typesafe](https://github.com/giuliosmall/pg_typesafe)** — Pre-alpha PostgreSQL extension for TypeSafe AI (Jev) categorical classification
   <sub>`Plugin` · ★53 · giuliosmall · `C`</sub>
@@ -108,17 +108,17 @@ Every catalogued example of this decision — 119 of them, official first, then 
 - **[dsh-jev-interceptor](https://github.com/AskTheWay/dsh-jev-interceptor)** — ⚡ Millisecond System-1 judgement for every tool call in DeepSeek Harness — Jev-powered risk classification & evidence-gated auto-approval. Fail-closed by construction. dsh 生态第一个 System-1 决策插件
   <sub>`Plugin` · ★35 · asktheway · `TS`</sub>
 
+- **[sharp](https://github.com/tshmieldev/sharp)** — Filter your X.com feed with Jev or any LLM
+  <sub>`Project` · ★35 · tshmieldev · `TS`</sub>
+
 - **[jev-ids](https://github.com/jev-sec/jev-ids)** — Blazing-Fast Token-Efficient Intrusion Detection System (IDS) based on TypeSafe's Jev
   <sub>`Project` · ★34 · jev-ids · `Py`</sub>
-
-- **[sharp](https://github.com/tshmieldev/sharp)** — Filter your X.com feed with Jev or any LLM
-  <sub>`Project` · ★34 · tshmieldev · `TS`</sub>
 
 - **[jev-calibrate](https://github.com/smkrv/jev-calibrate)** — Calibrate Jev questions against your own labels: tune criteria on labelled examples, confirm on a held-out set, get a verdict per question. Unofficial.
   <sub>`Project` · ★33 · smkrv · `TS`</sub>
 
 - **[local-jev](https://github.com/amithgc/local-jev)** — A local, offline System One server compatible with TypeSafe's Jev API. It answers typed yes/no, category and score questions with small open models.
-  <sub>`Project` · ★33 · amithgc · `Py`</sub>
+  <sub>`Project` · ★32 · amithgc · `Py`</sub>
 
 - **[evoke](https://github.com/evoke-build/evoke)** — Software, by reflex. A sentence becomes a call of a small program, chosen by Jev, TypeSafe AI's classifier, and run only when it is sure enough. Reflexes are recipes anyone can write, share and improve. A CLI you talk to, a package manager for reflexes from git, and a TypeScript SDK.
   <sub>`Project` · ★27 · evoke-build · `Rs`</sub>
@@ -142,19 +142,19 @@ Every catalogued example of this decision — 119 of them, official first, then 
   <sub>`Project` · ★24 · reachjalil · `JS`</sub>
 
 - **[jevframe](https://github.com/ktaletsk/jevframe)** — Semantic AI for pandas and Polars: classify text, analyze sentiment, and score DataFrame rows with natural-language questions and full probabilities using TypeSafe Jev.
-  <sub>`Project` · ★21 · ktaletsk · `Py`</sub>
+  <sub>`Project` · ★22 · ktaletsk · `Py`</sub>
 
 - **[wechat-jev-assistant](https://github.com/yushen100/wechat-jev-assistant)** — A Windows WeChat conversation assistant: reads chats locally, redacts them, has TypeSafe Jev judge them, and keeps an encrypted history.
   <sub>`Project` · ★20 · yushen100 · `Py` · ⚠ `no licence`</sub>
 
 - **[JevBystander](https://github.com/Nisaka520/JevBystander)** — An Android accessibility reader for WeChat: it only reads the screen and pops three toasts — intent, emotion, urgency, a suggestion — and never writes or sends a reply. No third-party dependencies; an 861 KB APK.
-  <sub>`Project` · ★16 · nisaka520 · `Kt`</sub>
+  <sub>`Project` · ★17 · nisaka520 · `Kt`</sub>
+
+- **[jev-agent-browser](https://github.com/forvela/jev-agent-browser)** — Fast, bounded browser agents powered by Jev and agent-browser — typed actions, research, classification, and safe orchestration.
+  <sub>`Project` · ★16 · forvela · `JS`</sub>
 
 - **[duckdb-jev](https://github.com/prasanthj/duckdb-jev)** — High-throughput, robust native DuckDB extension for batched and streaming TypeSafe/Jev classification, scoring, and semantic predicates from SQL.
   <sub>`Plugin` · ★15 · prasanthj · `C++`</sub>
-
-- **[jev-agent-browser](https://github.com/forvela/jev-agent-browser)** — Fast, bounded browser agents powered by Jev and agent-browser — typed actions, research, classification, and safe orchestration.
-  <sub>`Project` · ★15 · forvela · `JS`</sub>
 
 - **[lkclean](https://github.com/stefw/lkclean)** — Chrome extension that cleans up your LinkedIn feed: hides engagement bait, self-promo and off-topic posts using Jev, TypeSafe AI's typed classification model — and explains every decision.
   <sub>`Plugin` · ★14 · stefw · `TS`</sub>
@@ -177,6 +177,9 @@ Every catalogued example of this decision — 119 of them, official first, then 
 - **[jev-tree](https://github.com/reachjalil/jev-tree)** — Recursive Jev choice over a taxonomy. Select from more than 255 options without breaking TypeSafe Jev's choice cap.
   <sub>`Project` · ★10 · reachjalil · `TS`</sub>
 
+- **[agent-fastpath](https://github.com/abhishekswe/agent-fastpath)** — Jev MCP server: a decision layer for coding agents, built on TypeSafe Jev (System One model). Ship gates, risk checks, file triage that keeps files out of context, and a safe headless browser, with calibrated confidence. For Claude Code, Codex, Cursor.
+  <sub>`Plugin` · ★9 · abhishekswe · `TS`</sub>
+
 - **[jlink](https://github.com/keltokhy/jlink)** — Record linkage for economists: write the match rule in plain English, get a probability per pair, audit it, cite it. Python, CLI, Stata and R.
   <sub>`Project` · ★9 · keltokhy · `Py`</sub>
 
@@ -185,9 +188,6 @@ Every catalogued example of this decision — 119 of them, official first, then 
 
 - **[twitter-jev-guard](https://github.com/qs-lll/twitter-jev-guard)** — Uses TypeSafe Jev to spot low-quality, spam and advertising posts on the X/Twitter timeline and stamps a conspicuous translucent watermark over their text.
   <sub>`Plugin` · ★9 · qs-lll · `JS` · ⚠ `no licence`</sub>
-
-- **[agent-fastpath](https://github.com/abhishekswe/agent-fastpath)** — Jev MCP server: a decision layer for coding agents, built on TypeSafe Jev (System One model). Ship gates, risk checks, file triage that keeps files out of context, and a safe headless browser, with calibrated confidence. For Claude Code, Codex, Cursor.
-  <sub>`Plugin` · ★8 · abhishekswe · `TS`</sub>
 
 - **[jev-dsl](https://github.com/inanna-malick/jev-dsl)** — Agent-first Haskell DSL for TypeSafe's Jev judgment model: typed packets, inferred types, answers under the same labels
   <sub>`Project` · ★8 · inanna-malick · `Hs`</sub>
@@ -277,7 +277,7 @@ Every catalogued example of this decision — 119 of them, official first, then 
   <sub>`Plugin` · ★2 · nexibeo · `JS`</sub>
 
 - **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)** — Non-blocking Spring Boot Starter for Spring WebFlux that implements a Semantic Circuit Breaker to detect silent HTTP 200 failures using TypeSafe Jev.
-  <sub>`Plugin` · ★2 · vicente-md · `Java` · ⚠ `no licence`</sub>
+  <sub>`Plugin` · ★2 · vicente-md · `Java`</sub>
 
 - **[jev-secret-detection](https://github.com/teyhouse/jev-secret-detection)** — Measures how well TypeSafe's RLCD-Jev model spots real secret credentials in file snippets
   <sub>`Benchmark` · ★2 · teyhouse · `Py` · ⚠ `no licence`</sub>
@@ -293,6 +293,9 @@ Every catalogued example of this decision — 119 of them, official first, then 
 
 - **[zerosweep](https://github.com/sysadarsh/zerosweep)** — Autonomous System-One Triage Engine & Benchmark powered by TypeSafe AI (Jev). 75ms inference, $0 output tokens, and RLCD epistemic safety gates.
   <sub>`Benchmark` · ★2 · sysadarsh · `TS` · ⚠ `no licence`</sub>
+
+- **[github-issue-classification-using-jev](https://github.com/KalyanM45/GitHub-Issue-Classification-Using-Jev)** — This repository contains a GitHub issue classifier built on Jev, TypeSafe AI's System One model. It labels every new issue with typed values and calibrated confidence in milliseconds, labelling what it is sure about and escalating what it is not. Three guardrail layers guard every write, and a
+  <sub>`Project` · ★1 · kalyanm45 · `Py`</sub>
 
 - **[guard-jev](https://github.com/NorbertBodziony/guard-jev)** — A text-moderation demo: one systemOne call screens seven Noul hazards and one severity Score in parallel, and the verdict is computed in code from policy thresholds.
   <sub>`Project` · ★1 · norbertbodziony · `TS` · ⚠ `no licence`</sub>
@@ -329,9 +332,6 @@ Every catalogued example of this decision — 119 of them, official first, then 
 
 - **[triagedy](https://github.com/m0rphtail/triagedy)** — Alert triage as a UNIX filter: JSONL security alerts in, typed decisions out. Runs on TypeSafe Jev or a local model; policy routing stays in code.
   <sub>`Project` · ★1 · m0rphtail · `Rs`</sub>
-
-- **[github-issue-classification-using-jev](https://github.com/KalyanM45/GitHub-Issue-Classification-Using-Jev)** — This repository contains a GitHub issue classifier built on Jev, TypeSafe AI's System One model. It labels every new issue with typed values and calibrated confidence in milliseconds, labelling what it is sure about and escalating what it is not. Three guardrail layers guard every write, and a
-  <sub>`Project` · ★0 · kalyanm45 · `Py`</sub>
 
 - **[jev-eval](https://github.com/onlyoneaman/jev-eval)** — TypeSafe's Jev vs gpt-5.4-mini and gpt-5.6-luna on four public classification sets: cases, per-item answers, scoring, charts
   <sub>`Benchmark` · ★0 · onlyoneaman · `TS`</sub>

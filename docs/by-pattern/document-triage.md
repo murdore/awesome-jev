@@ -7,13 +7,13 @@ _Classify and route incoming documents, invoices and forms._
 Every catalogued example of this decision — 20 of them, official first, then rows with code, then by stars. The same rows, with caveats, are in [the index](../../README.md#document-triage); [the site](https://kydlikebtc.github.io/awesome-jev/?p=document-triage&lang=en) can filter them further by language, primitive and kind.
 
 - **[docjev](https://github.com/jerryjliu/docjev)** — A very fast document classifier/splitter using Jev
-  <sub>`Project` · ★567 · jerryjliu · `Py`</sub>
+  <sub>`Project` · ★566 · jerryjliu · `Py`</sub>
 
 - **[tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier)** — Tax document page classifier built on Jev decisions. 100% strict accuracy across 261 IRS forms, ~$0.001 per page.
-  <sub>`Project` · ★521 · kyotofin · `TS`</sub>
+  <sub>`Project` · ★522 · kyotofin · `TS`</sub>
 
 - **[formanator](https://github.com/timrogers/formanator)** — Submit Forma <https://joinforma.com> benefit claims from the command line and Model Context Protocol (MCP) clients, with support for AI-powered receipt analysis with an LLM or Jev
-  <sub>`Plugin` · ★105 · timrogers · `Rs`</sub>
+  <sub>`Plugin` · ★107 · timrogers · `Rs`</sub>
 
 - **[doc-router](https://github.com/misbahsy/doc-router)** — A Document OCR Router to help route pages based on content.
   <sub>`Project` · ★32 · misbahsy · `Rs`</sub>

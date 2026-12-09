@@ -36,11 +36,11 @@ _从杂乱文本中取出类型化字段 —— 靠在候选中选择，而不�
 - **[jev-mcp-dispatcher](https://github.com/abhishekashokvkumar/jev-mcp-dispatcher)** — 完全由 Jev 驱动的自然语言 MCP 工具分发器，不用通用 LLM。 <sub>(机翻)</sub>
   <sub>`插件` · ★4 · abhishekashokvkumar · `Py` · ⚠ `无许可证`</sub>
 
+- **[jevsume](https://github.com/unownone/jevsume)** — 由 Jev 驱动的 ATS 友好简历评审。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★4 · unownone · `TS` · ⚠ `无许可证`</sub>
+
 - **[jev-information-extraction](https://github.com/abhishekmamdapure/jev-information-extraction)** — 解析 PDF 并抽取相关信息。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · abhishekmamdapure · `Py` · ⚠ `无许可证`</sub>
-
-- **[jevsume](https://github.com/unownone/jevsume)** — 由 Jev 驱动的 ATS 友好简历评审。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3 · unownone · `TS` · ⚠ `无许可证`</sub>
 
 - **[ask-jev](https://github.com/logicrw/ask-jev)** — 极快、失败即放行的建议式决策，以及面向 AI 编码智能体和 CLI 管道的逐字抽取式阅读视图。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★2 · logicrw · `Py`</sub>

@@ -36,11 +36,11 @@ Every catalogued example of this decision — 16 of them, official first, then r
 - **[jev-mcp-dispatcher](https://github.com/abhishekashokvkumar/jev-mcp-dispatcher)** — Natural-language MCP tool dispatcher powered entirely by TypeSafe's Jev — no general-purpose LLM. Discovers a simple MCP server's tool signatures at runtime and uses Jev's typed primitives (Choice/Noul) to pick the right tool and extract its arguments straight out of the sentence.
   <sub>`Plugin` · ★4 · abhishekashokvkumar · `Py` · ⚠ `no licence`</sub>
 
+- **[jevsume](https://github.com/unownone/jevsume)** — ATS-friendly resume review powered by Jev (TypeSafe System One). The frontend extracts resume text the way a parser would, then a Cloudflare Worker runs typed JEV questions and composes a JevScore.
+  <sub>`Project` · ★4 · unownone · `TS` · ⚠ `no licence`</sub>
+
 - **[jev-information-extraction](https://github.com/abhishekmamdapure/jev-information-extraction)** — Parsing the PDF and extracting the relevant information
   <sub>`Project` · ★3 · abhishekmamdapure · `Py` · ⚠ `no licence`</sub>
-
-- **[jevsume](https://github.com/unownone/jevsume)** — ATS-friendly resume review powered by Jev (TypeSafe System One). The frontend extracts resume text the way a parser would, then a Cloudflare Worker runs typed JEV questions and composes a JevScore.
-  <sub>`Project` · ★3 · unownone · `TS` · ⚠ `no licence`</sub>
 
 - **[ask-jev](https://github.com/logicrw/ask-jev)** — Ultra-fast, fail-open advisory decisions and verbatim extractive reading view for AI coding agents and CLI pipelines
   <sub>`Project` · ★2 · logicrw · `Py`</sub>

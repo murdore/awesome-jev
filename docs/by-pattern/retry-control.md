@@ -16,7 +16,7 @@ Every catalogued example of this decision — 6 of them, official first, then ro
   <sub>`Project` · ★6 · Really Artificial · `JS` · `choice` · `score` · `noul` · ⚠ `one commit` `AI-written`</sub>
 
 - **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)** — Non-blocking Spring Boot Starter for Spring WebFlux that implements a Semantic Circuit Breaker to detect silent HTTP 200 failures using TypeSafe Jev.
-  <sub>`Plugin` · ★2 · vicente-md · `Java` · ⚠ `no licence`</sub>
+  <sub>`Plugin` · ★2 · vicente-md · `Java`</sub>
 
 - **[jev-reasoning-navigator](https://github.com/AndreuVM/praxeon)** — JEV Reasoning Navigator: Cognitive supervision, loop prevention, and anti-hallucination engine for autonomous LLM agents using TypeSafe AI
   <sub>`Project` · ★1 · andreuvm · `Py` · ⚠ `no licence`</sub>
