@@ -28,25 +28,25 @@ _用校准置信度决定哪些情况必须由人来看。_
   <sub>`官方文档`</sub>
 
 - **[Airflow LLMBranchOperator with Jev](https://airflow.apache.org/docs/apache-airflow-providers-common-ai/stable/index.html)** — 把下游任务 id 变成 choice 的选项集，并用最小置信度闸门把不确定的运行转给人处理。
-  <sub>`平台集成` · ★47,880 · `Py` · `choice`</sub>
+  <sub>`平台集成` · ★47,952 · `Py` · `choice`</sub>
 
 - **[Composio TypeSafe provider](https://github.com/ComposioHQ/composio/tree/next/python/providers/typesafe)** — 把工具目录编译成问题，再从答案还原出 tool call，并为「弃权」和「需确认」两种情况定义了专门的错误类型。
-  <sub>`开源项目` · ★31,526 · `Py` · `choice`</sub>
+  <sub>`开源项目` · ★31,620 · `Py` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)** — 七个互不相同的邮件决策，每个都有自己单独设定的阈值，任何出错都回落到普通 LLM。
-  <sub>`开源项目` · ★13,282 · `TS` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★13,394 · `TS` · `choice` · `noul`</sub>
 
 - **[jev-review](https://github.com/devagrawal09/jev-review)** — 代码审查前先过一遍 Jev，把高风险改动挑出来，再交给更贵的大模型或人。带本地看板。
-  <sub>`开源项目` · ★711 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`开源项目` · ★712 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[jev-align](https://github.com/sutro-sh/jev-align)** — 从人类反馈出发，构建经过校准的决策函数。
   <sub>`开源项目` · ★323 · sutro-sh · `Py`</sub>
 
 - **[Probing Jev's behaviour with repeated API calls](https://github.com/ahastudio/til)** — 独立的韩语实测笔记，报告仅仅把选项顺序倒过来，就能让概率移动到足以翻转 0.9 阈值的程度。
-  <sub>`基准测试` · ★198 · `Py` · ⚠ `无许可证` `宣称未核实`</sub>
+  <sub>`基准测试` · ★199 · `Py` · ⚠ `无许可证` `宣称未核实`</sub>
 
 - **[neurolink](https://github.com/juspay/neurolink)** — 用一套 TypeScript 接口对接 40 家 AI 供应商，覆盖生成、流式与决策三种推理形态。 <sub>(机翻)</sub>
-  <sub>`插件` · ★170 · juspay · `TS`</sub>
+  <sub>`插件` · ★172 · juspay · `TS`</sub>
 
 - **[jev-forge](https://github.com/zwliJay/jev-forge)** — 面向 Jev 式决策模型的开源训练与推理栈。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★165 · zwlijay · `Py` · ⚠ `并非 Jev 本身`</sub>
@@ -55,10 +55,10 @@ _用校准置信度决定哪些情况必须由人来看。_
   <sub>`开源项目` · ★52 · brainstormity · `Py` · `choice` · `noul`</sub>
 
 - **[jev-agent-skill-router](https://github.com/GodsBoy/jev-agent-skill-router)** — 类型化、带置信度感知的 agent 技能路由。 <sub>(机翻)</sub>
-  <sub>`插件` · ★33 · godsboy · `Py`</sub>
+  <sub>`插件` · ★34 · godsboy · `Py`</sub>
 
 - **[jev-calibrate](https://github.com/smkrv/jev-calibrate)** — 用你自己的标注数据校准 Jev 的问题：在标注样本上调 criteria，在留出集上确认。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★33 · smkrv · `TS`</sub>
+  <sub>`开源项目` · ★34 · smkrv · `TS`</sub>
 
 - **[toolgate](https://github.com/RiskAverseTech/toolgate)** — 面向 AI 智能体的开源自动模式：一个校准过的工具调用防火墙。 <sub>(机翻)</sub>
   <sub>`插件` · ★31 · riskaversetech · `TS`</sub>

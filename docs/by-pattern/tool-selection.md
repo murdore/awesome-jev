@@ -16,160 +16,160 @@ Every catalogued example of this decision — 230 of them, official first, then 
   <sub>`Official docs` · `Py`</sub>
 
 - **[ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — An AI Hedge Fund Team
-  <sub>`Integration` · ★65,067 · virattt · `Py`</sub>
+  <sub>`Integration` · ★65,133 · virattt · `Py`</sub>
 
 - **[Cua driver: jev-use example](https://github.com/trycua/cua/tree/main/libs/cua-driver/examples/jev-use)** — Computer-use action selection in Python and TypeScript: Jev picks the next browser action from an immutable candidate set, with reobserve and abstain as reserved options.
-  <sub>`Project` · ★35,241 · `Py` · `TS` · `choice`</sub>
+  <sub>`Project` · ★36,027 · `Py` · `TS` · `choice`</sub>
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)** — Three independently installable Claude Code plugins — guardrails, model router and skill suggestion — each with its own hooks and tests.
-  <sub>`Plugin` · ★34,923 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★35,048 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[Composio TypeSafe provider](https://github.com/ComposioHQ/composio/tree/next/python/providers/typesafe)** — Compiles a tool catalogue into questions and reconstructs tool calls from the answers, with typed errors for abstention and confirmation-required cases.
-  <sub>`Project` · ★31,526 · `Py` · `choice`</sub>
-
-- **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)** — Two-stage MCP tool search: a wide Choice coarse-ranks the whole catalogue, then a shortlist gets full descriptions plus one Noul each to decide whether it does the job at all.
-  <sub>`Project` · ★28,922 · `Py` · `choice` · `noul`</sub>
+  <sub>`Project` · ★31,620 · `Py` · `choice`</sub>
 
 - **[agent-desktop](https://github.com/vercel-labs/agent-desktop)** — Desktop automation that reads the system accessibility tree and decides which button, menu or field to act on next.
-  <sub>`Project` · ★28,643 · `Rs` · `choice` · `noul`</sub>
+  <sub>`Project` · ★29,129 · `Rs` · `choice` · `noul`</sub>
+
+- **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)** — Two-stage MCP tool search: a wide Choice coarse-ranks the whole catalogue, then a shortlist gets full descriptions plus one Noul each to decide whether it does the job at all.
+  <sub>`Project` · ★29,021 · `Py` · `choice` · `noul`</sub>
 
 - **[jev-ultrafast](https://github.com/browser-use/jev-ultrafast)** — A high-speed browser agent from Browser Use: Jev decides the operation and which element to act on, and a small LLM is called only when text must be typed.
-  <sub>`Project` · ★24,956 · Browser Use · `Py` · `choice` · ⚠ `vendor numbers`</sub>
+  <sub>`Project` · ★25,078 · Browser Use · `Py` · `choice` · ⚠ `vendor numbers`</sub>
 
 - **[json-render](https://github.com/vercel-labs/json-render)** — Vercel Labs' generative UI framework. In its Jev experiment the model does not write JSON token by token — it only picks components, props and layout.
-  <sub>`Project` · ★20,016 · Vercel Labs · `TS` · `choice`</sub>
+  <sub>`Project` · ★20,128 · Vercel Labs · `TS` · `choice`</sub>
 
 - **[DeepChat: agent tool-permission review](https://github.com/ThinkInAIXYZ/deepchat)** — Reviews each tool call on three axes — risk level, whether the user authorised it, and an explicit prompt-injection pressure check.
-  <sub>`Project` · ★6,440 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★6,445 · `TS` · `choice` · `noul`</sub>
 
 - **[jev-trader](https://github.com/jarrodwatts/jev-trader)** — High-frequency market making on a test network, deciding buy or sell from spread and trade direction.
-  <sub>`Project` · ★3,167 · `TS` · `choice` · ⚠ `unverified claims`</sub>
+  <sub>`Project` · ★3,174 · `TS` · `choice` · ⚠ `unverified claims`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)** — Nine agent skills plus a CLI covering model routing, memory filtering, turn retention, one-of-many skill selection and next-action choice.
-  <sub>`Plugin` · ★1,387 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★1,395 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[reticle](https://github.com/reticlehq/reticle)** — AI agents can generate code, but still struggle to understand what they build. Reticle brings Jev-style machine-native runtime perception to web & desktop applications.
-  <sub>`Project` · ★1,352 · reticlehq · `TS`</sub>
+  <sub>`Project` · ★1,370 · reticlehq · `TS`</sub>
 
 - **[typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use)** — Computer use on macOS: OCR the screen, classify the next action, click. Costs a fraction of a cent per step.
-  <sub>`Project` · ★1,327 · awlevin · `Py`</sub>
+  <sub>`Project` · ★1,333 · awlevin · `Py`</sub>
 
 - **[jev-browser-use](https://github.com/wy-coliney/jev-browser-use)** — Splits the loop: Jev clicks, a reasoning model thinks and verifies.
-  <sub>`Project` · ★1,219 · wy-coliney · `JS`</sub>
+  <sub>`Project` · ★1,148 · wy-coliney · `JS`</sub>
 
 - **[foreman](https://github.com/thruwire/foreman)** — A software-factory foreman that uses Jev to decide what an agent pipeline should do next.
-  <sub>`Project` · ★856 · thruwire · `Py`</sub>
+  <sub>`Project` · ★862 · thruwire · `Py`</sub>
 
 - **[tiptour-macos](https://github.com/milind-soni/tiptour-macos)** — Open-Source fast local computer use
-  <sub>`Project` · ★711 · milind-soni · `Swift`</sub>
+  <sub>`Project` · ★770 · milind-soni · `Swift`</sub>
 
 - **[agent](https://github.com/AgentiLoop/Agent)** — AgentiLoop Agent! An Autonomous Agentic Agent for Mac, and exclusive Apple only harnesss. Supports automation, scripting, coding, build anything and more. Powered by 21 LLM providers across local and cloud platforms. Dark or Light Mode UI.
-  <sub>`Integration` · ★662 · agentiloop · `Swift`</sub>
+  <sub>`Integration` · ★663 · agentiloop · `Swift`</sub>
 
 - **[Jev-cu](https://github.com/Sac-Y/Jev-cu)** — A computer-use agent that asks which accessibility-tree element to act on, plus a separate noul for whether the action needs explicit user confirmation.
-  <sub>`Project` · ★634 · `JS` · `choice` · `noul`</sub>
-
-- **[jevharness](https://github.com/TianyuCodings/JevHarness)** — LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution.
-  <sub>`Project` · ★565 · tianyucodings · `Py` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★635 · `JS` · `choice` · `noul`</sub>
 
 - **[omg.dev](https://github.com/BennyKok/omg.dev)** — omg.dev — Remote control for claude, codex, cursor, opencode, pi, grok, jcocde with mobile client
-  <sub>`Plugin` · ★561 · bennykok · `TS`</sub>
+  <sub>`Plugin` · ★562 · bennykok · `TS`</sub>
 
-- **[mobile-jev](https://github.com/droidrun/mobile-jev)** — Mobile computer use: Jev picks the next on-screen action on a phone.
-  <sub>`Project` · ★483 · droidrun · `JS`</sub>
+- **[jevharness](https://github.com/TianyuCodings/JevHarness)** — LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution.
+  <sub>`Project` · ★548 · tianyucodings · `Py` · ⚠ `no licence`</sub>
+
+- **[mobile-jev](https://github.com/droidrun/mobilerun-agents)** — Mobile computer use: Jev picks the next on-screen action on a phone.
+  <sub>`Project` · ★489 · droidrun · `JS`</sub>
 
 - **[jevrouter](https://github.com/BillionsBobby/JevRouter)** — A router for models, tools and subagents.
-  <sub>`Project` · ★475 · billionsbobby · `TS`</sub>
+  <sub>`Project` · ★486 · billionsbobby · `TS`</sub>
 
 - **[typesafe-mario](https://github.com/fhshaik/typesafe-mario)** — Plays Super Mario Bros. from structured emulator RAM rather than screenshots, deciding run, jump and dodge.
   <sub>`Project` · ★466 · `Py` · `choice` · `score` · `noul` · ⚠ `code untested` `one commit` `no licence`</sub>
 
 - **[wrongstack](https://github.com/WrongStack/WrongStack)** — An AI coding agent that reads your code, edits files, runs commands, and reasons through bugs — across a terminal REPL, a full-screen TUI, and a browser UI, while you keep your hand on every permission.
-  <sub>`Project` · ★454 · wrongstack · `TS`</sub>
+  <sub>`Project` · ★464 · wrongstack · `TS`</sub>
 
 - **[jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser)** — Voice-driven browser control where target criteria are rebuilt per request from the live element list, always including a none option.
   <sub>`Project` · ★438 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[jev-browser](https://github.com/jkudish/jev-browser)** — Browser automation where Jev chooses the next action.
-  <sub>`Project` · ★380 · jkudish · `TS`</sub>
+  <sub>`Project` · ★383 · jkudish · `TS`</sub>
 
 - **[embodied-jev](https://github.com/FBddcz/embodied-jev)** — EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs
-  <sub>`Project` · ★343 · fbddcz · `Py`</sub>
+  <sub>`Project` · ★346 · fbddcz · `Py`</sub>
 
 - **[jev-gateway](https://github.com/vinilana/jev-gateway)** — An easy way to use jev with your coding agent for tool calling reasoning
-  <sub>`Project` · ★327 · vinilana · `TS`</sub>
+  <sub>`Project` · ★328 · vinilana · `TS`</sub>
 
 - **[jev-drone](https://github.com/RomanSlack/jev-drone)** — Camera-only simulated drone where Jev makes tactical judgements at a low rate while stabilisation and safety reflexes stay in ordinary fast code.
   <sub>`Project` · ★307 · `Py` · `choice` · `score` · `noul` · ⚠ `unverified claims`</sub>
 
 - **[quackd](https://github.com/rokbenko/roboglot)** — One CLI for all your robots. Connect them, command them, and let them work together, each with an LLM for a brain, Jev for cheaper steps. Microduck, Open Duck Mini, LeRobot, XLeRobot, AlohaMini, ToddlerBot or any ROS base. Claude, OpenAI, Gemini, Grok, or local via Ollama or vLLM. Simulator, .d
-  <sub>`Plugin` · ★304 · rokbenko · `Py`</sub>
+  <sub>`Plugin` · ★305 · rokbenko · `Py`</sub>
 
 - **[jev-mem](https://github.com/libingzheren/Jev-Mem)** — Jev-Mem: System-One Controlled Agentic Memory
-  <sub>`Project` · ★295 · libingzheren · `Py`</sub>
+  <sub>`Project` · ★302 · libingzheren · `Py`</sub>
 
 - **[jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision)** — Jev DSH 决策引擎｜面向 Agent Harness 的结构化决策插件。原生支持 DeepSeek Harness，通过 iPolloWork 支持 OpenCode、Codex Harness。
   <sub>`Plugin` · ★277 · devin-axis · `JS` · ⚠ `no licence`</sub>
 
 - **[jev-social](https://github.com/socai-io/jev-social)** — Read-only Instagram, TikTok and LinkedIn research: Jev routes the platform and selects each bounded socai CLI action from fresh browser evidence; code validates targets and preserves source links.
-  <sub>`Project` · ★244 · socai-io · `JS` · `choice` · ⚠ `3rd-party key`</sub>
+  <sub>`Project` · ★248 · socai-io · `JS` · `choice` · ⚠ `3rd-party key`</sub>
 
 - **[jevpilot](https://github.com/standardagents/jevpilot)** — A driving simulator autopilot asking two choices per tick, which short-circuits single-option questions locally instead of paying to send them.
   <sub>`Project` · ★242 · `JS` · `choice` · ⚠ `no licence`</sub>
 
 - **[fastbrowse](https://github.com/agent-labs-dev/fastbrowse)** — A fast browser agent: Jev picks each action from what is on the page, an LLM reads and plans, and every claim in an answer cites a quote from the page.
-  <sub>`Project` · ★237 · agent-labs-dev · `Py`</sub>
+  <sub>`Project` · ★238 · agent-labs-dev · `Py`</sub>
 
 - **[jev-trade](https://github.com/aowang-ai/jev-trade)** — Live Jev trader on Hyperliquid
-  <sub>`Project` · ★231 · aowang-ai · `TS`</sub>
+  <sub>`Project` · ★234 · aowang-ai · `TS`</sub>
 
 - **[hyperedit](https://github.com/kevinbadi/hyperedit)** — An AI video editor routing an editing instruction to an operation, a target clip and a track, with a keyword router as fallback.
-  <sub>`Project` · ★226 · `TS` · `choice` · `noul` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★228 · `TS` · `choice` · `noul` · ⚠ `no licence`</sub>
 
 - **[systemoneharness](https://github.com/HarnessRouter/SystemOneHarness)** — The system one Harness for system one models
-  <sub>`Project` · ★211 · harnessrouter · `Py`</sub>
+  <sub>`Project` · ★205 · harnessrouter · `Py`</sub>
+
+- **[neo4jev](https://github.com/jexp/neo4jev)** — Puts Jev inside a knowledge graph traversal: at each node it decides which edge is most worth following.
+  <sub>`Project` · ★193 · `Py` · `choice`</sub>
 
 - **[system1-agents](https://github.com/ThinkFlowLab/system1-agents)** — System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use, computer use, games and robotics
   <sub>`Project` · ★192 · thinkflowlab · `Py`</sub>
-
-- **[neo4jev](https://github.com/jexp/neo4jev)** — Puts Jev inside a knowledge graph traversal: at each node it decides which edge is most worth following.
-  <sub>`Project` · ★190 · `Py` · `choice`</sub>
 
 - **[interlinked-cli](https://github.com/QuentinCody/interlinked-cli)** — The harness for your harness. Local hooks, taste enforcement, and developer observability for AI coding agents (Claude Code, Codex, Cursor, Copilot CLI).
   <sub>`Plugin` · ★185 · quentincody · `TS`</sub>
 
 - **[pi-jev](https://github.com/y0usaf/pi-jev)** — A decision layer for a coding agent: a measured tool-call gate plus a typed ask for calibrated answers.
-  <sub>`Plugin` · ★170 · y0usaf · `TS`</sub>
+  <sub>`Plugin` · ★172 · y0usaf · `TS`</sub>
 
 - **[macbrow](https://github.com/timpratim/macbrow)** — Hands free Mac and Browser control powered by Gradium
   <sub>`Project` · ★164 · timpratim · `Py`</sub>
 
 - **[jev-guard](https://github.com/leepokai/jev-guard)** — Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP.
-  <sub>`Plugin` · ★159 · leepokai · `JS`</sub>
+  <sub>`Plugin` · ★161 · leepokai · `JS`</sub>
 
 - **[skillranker](https://github.com/Dicklesworthstone/skillranker)** — Ranks an agent's skills for the next step using live session context, with Claude Code hooks.
-  <sub>`Plugin` · ★150 · dicklesworthstone · `Rs`</sub>
+  <sub>`Plugin` · ★154 · dicklesworthstone · `Rs`</sub>
 
 - **[jev-browser](https://github.com/Ying-Kai-Liao/jev-browser)** — Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP server.
   <sub>`Project` · ★139 · ying-kai-liao · `JS`</sub>
 
+- **[jev-webmcp-extension](https://github.com/sdras/jev-webmcp-extension)** — A small extension that demos the combination of Jev x WebMCP
+  <sub>`Plugin` · ★136 · sdras · `JS`</sub>
+
 - **[jev-use](https://github.com/savka777/jev-use)** — Say it, and your Mac does it. A computer-use harness on Jev that reads the screen through Accessibility. Fast, no vision model
   <sub>`Project` · ★135 · savka777 · `Swift`</sub>
 
-- **[jev-webmcp-extension](https://github.com/sdras/jev-webmcp-extension)** — A small extension that demos the combination of Jev x WebMCP
-  <sub>`Plugin` · ★135 · sdras · `JS`</sub>
-
 - **[jev-chat: a tool-calling chatbot with no LLM](https://github.com/w3cj/jev-chat)** — A chat bot that does tool calling with no language model anywhere: one request asks the request kind, the tool, and every tool's arguments at once.
-  <sub>`Project` · ★127 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★128 · `TS` · `choice` · `noul`</sub>
 
 - **[windtunnel](https://github.com/nekuda-ai/WindTunnel)** — A WebMCP benchmark, measures WebMCP against other browser-agent interfaces.
-  <sub>`Benchmark` · ★95 · nekuda-ai · `TS`</sub>
+  <sub>`Benchmark` · ★96 · nekuda-ai · `TS`</sub>
+
+- **[jev-use](https://github.com/shitianfang/jev-use)** — An agent plugin that hands steps needing no text output to Jev instead of the main model.
+  <sub>`Plugin` · ★89 · shitianfang · `JS`</sub>
 
 - **[jev-libero](https://github.com/Dimweaker/jev-libero)** — Fine-grained robot control with Jev, physics previews, and configurable LIBERO tasks.
   <sub>`Project` · ★87 · dimweaker · `Py`</sub>
-
-- **[jev-use](https://github.com/shitianfang/jev-use)** — An agent plugin that hands steps needing no text output to Jev instead of the main model.
-  <sub>`Plugin` · ★87 · shitianfang · `JS`</sub>
 
 - **[jev-desktop](https://github.com/yikangy873-gif/jev-desktop)** — TypeSafe Jev action selection inside Codex Computer Use
   <sub>`Plugin` · ★79 · yikangy873-gif · `JS`</sub>
@@ -184,10 +184,10 @@ Every catalogued example of this decision — 230 of them, official first, then 
   <sub>`Project` · ★64 · lykycy123 · `Py`</sub>
 
 - **[laya-jev-GraphRAG](https://github.com/bodepudimuneendra-netizen/ConsciousDB)** — Agentic GraphRAG engine using swappable System One decision models (local Laya / cloud Jev). Features a complete 4-phase pipeline (Ingestion, Pre-Retrieval, Traversal, Post-Retrieval) and evaluation across Neo4j, Memgraph, Apache AGE, and Kùzu driven by a custom A* traversal algorithm.
-  <sub>`Project` · ★58 · bodepudimuneendra-netizen · `Py`</sub>
+  <sub>`Project` · ★59 · bodepudimuneendra-netizen · `Py`</sub>
 
 - **[Jev_Star](https://github.com/sc2musa/Jev_Star)** — StarCraft II macro and micro with Jev selecting actions and optional LLM planning, with a paper and full recorded winning games.
-  <sub>`Project` · ★56 · sc2musa · `Py` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★58 · sc2musa · `Py` · ⚠ `no licence`</sub>
 
 - **[Jevbridge](https://github.com/tacticocc/Jevbridge)** — ACP and MCP adapter that bridges TypeSafe Jev with any LLM — computer use and typed decisions alongside Codex, Claude, Grok, and OpenCode.
   <sub>`Plugin` · ★53 · gamesonrblx · `TS`</sub>
@@ -211,7 +211,7 @@ Every catalogued example of this decision — 230 of them, official first, then 
   <sub>`Plugin` · ★44 · goldenloaf24h · `TS`</sub>
 
 - **[jev-harness](https://github.com/TypeSafeAI/jev-harness)** — A custom coding harness for TypeSafe AI's Jev: an LLM proposes, Jev answers narrow questions, code decides, every step leaves a receipt.
-  <sub>`Project` · ★43 · typesafeai · `TS`</sub>
+  <sub>`Project` · ★44 · typesafeai · `TS`</sub>
 
 - **[jev-cua](https://github.com/ronadin2002/jev-cua)** — Voice and text control for macOS. One floating bar, live UI action selection with Jev, and a continuous observe–act–verify loop.
   <sub>`Project` · ★42 · ronadin2002 · `Swift` · ⚠ `no licence`</sub>
@@ -219,14 +219,14 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[OneVOneJev](https://github.com/emrickgarrett/OneVOneJev)** — A browser 1v1 FPS where every decision tick judges movement, view angle, aim, fire and jump.
   <sub>`Project` · ★42 · `TS` · `choice` · ⚠ `code untested` `no licence`</sub>
 
+- **[jev-doom-agent](https://github.com/lukaske/jev-doom-agent)** — A browser-native Doom agent experiment with structured spatial state, composable AI controls, live decision telemetry, and a Chocolate Doom WebAssembly runtime.
+  <sub>`Project` · ★40 · lukaske · `TS` · ⚠ `no licence`</sub>
+
 - **[JevScout](https://github.com/hqman/JevScout)** — A coding-agent skill that hunts jobs on real company sites: Chrome sees and acts, Jev scores every link and posting, and the host LLM never picks what to click.
   <sub>`Plugin` · ★39 · hqman · `Py` · ⚠ `no licence`</sub>
 
-- **[jev-doom-agent](https://github.com/lukaske/jev-doom-agent)** — A browser-native Doom agent experiment with structured spatial state, composable AI controls, live decision telemetry, and a Chocolate Doom WebAssembly runtime.
-  <sub>`Project` · ★38 · lukaske · `TS` · ⚠ `no licence`</sub>
-
 - **[ego-jev](https://github.com/jiangkoumo/ego-decision-layer)** — Drive the ego lite browser with Jev (TypeSafe System One): one indexed element table in, one operation + target out, single process. ~2x faster than a per-step LLM loop in our measurements.
-  <sub>`Project` · ★34 · jiangkoumo · `JS`</sub>
+  <sub>`Project` · ★36 · jiangkoumo · `JS`</sub>
 
 - **[pi-jev-auto-mode](https://github.com/jomatsu/pi-jev-auto-mode)** — Jev (TypeSafe System One) backed auto mode for the Pi coding agent: semantically auto-approves bash, write, and edit tool calls and fails closed when a decision cannot be made.
   <sub>`Project` · ★34 · jomatsu · `TS`</sub>
@@ -234,14 +234,14 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[jevgpt](https://github.com/Bewinxed/jevgpt)** — A chatbot built on a model that cannot generate text (TypeSafe AI's Jev, driven autoregressively)
   <sub>`Project` · ★32 · bewinxed · `TS`</sub>
 
-- **[laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)** — Local, open-source Jev alternative: browser agent decisions with Laya (System One model) on your own machine. No cloud, no API key. Playwright/CDP, MCP-friendly.
-  <sub>`Jev-like alternative` · ★30 · chenneyzhuang · `Py` · ⚠ `not Jev itself`</sub>
-
 - **[CUA-JEV](https://github.com/ZJU-REAL/CUA-JEV)** — Jev for Computer Use
-  <sub>`Project` · ★29 · zju-real · `Py`</sub>
+  <sub>`Project` · ★31 · zju-real · `Py`</sub>
 
 - **[jev-macos-loop](https://github.com/jcpsimmons/jev-macos-loop)** — Open-source macOS AI computer use and native GUI automation on Apple silicon. Jev + OmniParser CoreML + Apple Vision OCR. Bring your own OpenRouter, Vercel AI Gateway, or TypesafeAI token.
-  <sub>`Project` · ★29 · jcpsimmons · `JS`</sub>
+  <sub>`Project` · ★31 · jcpsimmons · `JS`</sub>
+
+- **[laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)** — Local, open-source Jev alternative: browser agent decisions with Laya (System One model) on your own machine. No cloud, no API key. Playwright/CDP, MCP-friendly.
+  <sub>`Jev-like alternative` · ★30 · chenneyzhuang · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[tsai-sc](https://github.com/phyous/tsai-sc)** — Drives a 1990s real-time strategy game through keyboard and mouse, recording the action probabilities.
   <sub>`Project` · ★29 · phyous · `Py`</sub>
@@ -261,14 +261,14 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[jev-reflex-autonomy-lab](https://github.com/khordoo/jev-reflex-autonomy-lab)** — Multi-drone autonomy lab demonstrating TypeSafe Jev reflex decisions with optional System 2 strategy guidance.
   <sub>`Project` · ★25 · khordoo · `TS`</sub>
 
-- **[dsh-jev](https://github.com/buberlo/dsh-jev)** — Jev-powered decision layer for DeepSeek Harness
-  <sub>`Plugin` · ★24 · buberlo · `TS` · ⚠ `archived`</sub>
-
 - **[jev-ultrafast-mcp](https://github.com/jiawei686/jev-ultrafast-mcp)** — Hand a whole browser task off in one call: a decision model drives the page server-side, so a flow costs one call, not a turn per click. Ref-based element tables, code-checked assertions, zero-model macro replay, over the Chrome DevTools Protocol.
-  <sub>`Plugin` · ★24 · jiawei686 · `Py`</sub>
+  <sub>`Plugin` · ★25 · jiawei686 · `Py`</sub>
 
 - **[playjev](https://github.com/filedcom/playjev)** — Fast, typed browser automation powered by Jev and Playwright
-  <sub>`Project` · ★24 · filedcom · `TS`</sub>
+  <sub>`Project` · ★25 · filedcom · `TS`</sub>
+
+- **[dsh-jev](https://github.com/buberlo/dsh-jev)** — Jev-powered decision layer for DeepSeek Harness
+  <sub>`Plugin` · ★24 · buberlo · `TS` · ⚠ `archived`</sub>
 
 - **[public-browser](https://github.com/Silbercue/public-browser)** — Lets Claude Code and Cursor drive Chrome. Browse your real profile: -30% tokens, -25% cost, -41% tool calls, -34% tool defs, +40% faster. Direct CDP, a11y-tree refs, server-side plan executor. MIT, no paid tier.
   <sub>`Plugin` · ★23 · silbercue · `TS` · ⚠ `unverified claims`</sub>
@@ -279,11 +279,17 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[OmniJev](https://github.com/shapsider/OmniJev)** — OmniJev — multimodal finite-choice decision interface and MuJoCo embodied workbench: trajectory replays, decision probes, benchmark panels, 60s walkthrough.
   <sub>`Project` · ★22 · shapsider · `Py`</sub>
 
+- **[jev-bot](https://github.com/bl888m/jev-bot)** — JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default
+  <sub>`Project` · ★21 · bl888m · `Py`</sub>
+
 - **[jev-code](https://github.com/rhighs/jev-code)** — Interactive TypeScript coding CLI powered by Jev typed decisions and constrained AST generation.
   <sub>`Project` · ★21 · rhighs · `TS`</sub>
 
 - **[jcr](https://github.com/NiazMorshed2007/jcr)** — A Jev-powered resolver for agent harnesses to find deterministic commands and their context in a nested capability tree.
   <sub>`Project` · ★20 · niazmorshed2007 · `JS`</sub>
+
+- **[jev-engineering](https://github.com/eugeniughelbur/jev-engineering)** — The decision layer for AI agents. Typed, calibrated decisions in ~400ms for two hundredths of a cent: gate tool calls, route models, rank options. With the 300-call injection test that found what breaks.
+  <sub>`Project` · ★20 · eugeniughelbur · `Py`</sub>
 
 - **[jevalyn](https://github.com/Ray-Hughes/jevalyn)** — The decision layer for your Rails app. A Rails-native wrapper around TypeSafe's Jev System One API: typed, calibrated decisions in your control flow.
   <sub>`Project` · ★20 · ray-hughes · `Rb`</sub>
@@ -291,20 +297,14 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[ego-jev](https://github.com/ZephyrDeng/ego-jev)** — Jev (TypeSafe System One) inner loop for ego-browser — one ~0.4s typed decision per DOM step instead of an LLM turn. Agent skill for ego lite.
   <sub>`Plugin` · ★19 · zephyrdeng · `JS`</sub>
 
-- **[jev-bot](https://github.com/bl888m/jev-bot)** — JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default
-  <sub>`Project` · ★19 · bl888m · `Py`</sub>
+- **[jev-mobile](https://github.com/Friedjof/jev-mobile)** — Fast structured Android control loops with TypeSafe Jev and Mobile MCP
+  <sub>`Plugin` · ★19 · friedjof · `Py`</sub>
 
 - **[jevscape](https://github.com/Skyvern-AI/jevscape)** — RuneBench harness for TypeSafe's Jev: bounded action catalog, tick-mode controller and a live dashboard
   <sub>`Project` · ★19 · skyvern-ai · `TS` · ⚠ `no licence`</sub>
 
 - **[discern](https://github.com/doeixd/discern)** — Craft Type-Safe Uncertainty-aware semantic pattern matching, control flow, and smart procedures for Effect DecisionModel and Jev
   <sub>`Project` · ★18 · doeixd · `TS`</sub>
-
-- **[jev-engineering](https://github.com/eugeniughelbur/jev-engineering)** — The decision layer for AI agents. Typed, calibrated decisions in ~400ms for two hundredths of a cent: gate tool calls, route models, rank options. With the 300-call injection test that found what breaks.
-  <sub>`Project` · ★18 · eugeniughelbur · `Py`</sub>
-
-- **[jev-mobile](https://github.com/Friedjof/jev-mobile)** — Fast structured Android control loops with TypeSafe Jev and Mobile MCP
-  <sub>`Plugin` · ★17 · friedjof · `Py`</sub>
 
 - **[mario-jev](https://github.com/shantanugoel/mario-jev)** — A prototype that plays Super Mario Bros.: Jev reads structured RAM observations and answers focused questions about moving and jumping, and code turns the answers into controller buttons.
   <sub>`Project` · ★17 · shantanugoel · `Py` · ⚠ `no licence`</sub>
@@ -315,29 +315,29 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[jev-agent-browser](https://github.com/forvela/jev-agent-browser)** — Fast, bounded browser agents powered by Jev and agent-browser — typed actions, research, classification, and safe orchestration.
   <sub>`Project` · ★16 · forvela · `JS`</sub>
 
+- **[agent-chaperone](https://github.com/agent-chaperone/agent-chaperone)** — Screens an AI agent's tool calls before they run and tool results before the agent reads them. An MCP proxy plus a hooks adapter for a client's built-in tools.
+  <sub>`Plugin` · ★15 · agent-chaperone · `TS`</sub>
+
 - **[jev-askable-arm](https://github.com/TarunTomar122/jev-askable-arm)** — Zero-shot English goals on a sim Franka. Jev chains hardcoded primitives.
   <sub>`Project` · ★15 · taruntomar122 · `Py`</sub>
 
 - **[jev-harness](https://github.com/AntonioCoppe/jev-harness)** — Decision harness for TypeSafe Jev — confidence gates, shadow mode, recipes, and evals. Claude CLI 48.9s → Jev 1.3s on the same row-filter job.
   <sub>`Project` · ★15 · antoniocoppe · `TS`</sub>
 
-- **[agent-chaperone](https://github.com/agent-chaperone/agent-chaperone)** — Screens an AI agent's tool calls before they run and tool results before the agent reads them. An MCP proxy plus a hooks adapter for a client's built-in tools.
-  <sub>`Plugin` · ★14 · agent-chaperone · `TS`</sub>
+- **[super-jev](https://github.com/Kevthetech143/super-jev)** — A small, extensible decision-to-action harness for TypeSafe Jev
+  <sub>`Project` · ★15 · kevthetech143 · `Py`</sub>
 
 - **[jev-autopilot](https://github.com/arielweinberger/jev-autopilot)** — This demo uses Jev from TypeSafe AI to autonomously fly a drone in a random city from point A to point B, avoiding obstacles along the way. A trip costs $0.01.
   <sub>`Project` · ★14 · arielweinberger · `TS` · ⚠ `no licence`</sub>
 
-- **[super-jev](https://github.com/Kevthetech143/super-jev)** — A small, extensible decision-to-action harness for TypeSafe Jev
-  <sub>`Project` · ★14 · kevthetech143 · `Py`</sub>
+- **[pi-heed](https://github.com/Nyarlathoteppppp/pi-heed)** — Runtime constraints for the pi coding agent: checks every side-effecting tool call against what you said, before it runs. Powered by TypeSafe Jev.
+  <sub>`Project` · ★14 · nyarlathoteppppp · `TS`</sub>
 
 - **[azdaja](https://github.com/kubet/azdaja)** — Minimal harness-agnostic recursive language model layer — one binary, Python + llm()
   <sub>`Project` · ★13 · kubet · `Py`</sub>
 
-- **[jev-browser](https://github.com/tontoko/jev-browser)** — One grounded Jev/Playwright core: typed SDK, persistent CLI, and MCP server with native browser operations and deterministic assertions.
+- **[jev-browser](https://github.com/polku-learning/jev-browser)** — One grounded Jev/Playwright core: typed SDK, persistent CLI, and MCP server with native browser operations and deterministic assertions.
   <sub>`Project` · ★13 · tontoko · `JS`</sub>
-
-- **[pi-heed](https://github.com/Nyarlathoteppppp/pi-heed)** — Runtime constraints for the pi coding agent: checks every side-effecting tool call against what you said, before it runs. Powered by TypeSafe Jev.
-  <sub>`Project` · ★13 · nyarlathoteppppp · `TS`</sub>
 
 - **[dsh-jev](https://github.com/zhangxaochen/dsh-jev)** — Jev (System One decision model) plugin suite for DeepSeek Harness (dsh)
   <sub>`Plugin` · ★12 · zhangxaochen · `TS`</sub>
@@ -378,6 +378,9 @@ Every catalogued example of this decision — 230 of them, official first, then 
 - **[jev-layer](https://github.com/typakon4/jev-layer)** — Portable System-1 decision layer for agent harnesses with host-owned routing, receipts, replay, and fail-open integrations.
   <sub>`Integration` · ★9 · typakon4 · `JS`</sub>
 
+- **[reflex](https://github.com/kaustav1996/reflex)** — A coding agent and personal assistant with System One reflexes (TypeSafe Jev) on top of the Pi coding agent
+  <sub>`Plugin` · ★9 · kaustav1996 · `TS`</sub>
+
 - **[AskJev](https://github.com/ranjan2829/AskJev)** — AskJev — Jev autopilot for any website + guard on irreversible clicks (TypeSafe System One, not Claude)
   <sub>`Project` · ★8 · ranjan2829 · `TS`</sub>
 
@@ -401,9 +404,6 @@ Every catalogued example of this decision — 230 of them, official first, then 
 
 - **[jev-skills](https://github.com/eran-broder/jev-skills)** — Skills without the context tax. Claude Code and Codex plugin: TypeSafe's Jev decides on every turn which skills the model sees. Always-on context cost: 0 tokens.
   <sub>`Plugin` · ★8 · eran-broder · `TS`</sub>
-
-- **[reflex](https://github.com/kaustav1996/reflex)** — A coding agent and personal assistant with System One reflexes (TypeSafe Jev) on top of the Pi coding agent
-  <sub>`Plugin` · ★8 · kaustav1996 · `TS`</sub>
 
 - **[slidepilot](https://github.com/harshil1712/slidepilot)** — Voice-driven semantic auto-advance for Slidev, powered by Cloudflare Agents and TypeSafe AI Jev
   <sub>`Project` · ★8 · harshil1712 · `TS`</sub>

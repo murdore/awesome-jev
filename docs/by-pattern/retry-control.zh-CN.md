@@ -16,7 +16,7 @@ _判断失败的步骤是否值得重试。_
   <sub>`开源项目` · ★6 · Really Artificial · `JS` · `choice` · `score` · `noul` · ⚠ `仅一次提交` `疑似 AI 生成`</sub>
 
 - **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)** — 给 Spring WebFlux 的非阻塞 Starter，实现一个语义熔断器来检测静默故障。 <sub>(机翻)</sub>
-  <sub>`插件` · ★2 · vicente-md · `Java`</sub>
+  <sub>`插件` · ★6 · vicente-md · `Java`</sub>
 
 - **[jev-reasoning-navigator](https://github.com/AndreuVM/praxeon)** — JEV 推理导航器：面向自主 LLM 智能体的认知监督、防止循环与反幻觉引擎。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★1 · andreuvm · `Py` · ⚠ `无许可证`</sub>

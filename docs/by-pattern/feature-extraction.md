@@ -10,7 +10,7 @@ Every catalogued example of this decision — 8 of them, official first, then ro
   <sub>`Official docs` · `Py`</sub>
 
 - **[nimble](https://github.com/bespokelabsai/nimble)** — Local typed decisions, contrastive data curation, and model evaluation.
-  <sub>`Project` · ★2,344 · bespokelabsai · `Py` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★2,357 · bespokelabsai · `Py` · ⚠ `no licence`</sub>
 
 - **[jev-align](https://github.com/sutro-sh/jev-align)** — Builds calibrated decision functions from human feedback.
   <sub>`Project` · ★323 · sutro-sh · `Py`</sub>
@@ -19,7 +19,7 @@ Every catalogued example of this decision — 8 of them, official first, then ro
   <sub>`Project` · ★136 · `TS` · `choice` · `score`</sub>
 
 - **[jev-curate](https://github.com/AkashPriyadarshii/jev-curate)** — Curates training data: JSONL and Parquet rows are judged on quality, relevance and risk before deciding what reaches downstream training.
-  <sub>`Project` · ★117 · `Rs` · `score` · `noul`</sub>
+  <sub>`Project` · ★118 · `Rs` · `score` · `noul`</sub>
 
 - **[tiershift](https://github.com/iamvatsalpatel/tiershift)** — Shift every LLM call to the cheapest model that can handle it. Routing decided by TypeSafe Jev in ~180 ms. No training data. Policy in plain YAML. TypeScript and Python.
   <sub>`Project` · ★3 · iamvatsalpatel · `TS`</sub>
