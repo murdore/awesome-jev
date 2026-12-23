@@ -7,22 +7,22 @@ _Decide which tool calls and results still matter so stale context can be droppe
 Every catalogued example of this decision — 34 of them, official first, then rows with code, then by stars. The same rows, with caveats, are in [the index](../../README.md#context-compaction); [the site](https://kydlikebtc.github.io/awesome-jev/?p=context-compaction&lang=en) can filter them further by language, primitive and kind.
 
 - **[Hermes Agent: Jev compaction evaluation](https://github.com/NousResearch/hermes-agent)** — Ported the Jev compaction approach, measured it against their shipping summariser, and published the conclusion not to adopt it.
-  <sub>`Benchmark` · ★273,448 · `Py` · `noul`</sub>
+  <sub>`Benchmark` · ★275,627 · `Py` · `noul`</sub>
 
 - **[jcode: memory recall without embeddings](https://github.com/1jehuang/jcode)** — Replaces the whole retrieval stack for memory recall — no embeddings, no BM25, no reranker — with one batched Noul per candidate memory.
-  <sub>`Project` · ★22,643 · `Rs` · `noul`</sub>
+  <sub>`Project` · ★23,863 · `Rs` · `noul`</sub>
 
 - **[fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction)** — A Claude Code plugin that replaces the compaction summary with per-item decisions: stale tool calls are dropped or truncated, everything kept stays verbatim.
-  <sub>`Plugin` · ★8,073 · tamaratran · `TS` · `noul`</sub>
+  <sub>`Plugin` · ★8,077 · tamaratran · `TS` · `noul`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)** — Nine agent skills plus a CLI covering model routing, memory filtering, turn retention, one-of-many skill selection and next-action choice.
-  <sub>`Plugin` · ★1,395 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★1,409 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[compact-adviser](https://github.com/kunchenguid/compact-adviser)** — "Work appears completed or recorded. Run /compact to save tokens."
-  <sub>`Project` · ★236 · kunchenguid · `TS`</sub>
+  <sub>`Project` · ★237 · kunchenguid · `TS`</sub>
 
 - **[jev-pruner](https://github.com/tamaratran/jev-pruner)** — Trims long shell output before the model sees it, asking one Noul per chunk.
-  <sub>`Plugin` · ★171 · tamaratran · `TS` · `noul`</sub>
+  <sub>`Plugin` · ★172 · tamaratran · `TS` · `noul`</sub>
 
 - **[Winnow](https://github.com/GhalebDweikat/winnow)** — Context garbage collection for Claude Code: when Read, Bash or Grep dump a wall of output, each chunk is judged for relevance to the current task.
   <sub>`Plugin` · ★117 · `Py` · `noul`</sub>
@@ -34,7 +34,7 @@ Every catalogued example of this decision — 34 of them, official first, then r
   <sub>`Plugin` · ★32 · compozy · `TS`</sub>
 
 - **[claude-jev](https://github.com/0x7067/claude-jev)** — Claude Code plugin: Jev for rule checks, verbatim compaction, and prompt routing
-  <sub>`Plugin` · ★28 · 0x7067 · `Py`</sub>
+  <sub>`Plugin` · ★29 · 0x7067 · `Py`</sub>
 
 - **[lcc](https://github.com/lucasmartins-ai/lcc)** — Local Context Compiler (lcc): clean, dedupe and compact prompt context before it reaches the model, then report every block dropped, the cache tokens a pass invalidates and when pruning pays off. Runs offline with a local 1K decision model. MIT, no API key, zero telemetry.
   <sub>`Project` · ★21 · lucasmartins-ai · `Py`</sub>
@@ -42,17 +42,17 @@ Every catalogued example of this decision — 34 of them, official first, then r
 - **[omp-jev-compaction](https://github.com/jerryfane/omp-jev-compaction)** — Verbatim Jev-scored context reduction for omp, over TypeSafe or OpenRouter
   <sub>`Project` · ★15 · jerryfane · `TS`</sub>
 
+- **[fast-dev-compaction](https://github.com/leonaaardob/fast-dev-compaction)** — Codex plugin: verbatim Jev-guided context restoration around session compaction. Port of tamaratran/fast-jev-compaction to Codex lifecycle hooks.
+  <sub>`Plugin` · ★14 · leonaaardob · `TS`</sub>
+
 - **[dsh-jev-tools](https://github.com/HorusJiang/dsh-jev-tools)** — Jev judgment, not generation: prune long tool output, screen fetched pages for injected instructions, and gate completion claims inside DeepSeek Harness.
   <sub>`Plugin` · ★13 · horusjiang · `TS`</sub>
 
-- **[fast-dev-compaction](https://github.com/leonaaardob/fast-dev-compaction)** — Codex plugin: verbatim Jev-guided context restoration around session compaction. Port of tamaratran/fast-jev-compaction to Codex lifecycle hooks.
-  <sub>`Plugin` · ★13 · leonaaardob · `TS`</sub>
-
-- **[pi-jev-context](https://github.com/Nyarlathoteppppp/pi-jev-context)** — Model performance first. Token savings second. A Pi extension with freshness-aware read dedupe, Jev log filtering, and searchable verbatim recall. Keeps existing message history intact.
-  <sub>`Plugin` · ★12 · nyarlathoteppppp · `TS`</sub>
-
 - **[pi-jev](https://github.com/iefnaf/pi-jev)** — Pi extension suite powered by Jev: selective context compaction and model routing
   <sub>`Plugin` · ★11 · iefnaf · `TS`</sub>
+
+- **[pi-jev-context](https://github.com/Nyarlathoteppppp/pi-jev-context)** — Model performance first. Token savings second. A Pi extension with freshness-aware read dedupe, Jev log filtering, and searchable verbatim recall. Keeps existing message history intact.
+  <sub>`Plugin` · ★11 · nyarlathoteppppp · `TS`</sub>
 
 - **[jev-compact](https://github.com/fatelei/jev-compact)** — Jev-scored context compaction for OpenAI Codex CLI — scores every tool call before compaction and restores critical tool outputs verbatim after it
   <sub>`Plugin` · ★9 · fatelei · `TS`</sub>

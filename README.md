@@ -128,13 +128,13 @@ Independent measurement reports in the catalogue, including **negative results**
 
 - **[Hermes Agent: Jev compaction evaluation](https://github.com/NousResearch/hermes-agent)**<br>
   Ported the Jev compaction approach, measured it against their shipping summariser, and published the conclusion not to adopt it.<br>
-  <sub>`Benchmark` · ★273,448 · `Py` · `noul`</sub>
+  <sub>`Benchmark` · ★275,627 · `Py` · `noul`</sub>
 
   > The single most credible row in this catalog. Recall came out below their existing summariser, and at a matched context budget it tied plain recency ordering. Cost was genuinely far lower. Publishing a negative result on a hyped model is rare.
 
 - **[worldmonitor: news threat classification](https://github.com/koala73/worldmonitor)**<br>
   Two Choice questions over threat level and category, held in shadow mode after a blind evaluation found Jev merely tied the incumbent model.<br>
-  <sub>`Benchmark` · ★95,163 · `TS` · `choice`</sub>
+  <sub>`Benchmark` · ★96,078 · `TS` · `choice`</sub>
 
   **Caveats:** `shadow mode`
 
@@ -142,7 +142,7 @@ Independent measurement reports in the catalogue, including **negative results**
 
 - **[no-mistakes: Jev review pre-brief, measured and retired](https://github.com/kunchenguid/no-mistakes/pull/1165)**<br>
   One Score per candidate file to pre-brief code review — measured twice, then removed: more billed input for essentially no wall-clock gain, and offline replay showed the candidate list could not reach where review findings land.<br>
-  <sub>`Benchmark` · ★9,413 · `Go` · `score`</sub>
+  <sub>`Benchmark` · ★9,449 · `Go` · `score`</sub>
 
   > Removed in PR #1165 (2026-09-22). Their offline measurement found the candidate generator excluded changed files by construction while nearly all review findings sit in changed files, and that per-file excerpts made the list less precise at higher token cost. The code is gone from the default branch, so this row cites the change that removed it.
 
@@ -156,7 +156,7 @@ Independent measurement reports in the catalogue, including **negative results**
 
 - **[Probing Jev's behaviour with repeated API calls](https://github.com/ahastudio/til)**<br>
   Independent Korean-language notes reporting that reversing the order of options shifted a probability enough to flip a 0.9 threshold.<br>
-  <sub>`Benchmark` · ★199 · `Py`</sub>
+  <sub>`Benchmark` · ★200 · `Py`</sub>
 
   **Caveats:** `no licence` · `unverified claims`
 
@@ -164,7 +164,7 @@ Independent measurement reports in the catalogue, including **negative results**
 
 - **[jev-arena](https://github.com/NanmiCoder/jev-arena)**<br>
   An introduction to Jev with hands-on tests: Choice, Score and Noul turn natural language into typed judgements for classification, scoring and routing, compared with DeepSeek on comment labelling, speed and results, with CSV import, replay and offline reports.<br>
-  <sub>`Benchmark` · ★127 · nanmicoder · `JS`</sub>
+  <sub>`Benchmark` · ★128 · nanmicoder · `JS`</sub>
 
 - **[windtunnel](https://github.com/nekuda-ai/WindTunnel)**<br>
   A WebMCP benchmark, measures WebMCP against other browser-agent interfaces.<br>
@@ -484,31 +484,31 @@ _Which tool or action the agent should call next._
 
 - **[ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)**<br>
   An AI Hedge Fund Team<br>
-  <sub>`Integration` · ★65,133 · virattt · `Py`</sub>
+  <sub>`Integration` · ★65,250 · virattt · `Py`</sub>
 
 - **[Cua driver: jev-use example](https://github.com/trycua/cua/tree/main/libs/cua-driver/examples/jev-use)**<br>
   Computer-use action selection in Python and TypeScript: Jev picks the next browser action from an immutable candidate set, with reobserve and abstain as reserved options.<br>
-  <sub>`Project` · ★36,027 · `Py` · `TS` · `choice`</sub>
+  <sub>`Project` · ★36,885 · `Py` · `TS` · `choice`</sub>
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)**<br>
   Three independently installable Claude Code plugins — guardrails, model router and skill suggestion — each with its own hooks and tests.<br>
-  <sub>`Plugin` · ★35,048 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★35,194 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[Composio TypeSafe provider](https://github.com/ComposioHQ/composio/tree/next/python/providers/typesafe)**<br>
   Compiles a tool catalogue into questions and reconstructs tool calls from the answers, with typed errors for abstention and confirmation-required cases.<br>
-  <sub>`Project` · ★31,620 · `Py` · `choice`</sub>
+  <sub>`Project` · ★31,727 · `Py` · `choice`</sub>
 
 - **[agent-desktop](https://github.com/vercel-labs/agent-desktop)**<br>
   Desktop automation that reads the system accessibility tree and decides which button, menu or field to act on next.<br>
-  <sub>`Project` · ★29,129 · `Rs` · `choice` · `noul`</sub>
+  <sub>`Project` · ★29,469 · `Rs` · `choice` · `noul`</sub>
 
 - **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)**<br>
   Two-stage MCP tool search: a wide Choice coarse-ranks the whole catalogue, then a shortlist gets full descriptions plus one Noul each to decide whether it does the job at all.<br>
-  <sub>`Project` · ★29,021 · `Py` · `choice` · `noul`</sub>
+  <sub>`Project` · ★29,093 · `Py` · `choice` · `noul`</sub>
 
 - **[jev-ultrafast](https://github.com/browser-use/jev-ultrafast)**<br>
   A high-speed browser agent from Browser Use: Jev decides the operation and which element to act on, and a small LLM is called only when text must be typed.<br>
-  <sub>`Project` · ★25,078 · Browser Use · `Py` · `choice`</sub>
+  <sub>`Project` · ★25,114 · Browser Use · `Py` · `choice`</sub>
 
   **Caveats:** `vendor numbers`
 
@@ -534,31 +534,31 @@ _Classify what the user wants and send the request down the right branch._
 
 - **[AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe)**<br>
   Seven production blocks — choice, score, yes/no, ask-many, route, pick-best, filter — with a UTF-8 byte budget, verbatim wire capture and eleven test files.<br>
-  <sub>`Project` · ★188,538 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★188,682 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[Airflow LLMBranchOperator with Jev](https://airflow.apache.org/docs/apache-airflow-providers-common-ai/stable/index.html)**<br>
   Turns downstream task ids into a choice option set, with a minimum-confidence gate that routes uncertain runs to a human.<br>
-  <sub>`Integration` · ★47,952 · `Py` · `choice`</sub>
+  <sub>`Integration` · ★48,056 · `Py` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)**<br>
   Seven distinct email decisions, each with its own separately chosen threshold, falling back to the normal LLM on any error.<br>
-  <sub>`Project` · ★13,394 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★13,437 · `TS` · `choice` · `noul`</sub>
 
 - **[jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)**<br>
   An Android reply co-pilot that judges intent, timing and risk from on-screen text, while separate models handle OCR and drafting.<br>
-  <sub>`Project` · ★8,669 · `Java` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★8,727 · `Java` · `choice` · `score` · `noul`</sub>
 
 - **[Real Python: hello-jev](https://github.com/realpython/materials/tree/master/hello-jev)**<br>
   A teaching example with a deliberate control group: the same station-enquiry task written in plain Python that only accepts Y/N, next to a Noul that reads intent.<br>
-  <sub>`Tutorial` · ★5,233 · Real Python · `Py` · `noul`</sub>
+  <sub>`Tutorial` · ★5,235 · Real Python · `Py` · `noul`</sub>
 
 - **[ai-cookbook: Jev track](https://github.com/daveebbelaar/ai-cookbook)**<br>
   A graded course from a first call through each primitive, state shapes and criteria, to ticket triage and a multi-step workflow, mirroring all four official patterns.<br>
-  <sub>`Tutorial` · ★4,748 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Tutorial` · ★4,758 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[shapeshift](https://github.com/anishfn/shapeshift)**<br>
   An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.<br>
-  <sub>`Project` · ★1,095 · anishfn · `TS`</sub>
+  <sub>`Project` · ★1,099 · anishfn · `TS`</sub>
 
 **10 of 35** shown · [all 35 on one page →](docs/by-pattern/intent-routing.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=intent-routing&lang=en)
 
@@ -570,27 +570,27 @@ _Decide which tool calls and results still matter so stale context can be droppe
 
 - **[Hermes Agent: Jev compaction evaluation](https://github.com/NousResearch/hermes-agent)**<br>
   Ported the Jev compaction approach, measured it against their shipping summariser, and published the conclusion not to adopt it.<br>
-  <sub>`Benchmark` · ★273,448 · `Py` · `noul`</sub>
+  <sub>`Benchmark` · ★275,627 · `Py` · `noul`</sub>
 
 - **[jcode: memory recall without embeddings](https://github.com/1jehuang/jcode)**<br>
   Replaces the whole retrieval stack for memory recall — no embeddings, no BM25, no reranker — with one batched Noul per candidate memory.<br>
-  <sub>`Project` · ★22,643 · `Rs` · `noul`</sub>
+  <sub>`Project` · ★23,863 · `Rs` · `noul`</sub>
 
 - **[fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction)**<br>
   A Claude Code plugin that replaces the compaction summary with per-item decisions: stale tool calls are dropped or truncated, everything kept stays verbatim.<br>
-  <sub>`Plugin` · ★8,073 · tamaratran · `TS` · `noul`</sub>
+  <sub>`Plugin` · ★8,077 · tamaratran · `TS` · `noul`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)**<br>
   Nine agent skills plus a CLI covering model routing, memory filtering, turn retention, one-of-many skill selection and next-action choice.<br>
-  <sub>`Plugin` · ★1,395 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★1,409 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[compact-adviser](https://github.com/kunchenguid/compact-adviser)**<br>
   "Work appears completed or recorded. Run /compact to save tokens."<br>
-  <sub>`Project` · ★236 · kunchenguid · `TS`</sub>
+  <sub>`Project` · ★237 · kunchenguid · `TS`</sub>
 
 - **[jev-pruner](https://github.com/tamaratran/jev-pruner)**<br>
   Trims long shell output before the model sees it, asking one Noul per chunk.<br>
-  <sub>`Plugin` · ★171 · tamaratran · `TS` · `noul`</sub>
+  <sub>`Plugin` · ★172 · tamaratran · `TS` · `noul`</sub>
 
 - **[Winnow](https://github.com/GhalebDweikat/winnow)**<br>
   Context garbage collection for Claude Code: when Read, Bash or Grep dump a wall of output, each chunk is judged for relevance to the current task.<br>
@@ -606,7 +606,7 @@ _Decide which tool calls and results still matter so stale context can be droppe
 
 - **[claude-jev](https://github.com/0x7067/claude-jev)**<br>
   Claude Code plugin: Jev for rule checks, verbatim compaction, and prompt routing<br>
-  <sub>`Plugin` · ★28 · 0x7067 · `Py`</sub>
+  <sub>`Plugin` · ★29 · 0x7067 · `Py`</sub>
 
 **10 of 34** shown · [all 34 on one page →](docs/by-pattern/context-compaction.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=context-compaction&lang=en)
 
@@ -626,35 +626,35 @@ _Decide whether an action is safe to run. Defence in depth, never a security bou
 
 - **[sub2api: Jev as a moderation endpoint](https://github.com/Wei-Shaw/sub2api)**<br>
   Drops in as a moderation API by asking many parallel Noul questions in one request, one per hazard category, with an anti-injection prefix on every instruction.<br>
-  <sub>`Project` · ★47,599 · `Go` · `noul`</sub>
+  <sub>`Project` · ★48,000 · `Go` · `noul`</sub>
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)**<br>
   Three independently installable Claude Code plugins — guardrails, model router and skill suggestion — each with its own hooks and tests.<br>
-  <sub>`Plugin` · ★35,048 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★35,194 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[@langchain/typesafe](https://github.com/langchain-ai/langchainjs)**<br>
   The JavaScript counterpart of the LangChain integration, with the same classifier and middleware shapes.<br>
-  <sub>`Integration` · ★18,397 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★18,408 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[agentgateway: CI-validated LLM guardrail](https://github.com/agentgateway/agentgateway)**<br>
   Three Score questions on a shared severity scale, blocking the request when two or more cross the line, and failing closed.<br>
-  <sub>`Project` · ★6,866 · `Rs` · `score`</sub>
+  <sub>`Project` · ★7,005 · `Rs` · `score`</sub>
 
 - **[DeepChat: agent tool-permission review](https://github.com/ThinkInAIXYZ/deepchat)**<br>
   Reviews each tool call on three axes — risk level, whether the user authorised it, and an explicit prompt-injection pressure check.<br>
-  <sub>`Project` · ★6,445 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★6,461 · `TS` · `choice` · `noul`</sub>
 
 - **[atomic](https://github.com/bastani-inc/atomic)**<br>
   The verifiable coding agent runtime. Define your coding agent's process in natural language with stages, checks, and approval gates instead of hoping it follows your instructions.<br>
-  <sub>`Project` · ★895 · bastani-inc · `TS`</sub>
+  <sub>`Project` · ★898 · bastani-inc · `TS`</sub>
 
 - **[Jev-cu](https://github.com/Sac-Y/Jev-cu)**<br>
   A computer-use agent that asks which accessibility-tree element to act on, plus a separate noul for whether the action needs explicit user confirmation.<br>
-  <sub>`Project` · ★635 · `JS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★638 · `JS` · `choice` · `noul`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)**<br>
   A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.<br>
-  <sub>`Plugin` · ★604 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
 
 **10 of 138** shown · [all 138 on one page →](docs/by-pattern/safety-gating.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=safety-gating&lang=en)
 
@@ -674,15 +674,15 @@ _Check a model's output against a rubric before it reaches a user._
 
 - **[latitude-llm](https://github.com/latitude-dev/latitude-llm)**<br>
   Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.<br>
-  <sub>`Project` · ★4,773 · latitude-dev · `TS`</sub>
+  <sub>`Project` · ★4,780 · latitude-dev · `TS`</sub>
 
 - **[reticle](https://github.com/reticlehq/reticle)**<br>
   AI agents can generate code, but still struggle to understand what they build. Reticle brings Jev-style machine-native runtime perception to web & desktop applications.<br>
-  <sub>`Project` · ★1,370 · reticlehq · `TS`</sub>
+  <sub>`Project` · ★1,377 · reticlehq · `TS`</sub>
 
 - **[atomic](https://github.com/bastani-inc/atomic)**<br>
   The verifiable coding agent runtime. Define your coding agent's process in natural language with stages, checks, and approval gates instead of hoping it follows your instructions.<br>
-  <sub>`Project` · ★895 · bastani-inc · `TS`</sub>
+  <sub>`Project` · ★898 · bastani-inc · `TS`</sub>
 
 - **[JevRev](https://github.com/Alex314618-create/JevRev)**<br>
   The decision layer beside an LLM: Jev filters plans, checks progress and keeps attention on work worth continuing, while the LLM supplies breadth and implementation.<br>
@@ -690,19 +690,19 @@ _Check a model's output against a rubric before it reaches a user._
 
 - **[abide](https://github.com/coldteadotai/abide)**<br>
   Make your coding agent abide by all your project rules<br>
-  <sub>`Plugin` · ★637 · coldteadotai · `TS`</sub>
+  <sub>`Plugin` · ★639 · coldteadotai · `TS`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)**<br>
   A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.<br>
-  <sub>`Plugin` · ★604 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[vexjoy-agent](https://github.com/notque/vexjoy-agent)**<br>
   VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop.<br>
-  <sub>`Project` · ★454 · notque · `Py`</sub>
+  <sub>`Project` · ★457 · notque · `Py`</sub>
 
 - **[perch: semantic code linting](https://github.com/lakeday-org/perch)**<br>
   Tree-sitter finds and ranks methods, then user-authored YAML rules compile into nouls, with severity read as the rubric's expected value rather than the top band.<br>
-  <sub>`Project` · ★306 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★307 · `JS` · `choice` · `score` · `noul`</sub>
 
 **10 of 134** shown · [all 134 on one page →](docs/by-pattern/output-validation.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=output-validation&lang=en)
 
@@ -716,6 +716,10 @@ _Decide whether a failed step is worth retrying._
   Zero-dependency System One decision harness: 5 semantic gates saving frontier AI agent tokens on trivial errors & doom loops. Python + TypeScript + Rust. MCP-compatible.<br>
   <sub>`Plugin` · ★12 · ismaelsoilet · `Py`</sub>
 
+- **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)**<br>
+  Non-blocking Spring Boot Starter for Spring WebFlux that implements a Semantic Circuit Breaker to detect silent HTTP 200 failures using TypeSafe Jev.<br>
+  <sub>`Plugin` · ★12 · vicente-md · `Java`</sub>
+
 - **[jevswiftsdk](https://github.com/NSStudent/JevSwiftSDK)**<br>
   An independent, type-safe Swift SDK for TypeSafe Jev, with async/await, batching, retries, and SPM support.<br>
   <sub>`SDK` · ★8 · nsstudent · `Swift`</sub>
@@ -725,10 +729,6 @@ _Decide whether a failed step is worth retrying._
   <sub>`Project` · ★6 · Really Artificial · `JS` · `choice` · `score` · `noul`</sub>
 
   **Caveats:** `one commit` · `AI-written`
-
-- **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)**<br>
-  Non-blocking Spring Boot Starter for Spring WebFlux that implements a Semantic Circuit Breaker to detect silent HTTP 200 failures using TypeSafe Jev.<br>
-  <sub>`Plugin` · ★6 · vicente-md · `Java`</sub>
 
 - **[jev-reasoning-navigator](https://github.com/AndreuVM/praxeon)**<br>
   JEV Reasoning Navigator: Cognitive supervision, loop prevention, and anti-hallucination engine for autonomous LLM agents using TypeSafe AI<br>
@@ -780,15 +780,15 @@ _Use calibrated confidence to decide what a person must see._
 
 - **[Airflow LLMBranchOperator with Jev](https://airflow.apache.org/docs/apache-airflow-providers-common-ai/stable/index.html)**<br>
   Turns downstream task ids into a choice option set, with a minimum-confidence gate that routes uncertain runs to a human.<br>
-  <sub>`Integration` · ★47,952 · `Py` · `choice`</sub>
+  <sub>`Integration` · ★48,056 · `Py` · `choice`</sub>
 
 - **[Composio TypeSafe provider](https://github.com/ComposioHQ/composio/tree/next/python/providers/typesafe)**<br>
   Compiles a tool catalogue into questions and reconstructs tool calls from the answers, with typed errors for abstention and confirmation-required cases.<br>
-  <sub>`Project` · ★31,620 · `Py` · `choice`</sub>
+  <sub>`Project` · ★31,727 · `Py` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)**<br>
   Seven distinct email decisions, each with its own separately chosen threshold, falling back to the normal LLM on any error.<br>
-  <sub>`Project` · ★13,394 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★13,437 · `TS` · `choice` · `noul`</sub>
 
 **10 of 67** shown · [all 67 on one page →](docs/by-pattern/human-escalation.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=human-escalation&lang=en)
 
@@ -808,37 +808,37 @@ _Pick which downstream model or tier should handle a request._
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)**<br>
   Three independently installable Claude Code plugins — guardrails, model router and skill suggestion — each with its own hooks and tests.<br>
-  <sub>`Plugin` · ★35,048 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★35,194 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[@langchain/typesafe](https://github.com/langchain-ai/langchainjs)**<br>
   The JavaScript counterpart of the LangChain integration, with the same classifier and middleware shapes.<br>
-  <sub>`Integration` · ★18,397 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★18,408 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)**<br>
   Nine agent skills plus a CLI covering model routing, memory filtering, turn retention, one-of-many skill selection and next-action choice.<br>
-  <sub>`Plugin` · ★1,395 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★1,409 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[jev-review](https://github.com/devagrawal09/jev-review)**<br>
   Pre-screens code review with Jev to surface high-risk changes for a more expensive model or a person, with a local dashboard.<br>
-  <sub>`Project` · ★712 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★711 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[jevrouter](https://github.com/BillionsBobby/JevRouter)**<br>
   A router for models, tools and subagents.<br>
-  <sub>`Project` · ★486 · billionsbobby · `TS`</sub>
+  <sub>`Project` · ★477 · billionsbobby · `TS`</sub>
 
 - **[Astra-Ares](https://github.com/miuuyy/Astra-Ares)**<br>
   Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.<br>
-  <sub>`Plugin` · ★316 · miuuyy · `JS`</sub>
+  <sub>`Plugin` · ★315 · miuuyy · `JS`</sub>
 
 - **[jev-codex-router](https://github.com/0xNatoshi/jev-codex-router)**<br>
   Judges how hard a coding turn is, then picks the model tier, reasoning depth and speed mode to match.<br>
-  <sub>`Plugin` · ★274 · `JS` · `choice` · `score`</sub>
+  <sub>`Plugin` · ★275 · `JS` · `choice` · `score`</sub>
 
   **Caveats:** `archived`
 
 - **[jev-eval-agent](https://github.com/vinilana/jev-eval-agent)**<br>
   An agent that routes evaluation work through typed decisions.<br>
-  <sub>`Project` · ★113 · vinilana · `TS`</sub>
+  <sub>`Project` · ★114 · vinilana · `TS`</sub>
 
   **Caveats:** `no licence`
 
@@ -864,21 +864,21 @@ _Pack many questions — including speculative ones — into one request and let
 
 - **[AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe)**<br>
   Seven production blocks — choice, score, yes/no, ask-many, route, pick-best, filter — with a UTF-8 byte budget, verbatim wire capture and eleven test files.<br>
-  <sub>`Project` · ★188,538 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★188,682 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[sub2api: Jev as a moderation endpoint](https://github.com/Wei-Shaw/sub2api)**<br>
   Drops in as a moderation API by asking many parallel Noul questions in one request, one per hazard category, with an anti-injection prefix on every instruction.<br>
-  <sub>`Project` · ★47,599 · `Go` · `noul`</sub>
+  <sub>`Project` · ★48,000 · `Go` · `noul`</sub>
 
 - **[jev-ultrafast](https://github.com/browser-use/jev-ultrafast)**<br>
   A high-speed browser agent from Browser Use: Jev decides the operation and which element to act on, and a small LLM is called only when text must be typed.<br>
-  <sub>`Project` · ★25,078 · Browser Use · `Py` · `choice`</sub>
+  <sub>`Project` · ★25,114 · Browser Use · `Py` · `choice`</sub>
 
   **Caveats:** `vendor numbers`
 
 - **[ai-cookbook: Jev track](https://github.com/daveebbelaar/ai-cookbook)**<br>
   A graded course from a first call through each primitive, state shapes and criteria, to ticket triage and a multi-step workflow, mirroring all four official patterns.<br>
-  <sub>`Tutorial` · ★4,748 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Tutorial` · ★4,758 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[jev-forge](https://github.com/zwliJay/jev-forge)**<br>
   An open training and inference stack for Jev-style decision models. Train models to score dynamic candidate branches from a shared prefix, with support for high-cardinality choice, calibration, and fast batched inference.<br>
@@ -890,11 +890,9 @@ _Pack many questions — including speculative ones — into one request and let
   A chat bot that does tool calling with no language model anywhere: one request asks the request kind, the tool, and every tool's arguments at once.<br>
   <sub>`Project` · ★128 · `TS` · `choice` · `noul`</sub>
 
-- **[jev-sift](https://github.com/kbhuw/jev-sift)**<br>
-  Classify first. Read selectively. A portable agent plugin and MCP tool for batch text classification.<br>
-  <sub>`Plugin` · ★50 · kbhuw · `JS`</sub>
-
-  **Caveats:** `no licence`
+- **[pi-typesafe](https://github.com/DevMortimer/pi-typesafe)**<br>
+  TypeSafe decisions for Pi: batched evaluation tool, terminal playground, and typed API for extension authors<br>
+  <sub>`Plugin` · ★51 · devmortimer · `TS`</sub>
 
 **10 of 32** shown · [all 32 on one page →](docs/by-pattern/fan-out.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=fan-out&lang=en)
 
@@ -918,31 +916,31 @@ _Score or re-rank candidates from a cheaper retrieval step._
 
 - **[AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe)**<br>
   Seven production blocks — choice, score, yes/no, ask-many, route, pick-best, filter — with a UTF-8 byte budget, verbatim wire capture and eleven test files.<br>
-  <sub>`Project` · ★188,538 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★188,682 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[OpenViking: retrieval reranking](https://github.com/volcengine/OpenViking)**<br>
   One Noul per candidate document in a single batched request, with the yes-probability used directly as the relevance score.<br>
-  <sub>`Project` · ★43,745 · `Py` · `noul`</sub>
+  <sub>`Project` · ★44,011 · `Py` · `noul`</sub>
 
 - **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)**<br>
   Two-stage MCP tool search: a wide Choice coarse-ranks the whole catalogue, then a shortlist gets full descriptions plus one Noul each to decide whether it does the job at all.<br>
-  <sub>`Project` · ★29,021 · `Py` · `choice` · `noul`</sub>
+  <sub>`Project` · ★29,093 · `Py` · `choice` · `noul`</sub>
 
 - **[jcode: memory recall without embeddings](https://github.com/1jehuang/jcode)**<br>
   Replaces the whole retrieval stack for memory recall — no embeddings, no BM25, no reranker — with one batched Noul per candidate memory.<br>
-  <sub>`Project` · ★22,643 · `Rs` · `noul`</sub>
+  <sub>`Project` · ★23,863 · `Rs` · `noul`</sub>
 
 - **[LanceDB TypeSafeReranker](https://github.com/lancedb/lancedb/blob/main/python/python/lancedb/rerankers/typesafe.py)**<br>
   A vector-database reranker that asks one Noul per result and uses the yes-probability as an absolute relevance score, comparable across queries.<br>
-  <sub>`Project` · ★12,093 · `Py` · `noul`</sub>
+  <sub>`Project` · ★12,126 · `Py` · `noul`</sub>
 
 - **[no-mistakes: Jev review pre-brief, measured and retired](https://github.com/kunchenguid/no-mistakes/pull/1165)**<br>
   One Score per candidate file to pre-brief code review — measured twice, then removed: more billed input for essentially no wall-clock gain, and offline replay showed the candidate list could not reach where review findings land.<br>
-  <sub>`Benchmark` · ★9,413 · `Go` · `score`</sub>
+  <sub>`Benchmark` · ★9,449 · `Go` · `score`</sub>
 
 - **[jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)**<br>
   An Android reply co-pilot that judges intent, timing and risk from on-screen text, while separate models handle OCR and drafting.<br>
-  <sub>`Project` · ★8,669 · `Java` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★8,727 · `Java` · `choice` · `score` · `noul`</sub>
 
 **10 of 64** shown · [all 64 on one page →](docs/by-pattern/search-ranking.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=search-ranking&lang=en)
 
@@ -978,19 +976,19 @@ _Pull typed fields out of messy text by choosing among candidates rather than ge
 
 - **[smart-paste](https://github.com/nomanjack/smart-paste)**<br>
   Fills form fields from pasted text: the form's heading, labels and your text go to TypeSafe, and it inserts the values it matches for you to review before submitting.<br>
-  <sub>`Plugin` · ★46 · nomanjack · `JS`</sub>
+  <sub>`Plugin` · ★45 · nomanjack · `JS`</sub>
 
 - **[jev-macos-loop](https://github.com/jcpsimmons/jev-macos-loop)**<br>
   Open-source macOS AI computer use and native GUI automation on Apple silicon. Jev + OmniParser CoreML + Apple Vision OCR. Bring your own OpenRouter, Vercel AI Gateway, or TypesafeAI token.<br>
-  <sub>`Project` · ★31 · jcpsimmons · `JS`</sub>
+  <sub>`Project` · ★32 · jcpsimmons · `JS`</sub>
 
 - **[jevfill](https://github.com/imohitmayank/jevfill)**<br>
   A Chrome extension that fills web forms from unstructured notes with Jev: paste your details once as plain text, with no structured profile, then fill forms on demand.<br>
   <sub>`Plugin` · ★20 · imohitmayank · `TS`</sub>
 
-- **[jev-mcp-dispatcher](https://github.com/abhishekashokvkumar/jev-mcp-dispatcher)**<br>
-  Natural-language MCP tool dispatcher powered entirely by TypeSafe's Jev — no general-purpose LLM. Discovers a simple MCP server's tool signatures at runtime and uses Jev's typed primitives (Choice/Noul) to pick the right tool and extract its arguments straight out of the sentence.<br>
-  <sub>`Plugin` · ★4 · abhishekashokvkumar · `Py`</sub>
+- **[jevsume](https://github.com/unownone/jevsume)**<br>
+  ATS-friendly resume review powered by Jev (TypeSafe System One). The frontend extracts resume text the way a parser would, then a Cloudflare Worker runs typed JEV questions and composes a JevScore.<br>
+  <sub>`Project` · ★5 · unownone · `TS`</sub>
 
   **Caveats:** `no licence`
 
@@ -1020,29 +1018,29 @@ _Put an item into a taxonomy, including deep hierarchies walked with probabiliti
 
 - **[worldmonitor: news threat classification](https://github.com/koala73/worldmonitor)**<br>
   Two Choice questions over threat level and category, held in shadow mode after a blind evaluation found Jev merely tied the incumbent model.<br>
-  <sub>`Benchmark` · ★95,163 · `TS` · `choice`</sub>
+  <sub>`Benchmark` · ★96,078 · `TS` · `choice`</sub>
 
   **Caveats:** `shadow mode`
 
 - **[json-render](https://github.com/vercel-labs/json-render)**<br>
   Vercel Labs' generative UI framework. In its Jev experiment the model does not write JSON token by token — it only picks components, props and layout.<br>
-  <sub>`Project` · ★20,128 · Vercel Labs · `TS` · `choice`</sub>
+  <sub>`Project` · ★20,192 · Vercel Labs · `TS` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)**<br>
   Seven distinct email decisions, each with its own separately chosen threshold, falling back to the normal LLM on any error.<br>
-  <sub>`Project` · ★13,394 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★13,437 · `TS` · `choice` · `noul`</sub>
 
 - **[pg-jev](https://github.com/realZachi/pg-jev)**<br>
   A real PostgreSQL extension exposing the primitives as SQL functions, so a semantic decision can appear in a WHERE clause over any row type.<br>
-  <sub>`Project` · ★1,341 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★1,396 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)**<br>
   A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.<br>
-  <sub>`Plugin` · ★604 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[docjev](https://github.com/jerryjliu/docjev)**<br>
   A very fast document classifier/splitter using Jev<br>
-  <sub>`Project` · ★567 · jerryjliu · `Py`</sub>
+  <sub>`Project` · ★568 · jerryjliu · `Py`</sub>
 
 **10 of 119** shown · [all 119 on one page →](docs/by-pattern/classification.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=classification&lang=en)
 
@@ -1058,7 +1056,7 @@ _Turn free text into numeric features for a classical downstream model._
 
 - **[nimble](https://github.com/bespokelabsai/nimble)**<br>
   Local typed decisions, contrastive data curation, and model evaluation.<br>
-  <sub>`Project` · ★2,357 · bespokelabsai · `Py`</sub>
+  <sub>`Project` · ★2,361 · bespokelabsai · `Py`</sub>
 
   **Caveats:** `no licence`
 
@@ -1072,7 +1070,7 @@ _Turn free text into numeric features for a classical downstream model._
 
 - **[jev-curate](https://github.com/AkashPriyadarshii/jev-curate)**<br>
   Curates training data: JSONL and Parquet rows are judged on quality, relevance and risk before deciding what reaches downstream training.<br>
-  <sub>`Project` · ★118 · `Rs` · `score` · `noul`</sub>
+  <sub>`Project` · ★117 · `Rs` · `score` · `noul`</sub>
 
 - **[tiershift](https://github.com/iamvatsalpatel/tiershift)**<br>
   Shift every LLM call to the cheapest model that can handle it. Routing decided by TypeSafe Jev in ~180 ms. No training data. Policy in plain YAML. TypeScript and Python.<br>
@@ -1098,15 +1096,15 @@ _Classify and route incoming documents, invoices and forms._
 
 - **[docjev](https://github.com/jerryjliu/docjev)**<br>
   A very fast document classifier/splitter using Jev<br>
-  <sub>`Project` · ★567 · jerryjliu · `Py`</sub>
+  <sub>`Project` · ★568 · jerryjliu · `Py`</sub>
 
 - **[tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier)**<br>
   Tax document page classifier built on Jev decisions. 100% strict accuracy across 261 IRS forms, ~$0.001 per page.<br>
-  <sub>`Project` · ★523 · kyotofin · `TS`</sub>
+  <sub>`Project` · ★522 · kyotofin · `TS`</sub>
 
 - **[formanator](https://github.com/timrogers/formanator)**<br>
   Submit Forma <https://joinforma.com> benefit claims from the command line and Model Context Protocol (MCP) clients, with support for AI-powered receipt analysis with an LLM or Jev<br>
-  <sub>`Plugin` · ★109 · timrogers · `Rs`</sub>
+  <sub>`Plugin` · ★111 · timrogers · `Rs`</sub>
 
 - **[doc-router](https://github.com/misbahsy/doc-router)**<br>
   A Document OCR Router to help route pages based on content.<br>
@@ -1150,7 +1148,7 @@ _Route support tickets and conversations by intent and urgency._
 
 - **[ai-cookbook: Jev track](https://github.com/daveebbelaar/ai-cookbook)**<br>
   A graded course from a first call through each primitive, state shapes and criteria, to ticket triage and a multi-step workflow, mirroring all four official patterns.<br>
-  <sub>`Tutorial` · ★4,748 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Tutorial` · ★4,758 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[spring-ai-typesafe](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment)**<br>
   A community Spring AI starter bringing typed decisions to Java, with a builder API over the three question types.<br>
@@ -1200,17 +1198,17 @@ _Score quality, risk or relevance on an ordered scale._
 
 - **[AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe)**<br>
   Seven production blocks — choice, score, yes/no, ask-many, route, pick-best, filter — with a UTF-8 byte budget, verbatim wire capture and eleven test files.<br>
-  <sub>`Project` · ★188,538 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★188,682 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[worldmonitor: news threat classification](https://github.com/koala73/worldmonitor)**<br>
   Two Choice questions over threat level and category, held in shadow mode after a blind evaluation found Jev merely tied the incumbent model.<br>
-  <sub>`Benchmark` · ★95,163 · `TS` · `choice`</sub>
+  <sub>`Benchmark` · ★96,078 · `TS` · `choice`</sub>
 
   **Caveats:** `shadow mode`
 
 - **[jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)**<br>
   An Android reply co-pilot that judges intent, timing and risk from on-screen text, while separate models handle OCR and drafting.<br>
-  <sub>`Project` · ★8,669 · `Java` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★8,727 · `Java` · `choice` · `score` · `noul`</sub>
 
 - **[gptcache](https://github.com/zilliztech/GPTCache)**<br>
   Semantic cache for LLMs. Fully integrated with LangChain and llama_index.<br>
@@ -1218,19 +1216,19 @@ _Score quality, risk or relevance on an ordered scale._
 
 - **[ai-cookbook: Jev track](https://github.com/daveebbelaar/ai-cookbook)**<br>
   A graded course from a first call through each primitive, state shapes and criteria, to ticket triage and a multi-step workflow, mirroring all four official patterns.<br>
-  <sub>`Tutorial` · ★4,748 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Tutorial` · ★4,758 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[pg-jev](https://github.com/realZachi/pg-jev)**<br>
   A real PostgreSQL extension exposing the primitives as SQL functions, so a semantic decision can appear in a WHERE clause over any row type.<br>
-  <sub>`Project` · ★1,341 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★1,396 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[jev-seo](https://github.com/AgriciDaniel/jev-seo)**<br>
   Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.<br>
-  <sub>`Project` · ★1,126 · agricidaniel · `Py`</sub>
+  <sub>`Project` · ★1,137 · agricidaniel · `Py`</sub>
 
 - **[jev-review](https://github.com/devagrawal09/jev-review)**<br>
   Pre-screens code review with Jev to surface high-risk changes for a more expensive model or a person, with a local dashboard.<br>
-  <sub>`Project` · ★712 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★711 · `TS` · `choice` · `score` · `noul`</sub>
 
 **10 of 164** shown · [all 164 on one page →](docs/by-pattern/content-scoring.md) · [filter on the site](https://kydlikebtc.github.io/awesome-jev/?p=content-scoring&lang=en)
 
@@ -1254,15 +1252,15 @@ _Surveys the model or the space rather than one pattern._
 
 - **[Official agent skill for Claude Code](https://docs.typesafe.ai/agent-skill)** ⭐<br>
   Installs a TypeSafe skill into Claude Code so an agent can write correct Jev calls without you pasting the API shape each time.<br>
-  <sub>`Official docs` · ★2,954 · `sh`</sub>
+  <sub>`Official docs` · ★2,955 · `sh`</sub>
 
 - **[typesafe-ai/skills](https://github.com/typesafe-ai/skills)** ⭐<br>
   The official agent-skills repository behind the Claude Code plugin, holding the SKILL.md that teaches an agent the System One API.<br>
-  <sub>`Plugin` · ★2,954 · `sh`</sub>
+  <sub>`Plugin` · ★2,955 · `sh`</sub>
 
 - **[system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python)** ⭐<br>
   A drop-in TypeSafeClient replacement backed by ordinary LLM APIs, so you can run Jev-shaped code without Jev access.<br>
-  <sub>`SDK` · ★410 · `Py`</sub>
+  <sub>`SDK` · ★413 · `Py`</sub>
 
 - **[typesafe-sdk (Python)](https://github.com/typesafe-ai/typesafe-sdk-python)** ⭐<br>
   The official Python client. Sync and async clients, retry policy with retry-after support, and Choice/Score/Noul helper classes.<br>
@@ -1324,7 +1322,7 @@ The parts that are not the catalog.
 <details>
 <summary><b>Preview the searchable catalogue</b></summary>
 
-<a href="https://kydlikebtc.github.io/awesome-jev/?lang=en"><img src="https://kydlikebtc.github.io/awesome-jev/img/site-en.png?v=df8b215b3d655907" alt="Searchable Jev catalogue with curated paths, filters, dated source evidence and entry cards" width="760"></a>
+<a href="https://kydlikebtc.github.io/awesome-jev/?lang=en"><img src="https://kydlikebtc.github.io/awesome-jev/img/site-en.png?v=133038884344dae5" alt="Searchable Jev catalogue with curated paths, filters, dated source evidence and entry cards" width="760"></a>
 
 <sub>Filter by clicking a bar. Two more views: <a href="https://kydlikebtc.github.io/awesome-jev/?view=prims">primitives</a> · <a href="https://kydlikebtc.github.io/awesome-jev/?view=compat">compatibility</a>. Every filter and entry is a shareable URL.</sub>
 

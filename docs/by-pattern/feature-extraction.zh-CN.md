@@ -10,7 +10,7 @@ _把自由文本转成数值特征，喂给下游的传统模型。_
   <sub>`官方文档` · `Py`</sub>
 
 - **[nimble](https://github.com/bespokelabsai/nimble)** — 本地类型化决策、对比式数据筛选与模型评测。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★2,357 · bespokelabsai · `Py` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★2,361 · bespokelabsai · `Py` · ⚠ `无许可证`</sub>
 
 - **[jev-align](https://github.com/sutro-sh/jev-align)** — 从人类反馈出发，构建经过校准的决策函数。
   <sub>`开源项目` · ★323 · sutro-sh · `Py`</sub>
@@ -19,7 +19,7 @@ _把自由文本转成数值特征，喂给下游的传统模型。_
   <sub>`开源项目` · ★136 · `TS` · `choice` · `score`</sub>
 
 - **[jev-curate](https://github.com/AkashPriyadarshii/jev-curate)** — 拿 Jev 筛训练数据。JSONL / Parquet 先做质量、相关性和风险判断，再决定哪些进后面的训练。
-  <sub>`开源项目` · ★118 · `Rs` · `score` · `noul`</sub>
+  <sub>`开源项目` · ★117 · `Rs` · `score` · `noul`</sub>
 
 - **[tiershift](https://github.com/iamvatsalpatel/tiershift)** — 把每次 LLM 调用下沉到能胜任的最便宜模型，路由由 Jev 在约 180 毫秒内决定，无需训练。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · iamvatsalpatel · `TS`</sub>

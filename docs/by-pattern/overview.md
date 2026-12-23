@@ -7,13 +7,13 @@ _Surveys the model or the space rather than one pattern._
 Every catalogued example of this decision — 451 of them, official first, then rows with code, then by stars. The same rows, with caveats, are in [the index](../../README.md#overview); [the site](https://kydlikebtc.github.io/awesome-jev/?p=overview&lang=en) can filter them further by language, primitive and kind.
 
 - **[Official agent skill for Claude Code](https://docs.typesafe.ai/agent-skill)** ⭐ — Installs a TypeSafe skill into Claude Code so an agent can write correct Jev calls without you pasting the API shape each time.
-  <sub>`Official docs` · ★2,954 · `sh`</sub>
+  <sub>`Official docs` · ★2,955 · `sh`</sub>
 
 - **[typesafe-ai/skills](https://github.com/typesafe-ai/skills)** ⭐ — The official agent-skills repository behind the Claude Code plugin, holding the SKILL.md that teaches an agent the System One API.
-  <sub>`Plugin` · ★2,954 · `sh`</sub>
+  <sub>`Plugin` · ★2,955 · `sh`</sub>
 
 - **[system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python)** ⭐ — A drop-in TypeSafeClient replacement backed by ordinary LLM APIs, so you can run Jev-shaped code without Jev access.
-  <sub>`SDK` · ★410 · `Py`</sub>
+  <sub>`SDK` · ★413 · `Py`</sub>
 
 - **[typesafe-sdk (Python)](https://github.com/typesafe-ai/typesafe-sdk-python)** ⭐ — The official Python client. Sync and async clients, retry policy with retry-after support, and Choice/Score/Noul helper classes.
   <sub>`SDK` · ★323 · `Py` · `choice` · `score` · `noul`</sub>
@@ -40,118 +40,118 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Official docs`</sub>
 
 - **[OpenCode Zen: Jev resale](https://github.com/anomalyco/opencode)** — A coding agent whose hosted gateway resells Jev, including a free tier model id.
-  <sub>`Integration` · ★233,527 · `TS`</sub>
+  <sub>`Integration` · ★235,500 · `TS`</sub>
 
 - **[langchain](https://github.com/langchain-ai/langchain)** — The agent engineering platform.
-  <sub>`Project` · ★150,872 · langchain-ai · `Py`</sub>
+  <sub>`Project` · ★151,128 · langchain-ai · `Py`</sub>
 
 - **[litellm](https://github.com/BerriAI/litellm)** — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
-  <sub>`Integration` · ★65,149 · berriai · `Py`</sub>
+  <sub>`Integration` · ★65,591 · berriai · `Py`</sub>
 
 - **[oh-my-pi](https://github.com/can1357/oh-my-pi)** — ⌥ Coding agent with the IDE wired in
-  <sub>`Project` · ★41,256 · can1357 · `TS`</sub>
+  <sub>`Project` · ★41,848 · can1357 · `TS`</sub>
 
 - **[laya](https://github.com/NandhaKishorM/laya)** — Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
-  <sub>`Jev-like alternative` · ★36,393 · nandhakishorm · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★36,487 · nandhakishorm · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[ai](https://github.com/vercel/ai)** — The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents
-  <sub>`SDK` · ★28,594 · vercel · `TS`</sub>
+  <sub>`SDK` · ★28,704 · vercel · `TS`</sub>
 
 - **[openwork](https://github.com/different-ai/openwork)** — The open-source alternative to Claude Cowork (powered by opencode)
-  <sub>`Jev-like alternative` · ★24,796 · different-ai · `TS` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★24,861 · different-ai · `TS` · ⚠ `not Jev itself`</sub>
 
 - **[Opik TypeSafe tracker](https://github.com/comet-ml/opik/blob/main/sdks/python/src/opik/integrations/typesafe/opik_tracker.py)** — Wraps the sync and async clients so every system_one call is recorded as a traced span.
-  <sub>`Project` · ★23,644 · `Py`</sub>
+  <sub>`Project` · ★23,698 · `Py`</sub>
 
 - **[pydantic-ai](https://github.com/pydantic/pydantic-ai)** — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
-  <sub>`Project` · ★21,731 · pydantic · `Py`</sub>
+  <sub>`Project` · ★21,891 · pydantic · `Py`</sub>
 
 - **[eliza](https://github.com/elizaOS/eliza)** — Open source agentic operating system
-  <sub>`Project` · ★19,991 · elizaos · `TS`</sub>
+  <sub>`Project` · ★20,007 · elizaos · `TS`</sub>
 
 - **[@effect/ai-typesafe](https://github.com/Effect-TS/effect)** — Implements Effect's DecisionModel interface over Jev, with an unusually candid caveat about unverified rounding behaviour.
-  <sub>`Integration` · ★17,971 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★18,023 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[kev](https://github.com/jaredpalmer/kev)** — A trainable, self-hostable family of Jev-like decision models with a System One compatible API, so the official SDK can point at your own server.
-  <sub>`Jev-like alternative` · ★10,830 · Jared Palmer · `Py` · `choice` · `score` · `noul` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★10,950 · Jared Palmer · `Py` · `choice` · `score` · `noul` · ⚠ `not Jev itself`</sub>
 
 - **[Bifrost TypeSafe gateway route](https://github.com/maximhq/bifrost/tree/dev/core/providers/typesafe)** — A Go gateway provider that passes the native API through one-to-one, so the official SDKs work by changing only the base URL.
-  <sub>`Project` · ★10,478 · `Go`</sub>
+  <sub>`Project` · ★10,629 · `Go`</sub>
 
 - **[rig-typesafeai](https://github.com/0xPlaygrounds/rig)** — A Rust integration with compile-time-checked option counts, so an over-255 Choice fails to build rather than at runtime.
-  <sub>`Integration` · ★9,472 · `Rs` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★9,529 · `Rs` · `choice` · `score` · `noul`</sub>
 
 - **[deep-searcher](https://github.com/zilliztech/deep-searcher)** — Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.
-  <sub>`Jev-like alternative` · ★8,420 · zilliztech · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★8,422 · zilliztech · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[laya-mlx](https://github.com/mizorewww/laya-mlx)** — Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.
-  <sub>`Project` · ★7,154 · mizorewww · `Py`</sub>
+  <sub>`Project` · ★7,163 · mizorewww · `Py`</sub>
 
 - **[Kiln: Jev adapter](https://github.com/Kiln-AI/Kiln)** — A JSON-Schema-to-question compiler wired into the adapter registry, with an honest note on what it cannot serve.
-  <sub>`Integration` · ★5,341 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★5,357 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[SemIf](https://github.com/TheoLeeCJ/SemIf-OpenJev)** — An independent semantic-if implementation that states up front it is unaffiliated with Jev or TypeSafe.
-  <sub>`Jev-like alternative` · ★5,039 · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★5,049 · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[ruby_llm: TypeSafe provider](https://github.com/crmne/ruby_llm)** — A Ruby provider with a dedicated System One protocol, the main route into Jev from Ruby.
-  <sub>`Integration` · ★4,540 · `Rb` · `choice` · `score` · `noul`</sub>
+  <sub>`Integration` · ★4,549 · `Rb` · `choice` · `score` · `noul`</sub>
 
 - **[memsearch](https://github.com/zilliztech/memsearch)** — A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.
-  <sub>`Plugin` · ★3,070 · zilliztech · `Py`</sub>
+  <sub>`Plugin` · ★3,102 · zilliztech · `Py`</sub>
 
 - **[ax](https://github.com/ax-llm/ax)** — The pretty much "official" DSPy framework for Typescript
-  <sub>`Project` · ★3,012 · ax-llm · `TS`</sub>
+  <sub>`Project` · ★3,013 · ax-llm · `TS`</sub>
 
 - **[NanoJev](https://github.com/TianyuCodings/NanoJev)** — A self-described nano replica of Jev, for reading rather than for production.
-  <sub>`Jev-like alternative` · ★2,636 · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★2,627 · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[celesto](https://github.com/CelestoAI/celesto)** — Secure and persistent computer for AI agents -- build your own Grokbot, and Muse.
-  <sub>`Project` · ★2,140 · celestoai · `Py`</sub>
+  <sub>`Project` · ★2,141 · celestoai · `Py`</sub>
 
 - **[vellum-assistant](https://github.com/vellum-ai/vellum-assistant)** — An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
-  <sub>`Project` · ★1,536 · vellum-ai · `TS`</sub>
+  <sub>`Project` · ★1,546 · vellum-ai · `TS`</sub>
 
 - **[jevlike](https://github.com/vinnylarouge/jevlike)** — An independent, trainable model with the same input and output shape as Jev: text plus N options in, one probability per option out, in a single pass.
-  <sub>`Jev-like alternative` · ★1,375 · vinnylarouge · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★1,376 · vinnylarouge · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[laya](https://github.com/receptron/laya)** — Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime
-  <sub>`Project` · ★1,136 · receptron · `TS`</sub>
+  <sub>`Project` · ★1,143 · receptron · `TS`</sub>
 
 - **[awesome-jev (heyjunpenn)](https://github.com/heyjunpenn/awesome-jev)** — The broadest sibling directory: hundreds of projects in six languages, with a README that is itself the parsed data source.
-  <sub>`Project` · ★1,119 · heyjunpenn · `TS`</sub>
+  <sub>`Project` · ★1,122 · heyjunpenn · `TS`</sub>
 
 - **[kody](https://github.com/kody-hq/kody)** — 🐨 Your assistant's home — the memory, keys, code, and automations your AI agent keeps, portable across every MCP host. Built on Cloudflare Workers.
-  <sub>`Plugin` · ★1,078 · kentcdodds · `TS`</sub>
+  <sub>`Plugin` · ★1,100 · kentcdodds · `TS`</sub>
 
 - **[decider](https://github.com/Mapika/decider)** — A family of System One-style models fine-tuned from an open base for one-pass typed decisions.
   <sub>`Jev-like alternative` · ★1,045 · mapika · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow)** — The open, local take on Jev: typed decisions from an LLM, without generating a single token
-  <sub>`Jev-like alternative` · ★983 · rizzo-ai-academy · `Py` · ⚠ `not Jev itself`</sub>
-
-- **[von](https://github.com/wfzyx/von)** — The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev.
-  <sub>`Jev-like alternative` · ★919 · wfzyx · `Py` · ⚠ `not Jev itself` `archived`</sub>
+  <sub>`Jev-like alternative` · ★989 · rizzo-ai-academy · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[jev-chat-windows](https://github.com/jev-chat/jev-chat-windows)** — 微信（Windows 4.x）旁挂的回复辅助：窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动
-  <sub>`Project` · ★917 · jev-chat · `Py`</sub>
+  <sub>`Project` · ★923 · jev-chat · `Py`</sub>
+
+- **[von](https://github.com/wfzyx/von)** — The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev.
+  <sub>`Jev-like alternative` · ★920 · wfzyx · `Py` · ⚠ `not Jev itself` `archived`</sub>
 
 - **[localjev](https://github.com/githubnext/localjev)** — GitHub Next's local, Jev-compatible POST /v1/systemone API in TypeScript, reading probabilities from a DiffusionGemma model through a one-step structured read on a patched vLLM. It reimplements the wire, not the model.
-  <sub>`Jev-like alternative` · ★852 · githubnext · `TS` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★851 · githubnext · `TS` · ⚠ `not Jev itself`</sub>
 
 - **[openjev](https://github.com/razorback16/openjev)** — A Jev-compatible decision server on an open diffusion model.
-  <sub>`Jev-like alternative` · ★814 · razorback16 · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★820 · razorback16 · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[distill](https://github.com/samuelfaj/distill)** — Get FAR MORE done with FAR FEWER tokens 🔥
-  <sub>`Project` · ★791 · samuelfaj · `Rs`</sub>
+  <sub>`Project` · ★793 · samuelfaj · `Rs`</sub>
 
 - **[awesome-jev-projects](https://github.com/logicrw/awesome-jev-projects)** — A sibling directory aiming at ecosystem breadth with commit-pinned sources, four README languages and a generated site.
-  <sub>`Project` · ★754 · logicrw · `JS`</sub>
+  <sub>`Project` · ★756 · logicrw · `JS`</sub>
 
 - **[jev-docs-zh](https://github.com/datawhalechina/jev-cookbook)** — Jev 模型（TypeSafe AI）官方使用文档的中文翻译 \| Unofficial Chinese translation of the official Jev (TypeSafe AI) docs — https://docs.typesafe.ai
-  <sub>`Project` · ★735 · bald0wang · `Py`</sub>
+  <sub>`Project` · ★741 · bald0wang · `Py`</sub>
 
 - **[aiavatarkit](https://github.com/uezo/aiavatarkit)** — 🥰 Building AI-based conversational avatars lightning fast ⚡️💬
-  <sub>`Project` · ★713 · uezo · `Py`</sub>
+  <sub>`Project` · ★716 · uezo · `Py`</sub>
 
 - **[jev-skill](https://github.com/wuyoscar/jev-skill)** — An agent skill plus CLI that validates all three primitives, requires explicit consent before a billed call, and forbids inventing output when simulating.
   <sub>`Plugin` · ★693 · `Py` · `choice` · `score` · `noul`</sub>
@@ -160,49 +160,49 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Jev-like alternative` · ★666 · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[req_llm](https://github.com/agentjido/req_llm)** — Composable Elixir library for LLM interactions built on Req and Finch
-  <sub>`Project` · ★614 · agentjido · `Ex`</sub>
+  <sub>`Project` · ★615 · agentjido · `Ex`</sub>
 
 - **[jev-chat-jarvis-mac](https://github.com/jev-chat/jev-chat-jarvis-mac)** — 微信消息意图识别悬浮窗（macOS）：看屏 + 本地小模型判断意图和风险，再按话术生成回复候选。纯只读、不注入微信。
-  <sub>`Project` · ★554 · jev-chat · `Py`</sub>
+  <sub>`Project` · ★557 · jev-chat · `Py`</sub>
 
 - **[smithers](https://github.com/smithersai/smithers)** — Smithers is an agentic workflow framework for defining workflows in simple TypeScript configuration files and executing them quickly, durably, and reliably
-  <sub>`Project` · ★469 · smithersai · `TS`</sub>
+  <sub>`Project` · ★472 · smithersai · `TS`</sub>
 
 - **[Open-Jev](https://github.com/Zefan-Cai/Open-Jev)** — Open-Jev-27B, an open-weight model that returns typed probabilities for a context, questions and candidates without generating an answer — a Jev-style decision model you can run yourself.
-  <sub>`Jev-like alternative` · ★458 · zefan-cai · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★459 · zefan-cai · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[jev-experiments](https://github.com/dabit3/jev-experiments)** — Nader Dabit's collection of small Jev experiments, one per folder: a commit reviewer, a shell guard, a send guard, a log sentinel, instant search, reranking, a voice-turn detector and more.
-  <sub>`Project` · ★416 · dabit3 · `TS` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★417 · dabit3 · `TS` · ⚠ `no licence`</sub>
 
 - **[third-hand](https://github.com/shhivv/third-hand)** — computer-use assistant w/ decision models
-  <sub>`Project` · ★406 · shhivv · `Swift`</sub>
+  <sub>`Project` · ★407 · shhivv · `Swift`</sub>
 
 - **[pi-fabric](https://github.com/fabric-runtime/pi-fabric)** — A programmable tool and agent runtime for Pi
-  <sub>`Project` · ★374 · monotykamary · `TS`</sub>
+  <sub>`Project` · ★378 · monotykamary · `TS`</sub>
 
 - **[jevbench](https://github.com/fstandhartinger/jevbench)** — JevBench v1 - a benchmark for Jev-class typed decision models: smart, cheap, fast, reliable, open.
   <sub>`Benchmark` · ★370 · fstandhartinger · `Py`</sub>
 
 - **[typesafe-mcp](https://github.com/itsmostafa/system-one-connector)** — The easiest first step once you have a key: registers Jev into Claude Code, Claude Desktop, Codex and Pi with one command.
-  <sub>`Plugin` · ★367 · `Go` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★368 · `Go` · `choice` · `score` · `noul`</sub>
 
 - **[openwhisper](https://github.com/Knuckles92/OpenWhisper)** — Local speech-to-text, dictation, and meetings with Whisper and OpenAI API. Optional Windows x64 engines: Parakeet, Qwen3-ASR, Nemotron Streaming, and Moonshine.
-  <sub>`Project` · ★350 · knuckles92 · `Py`</sub>
+  <sub>`Project` · ★360 · knuckles92 · `Py`</sub>
 
 - **[crush-monitor](https://github.com/FerryCorleone/crush-monitor)** — Crush 好感监控器：用 Jev 分析微信聊天的情绪、意图和回复表现。本机部署，使用自己的 API Key。
-  <sub>`Project` · ★341 · ferrycorleone · `TS`</sub>
+  <sub>`Project` · ★339 · ferrycorleone · `TS`</sub>
 
 - **[openjev-sglang](https://github.com/ekzhang/openjev-sglang)** — A Jev-compatible endpoint served from open models, prefill only.
-  <sub>`Jev-like alternative` · ★334 · ekzhang · `Py` · ⚠ `not Jev itself` `no licence` `archived`</sub>
+  <sub>`Jev-like alternative` · ★333 · ekzhang · `Py` · ⚠ `not Jev itself` `no licence` `archived`</sub>
+
+- **[orchestkit](https://github.com/yonatangross/orchestkit)** — The Complete AI Development Toolkit for Claude Code. 106 skills, 36 agents, 171 hooks. Install `ork` for stable (v9.x), or `ork-alpha` for the v10 line, which ships daily.
+  <sub>`Plugin` · ★324 · yonatangross · `TS`</sub>
 
 - **[jeff](https://github.com/logan-markewich/jeff)** — A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer.
   <sub>`Jev-like alternative` · ★323 · logan-markewich · `Py` · ⚠ `not Jev itself`</sub>
 
-- **[orchestkit](https://github.com/yonatangross/orchestkit)** — The Complete AI Development Toolkit for Claude Code. 106 skills, 36 agents, 171 hooks. Install `ork` for stable (v9.x), or `ork-alpha` for the v10 line, which ships daily.
-  <sub>`Plugin` · ★322 · yonatangross · `TS`</sub>
-
 - **[laya-ultrafast](https://github.com/ipenywis/laya-ultrafast)** — Same as jev-ultrafast but using Laya
-  <sub>`Project` · ★282 · ipenywis · `Py`</sub>
+  <sub>`Project` · ★281 · ipenywis · `Py`</sub>
 
 - **[awesome-jev (fatwang2)](https://github.com/fatwang2/awesome-jev)** — A sibling directory whose submissions are reviewed by Jev itself, with a notably thorough list of multi-language community clients.
   <sub>`Project` · ★235 · fatwang2 · `JS`</sub>
@@ -211,10 +211,10 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Project` · ★220 · mmastrac · `TS` · ⚠ `no licence`</sub>
 
 - **[OpenJev](https://github.com/SiliconLabAI/OpenJev)** — OpenSource Jev
-  <sub>`Jev-like alternative` · ★188 · siliconlabai · `TS` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★189 · siliconlabai · `TS` · ⚠ `not Jev itself`</sub>
 
 - **[jevk5](https://github.com/allebee/jevk5)** — JevK5: open-weight alternative to TypeSafe Jev. Typed decisions with probabilities in one forward pass; Apache-2.0 weights and code.
-  <sub>`Jev-like alternative` · ★174 · allebee · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★175 · allebee · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[Jevmind](https://github.com/dealerdefi/Jevmind)** — An agent's decisions pulled out of its prose into one place: typed answers with a confidence, behind a gate written in code, sealed in a ledger, graded and learned from. Runs offline on a local rules brain; Jev can be swapped in with one flag.
   <sub>`Project` · ★174 · dealerdefi · `Py`</sub>
@@ -223,10 +223,10 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Plugin` · ★173 · avinash-jetwani · `TS`</sub>
 
 - **[runline](https://github.com/shift-labs-ai/codemode)** — ⚡ Code mode for agents
-  <sub>`Project` · ★171 · michaelliv · `TS` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★173 · michaelliv · `TS` · ⚠ `no licence`</sub>
 
 - **[JevAny](https://github.com/SimpleJev/JevAny)** — JevAny: a calibrated decision layer for RL, agents and model harnesses that returns typed answers and option probabilities in one prefill pass — an open 27B model on a Qwen backbone, not Jev.
-  <sub>`Jev-like alternative` · ★170 · weitianxin · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★171 · weitianxin · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[webctl](https://github.com/dorkitude/webctl)** — Smart web search CLI for agents, backed by Jev. Saves a lot of tokens.
   <sub>`Project` · ★168 · dorkitude · `Go`</sub>
@@ -235,19 +235,19 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Project` · ★148 · wquguru · `JS` · ⚠ `no licence`</sub>
 
 - **[Jev](https://github.com/cobusgreyling/Jev)** — Unofficial TypeSafe Jev showcase — System One decisions, not chat.
-  <sub>`Project` · ★145 · cobusgreyling · `Py`</sub>
+  <sub>`Project` · ★144 · cobusgreyling · `Py`</sub>
 
 - **[jev-voice](https://github.com/kevinbadi/jev-voice)** — Talk to your Mac. Local whisper.cpp + one Jev (TypeSafe) call per command + macOS automation.
-  <sub>`Project` · ★142 · kevinbadi · `Py`</sub>
+  <sub>`Project` · ★143 · kevinbadi · `Py`</sub>
 
 - **[open-jev](https://github.com/daseinlabs/open-jev)** — Open Jev implementation with custom finetuning
-  <sub>`Jev-like alternative` · ★138 · daseinlabs · `Py` · ⚠ `not Jev itself`</sub>
+  <sub>`Jev-like alternative` · ★137 · daseinlabs · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[jev-foundation-models](https://github.com/peterfriese/system-one-foundation-models)** — A lightweight, native Swift 6 bridge integrating TypeSafe AI's Jev System One decision model into Apple's Foundation Models framework.
   <sub>`Project` · ★135 · peterfriese · `Swift`</sub>
 
 - **[agent-router](https://github.com/nidhi-singh02/agent-router)** — CLI that picks Cursor, Claude Code, Codex, or OpenCode + model/effort for a task, then launches it. Powered by Jev and Herdr
-  <sub>`Plugin` · ★125 · nidhi-singh02 · `TS`</sub>
+  <sub>`Plugin` · ★126 · nidhi-singh02 · `TS`</sub>
 
 - **[djev](https://github.com/mmastrac/djev)** — Jev-style structured decisions on DiffusionGemma: the example server from vLLM PR 57250
   <sub>`Jev-like alternative` · ★120 · mmastrac · `Py` · ⚠ `not Jev itself`</sub>
@@ -268,16 +268,16 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Plugin` · ★110 · akashpriyadarshii · `Rs`</sub>
 
 - **[advocaat](https://github.com/pithings/advocaat)** — A small typed client for asking questions about your own data.
-  <sub>`SDK` · ★109 · pithings · `TS`</sub>
+  <sub>`SDK` · ★108 · pithings · `TS`</sub>
 
 - **[jevchat](https://github.com/kyle-pena-nlp/jevchat)** — Turns Jev into a chatbot
   <sub>`Project` · ★104 · kyle-pena-nlp · `Py` · ⚠ `no licence`</sub>
 
 - **[jevcore](https://github.com/PerryLink/jevcore)** — TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default.
-  <sub>`SDK` · ★98 · perrylink · `TS`</sub>
+  <sub>`SDK` · ★93 · perrylink · `TS`</sub>
 
 - **[jev-trades](https://github.com/zadescoxp/Jev-Trades)** — Trading bot with the all new TypeSafe AI's first system one model named as Jev
-  <sub>`Project` · ★91 · zadescoxp · `Py`</sub>
+  <sub>`Project` · ★92 · zadescoxp · `Py`</sub>
 
 - **[jev-leftpad](https://github.com/f/jev-leftpad)** — Left-pad strings with TypeSafe AI's Jev. For reasons.
   <sub>`Project` · ★84 · f · `JS`</sub>
@@ -289,7 +289,7 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Project` · ★76 · captaincore · `Go`</sub>
 
 - **[jev-playground](https://github.com/mizchi/jev-playground)** — A playground for calling Jev from MoonBit, with a CLI per question type (score, choice, noul) and measured reports on which composition patterns win.
-  <sub>`Project` · ★74 · mizchi · `TS` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★75 · mizchi · `TS` · ⚠ `no licence`</sub>
 
 - **[openthai-systemone](https://github.com/iapp-technology/openthai-systemone)** — OpenThai-SystemOne: open Thai + English System One decision model (0.8B, 256-way slot head, Apache-2.0)
   <sub>`Project` · ★72 · iapp-technology · `Py`</sub>
@@ -306,17 +306,17 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jeview](https://github.com/andududu/jeview)** — An unofficial local visualizer for Jev (TypeSafe): a live view of every call your code makes. Not affiliated with TypeSafe AI.
   <sub>`Project` · ★69 · andududu · `JS`</sub>
 
+- **[dspy-typesafeify](https://github.com/typesafeainate/dspy-typesafeify)** — Add a decorator for dspy Signatures that automatically uses TypeSafe where relevant
+  <sub>`Project` · ★68 · typesafeainate · `Py`</sub>
+
 - **[jev-rules](https://github.com/EliaAlberti/jev-rules)** — Jev picks which of your rules apply to each prompt, so Claude only sees the ones that matter.
   <sub>`Project` · ★68 · eliaalberti · `JS`</sub>
-
-- **[dspy-typesafeify](https://github.com/typesafeainate/dspy-typesafeify)** — Add a decorator for dspy Signatures that automatically uses TypeSafe where relevant
-  <sub>`Project` · ★67 · typesafeainate · `Py`</sub>
 
 - **[sys1](https://github.com/alvarobartt/sys1)** — System One compatible API for open decision models, e.g. Laya, written in Rust.
   <sub>`Jev-like alternative` · ★63 · alvarobartt · `Rs` · ⚠ `not Jev itself`</sub>
 
 - **[ruby_decision_model](https://github.com/obie/ruby_decision_model)** — Ruby client for decision models such as Typesafe Jev
-  <sub>`SDK` · ★61 · obie · `Rb`</sub>
+  <sub>`SDK` · ★62 · obie · `Rb`</sub>
 
 - **[jevify](https://github.com/fidecastro/jevify)** — Supersimple way to serve LLMs as a Jev-like endpoint
   <sub>`Jev-like alternative` · ★60 · fidecastro · `Py` · ⚠ `not Jev itself`</sub>
@@ -333,14 +333,14 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jevify](https://github.com/altryne/jevify)** — An agent skill to discover TypeSafe Jev opportunities, design typed questions, and learn from recent community experiments.
   <sub>`Plugin` · ★54 · altryne · `Py`</sub>
 
-- **[jev-cli](https://github.com/shaharia-lab/jev-cli)** — Command-line tool for TypeSafe AI's Jev model. Ask yes/no, multiple-choice and rubric questions about any text and get calibrated probabilities back. Answers become exit codes for shells and CI, JSON for scripts, and MCP tools for AI agents.
-  <sub>`Project` · ★50 · shaharia-lab · `Rs`</sub>
-
 - **[jev-judge-mcp](https://github.com/PyModel/jev-judge-mcp)** — Typed judgment tools for MCP agents. TypeSafe's Jev model as verify, screen, find, classify, rerank, decide, compare, extract, review, gate, and score: the model judges, policy decides auto, review, or escalate.
   <sub>`Plugin` · ★50 · pymodel · `Py`</sub>
 
 - **[edgejev](https://github.com/yzfly/edgejev)** — 离线可用的本地类型化决策：4 核 CPU 单题 15.6ms。Local & offline Jev / System One inference on CPU — ONNX + INT8, no torch at runtime. 支持 laya / kev / PlayJev
   <sub>`Project` · ★49 · yzfly · `Py`</sub>
+
+- **[jev-cli](https://github.com/shaharia-lab/jev-cli)** — Command-line tool for TypeSafe AI's Jev model. Ask yes/no, multiple-choice and rubric questions about any text and get calibrated probabilities back. Answers become exit codes for shells and CI, JSON for scripts, and MCP tools for AI agents.
+  <sub>`Project` · ★49 · shaharia-lab · `Rs`</sub>
 
 - **[OpenSourceJev](https://github.com/sabeel111/OpenSourceJev)** — Turning an LLM model into a Jev like System.
   <sub>`Jev-like alternative` · ★49 · sabeel111 · `Py` · ⚠ `not Jev itself`</sub>
@@ -370,7 +370,7 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Project` · ★43 · pinecone-io · `Py`</sub>
 
 - **[clash-jev](https://github.com/bytelabs-oss/clash-jev)** — A Clash Royale bot with no trained policy: Jev (TypeSafe System One) makes every decision from the live game state
-  <sub>`Project` · ★41 · bytelabs-oss · `Py`</sub>
+  <sub>`Project` · ★42 · bytelabs-oss · `Py`</sub>
 
 - **[ask-jev-skill](https://github.com/shantanugoel/ask-jev-skill)** — Skill for Hermes, and other agents, to ask typesafe's jev
   <sub>`Plugin` · ★40 · shantanugoel · `Py`</sub>
@@ -397,7 +397,10 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Jev-like alternative` · ★37 · albionahoti · `TS` · ⚠ `not Jev itself`</sub>
 
 - **[jevvy](https://github.com/PanAchy/jevvy)** — Jev-powered plugins for coding agents
-  <sub>`Plugin` · ★35 · panachy · `TS`</sub>
+  <sub>`Plugin` · ★36 · panachy · `TS`</sub>
+
+- **[jev-skill-suggester](https://github.com/win4r/jev-skill-suggester)** — 用 TypeSafe Jev 推荐已安装 Skill / Bounded installed-skill recommendations with TypeSafe Jev. Python CLI, Codex skill, bilingual docs and live examples.
+  <sub>`Plugin` · ★35 · win4r · `Py`</sub>
 
 - **[st-jeved](https://github.com/mossyfield/ST-jeved)** — SillyTavern extension that measures each reply and instructs the narrator only when a rule matches.
   <sub>`Plugin` · ★35 · mossyfield · `JS`</sub>
@@ -407,9 +410,6 @@ Every catalogued example of this decision — 451 of them, official first, then 
 
 - **[is-jeven](https://github.com/wobsoriano/is-jeven)** — Is it even? Ask Jev.
   <sub>`Project` · ★34 · wobsoriano · `JS`</sub>
-
-- **[jev-skill-suggester](https://github.com/win4r/jev-skill-suggester)** — 用 TypeSafe Jev 推荐已安装 Skill / Bounded installed-skill recommendations with TypeSafe Jev. Python CLI, Codex skill, bilingual docs and live examples.
-  <sub>`Plugin` · ★34 · win4r · `Py`</sub>
 
 - **[Jev-Quantum](https://github.com/karminski/Jev-Quantum)** — A Jev-protocol random baseline: it speaks noul, choice and score but reads no prompt, answering from a fast pseudo-random generator — a mock, and a lower bound for routing evaluations.
   <sub>`Jev-like alternative` · ★33 · karminski · `Rs` · ⚠ `not Jev itself`</sub>
@@ -423,17 +423,14 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[laya-vs-jev-arena](https://github.com/PromptEngineer48/laya-vs-jev-arena)** — Laya (open source, local) vs TypeSafe Jev (API): two AI models race in Snake and fight in a Mortal-Kombat-style arena. Every move is a real model decision.
   <sub>`Project` · ★32 · promptengineer48 · `JS`</sub>
 
+- **[typesafe-playground](https://github.com/TypeSafeAI/typesafe-playground)** — Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI.
+  <sub>`Project` · ★30 · typesafeai · `TS`</sub>
+
 - **[jpp](https://github.com/Towow-ai/jpp)** — J++: an experimental language with standalone source and a Rust runtime. Compose questions and methods. 独立源码，组合问题与方法。
   <sub>`Project` · ★29 · towow-ai · `Rs`</sub>
 
 - **[tinyjev](https://github.com/ankit-aglawe/tinyjev)** — A tiny jev-like model that answers Choice, Score and Noul questions in one forward pass and returns calibrated probabilities. MLX or PyTorch, fully offline, System One compatible.
   <sub>`Jev-like alternative` · ★29 · ankit-aglawe · `Py` · ⚠ `not Jev itself`</sub>
-
-- **[typesafe-playground](https://github.com/TypeSafeAI/typesafe-playground)** — Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI.
-  <sub>`Project` · ★29 · typesafeai · `TS`</sub>
-
-- **[llm-typesafe](https://github.com/simonw/llm-typesafe)** — LLM plugin for accessing Jev and other TypeSafe AI models
-  <sub>`Plugin` · ★28 · simonw · `Py`</sub>
 
 - **[loki](https://github.com/wundercorp/loki)** — The agent that evolves with you 𖤍
   <sub>`Project` · ★28 · wundercorp · `Py`</sub>
@@ -444,6 +441,12 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[fastjev](https://github.com/chengyongru/fastjev)** — SDK-first, independently maintained SemIf fork for fast, self-hosted semantic decisions.
   <sub>`Jev-like alternative` · ★27 · chengyongru · `Py` · ⚠ `not Jev itself`</sub>
 
+- **[llm-typesafe](https://github.com/simonw/llm-typesafe)** — LLM plugin for accessing Jev and other TypeSafe AI models
+  <sub>`Plugin` · ★27 · simonw · `Py`</sub>
+
+- **[jev-canvas](https://github.com/gaborishka/jev-canvas)** — Draw on a tldraw canvas with your voice and a pointing finger. Jev (TypeSafe System One) decides action, target and place in ~350 ms per spoken word.
+  <sub>`Project` · ★26 · gaborishka · `JS`</sub>
+
 - **[jev-trip](https://github.com/liaoyuhua/jev-trip)** — Two Minds, One Trip. https://jev-trip.vercel.app/
   <sub>`Project` · ★26 · liaoyuhua · `TS`</sub>
 
@@ -453,14 +456,14 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[open-spark-jev](https://github.com/abhishek085/open-spark-jev)** — Open-source, local decision models inspired by TypeSafe’s Jev and System One - built on Qwen3 for NVIDIA DGX Spark.
   <sub>`Project` · ★26 · abhishek085 · `Py`</sub>
 
-- **[jev-canvas](https://github.com/gaborishka/jev-canvas)** — Draw on a tldraw canvas with your voice and a pointing finger. Jev (TypeSafe System One) decides action, target and place in ~350 ms per spoken word.
-  <sub>`Project` · ★25 · gaborishka · `JS`</sub>
-
 - **[learn-jev-end-to-end](https://github.com/harshithsunku/learn-jev-end-to-end)** — Learn Jev end to end: a free hands-on course. Build 13 AI agent use cases with a fast brain (Jev) and a slow brain (LLM). One OpenRouter key.
   <sub>`Tutorial` · ★25 · harshithsunku · `Py`</sub>
 
 - **[notjev](https://github.com/9pings/notjev)** — Super fast Jev like server, model agnostic, working with any OpenAI compatible endpoint
   <sub>`Jev-like alternative` · ★25 · 9pings · `JS` · ⚠ `not Jev itself`</sub>
+
+- **[jev-skill-router](https://github.com/shimo4228/jev-skill-router)** — Claude Code plugin: asks TypeSafe Jev which installed skill fits each prompt and logs the answer (shadow-first). A working reference for the skill-suggestion cookbook on Claude Code — the README records why it is unlikely to help a strong model as a router.
+  <sub>`Plugin` · ★24 · shimo4228 · `Py`</sub>
 
 - **[jev-to-answer](https://github.com/csskrtao/jev-to-answer)** — A Book of Answers toy: ask a question and Jev picks the answer.
   <sub>`Project` · ★24 · csskrtao · `JS` · ⚠ `no licence`</sub>
@@ -471,23 +474,17 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jev-cli](https://github.com/tumf/jev-cli)** — Small dependency-free CLI for TypeSafe Jev
   <sub>`SDK` · ★23 · tumf · `Py`</sub>
 
-- **[jev-skill-router](https://github.com/shimo4228/jev-skill-router)** — Claude Code plugin: asks TypeSafe Jev which installed skill fits each prompt and logs the answer (shadow-first). A working reference for the skill-suggestion cookbook on Claude Code — the README records why it is unlikely to help a strong model as a router.
-  <sub>`Plugin` · ★23 · shimo4228 · `Py`</sub>
+- **[jev-tetris](https://github.com/trungdq88/jev-tetris)** — Jev play Tetris in real-time against other AI models
+  <sub>`Project` · ★22 · trungdq88 · `JS` · ⚠ `no licence`</sub>
 
 - **[kojev](https://github.com/ItisNoMatter/kojev)** — Kotlin Multiplatform client for Jev that returns your own enum/sealed types instead of string keys.
   <sub>`SDK` · ★22 · itisnomatter · `Kt`</sub>
-
-- **[jev-tetris](https://github.com/trungdq88/jev-tetris)** — Jev play Tetris in real-time against other AI models
-  <sub>`Project` · ★21 · trungdq88 · `JS` · ⚠ `no licence`</sub>
 
 - **[Jev](https://github.com/mayank953/Jev)** — Six live, side-by-side demos of Jev deciding while an LLM writes the words and code owns the control flow; the LLM side switches between Claude and Kimi models.
   <sub>`Project` · ★20 · mayank953 · `JS`</sub>
 
 - **[jev-vs-ml](https://github.com/QuicqDev/Jev-vs-ML)** — Jev-vs-ML
   <sub>`Project` · ★20 · quicqdev · `Py` · ⚠ `no licence`</sub>
-
-- **[jevper](https://github.com/zhulinchng/jevper)** — Jev-shaped (TypeSafe System One) classification wrapper over OpenAI-like clients: probabilities and confidence instead of prose
-  <sub>`Jev-like alternative` · ★20 · zhulinchng · `Py` · ⚠ `not Jev itself`</sub>
 
 - **[jot](https://github.com/runta-dev/jot)** — The first general-purpose System One agent for Jev
   <sub>`Project` · ★20 · runta-dev · `TS` · ⚠ `no licence`</sub>
@@ -501,14 +498,17 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jev_stock](https://github.com/sosopop/jev_stock)** — An experimental JEV-powered framework for forecasting short-term stock price direction from structured market data.
   <sub>`Project` · ★19 · sosopop · `Py` · ⚠ `no licence`</sub>
 
+- **[jevper](https://github.com/zhulinchng/jevper)** — Jev-shaped (TypeSafe System One) classification wrapper over OpenAI-like clients: probabilities and confidence instead of prose
+  <sub>`Jev-like alternative` · ★19 · zhulinchng · `Py` · ⚠ `not Jev itself`</sub>
+
 - **[ruby_llm-typesafe](https://github.com/kieranklaassen/ruby_llm-typesafe)** — A structured-output provider for a Ruby LLM library.
   <sub>`Integration` · ★19 · kieranklaassen · `Rb`</sub>
 
+- **[jev-cookbook](https://github.com/paramjeetn/jev-cookbook)** — The complete cookbook for Jev by TypeSafe AI — 120+ use cases, 10 runnable examples, 4 composition patterns, and first-principles theory for the world's first System One AI model.
+  <sub>`Tutorial` · ★18 · paramjeetn · `Py`</sub>
+
 - **[switchboard](https://github.com/ruban-24/switchboard)** — An open-source, model-agnostic decision router for Claude Code and Codex.
   <sub>`Plugin` · ★18 · ruban-24 · `TS` · ⚠ `archived`</sub>
-
-- **[jev-cookbook](https://github.com/paramjeetn/jev-cookbook)** — The complete cookbook for Jev by TypeSafe AI — 120+ use cases, 10 runnable examples, 4 composition patterns, and first-principles theory for the world's first System One AI model.
-  <sub>`Tutorial` · ★17 · paramjeetn · `Py`</sub>
 
 - **[jevthoven](https://github.com/cocktailpeanut/jevthoven)** — AI Music (MIDI) generator powered by Jev
   <sub>`Project` · ★17 · cocktailpeanut · `TS`</sub>
@@ -522,14 +522,17 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[swift-typesafe](https://github.com/ainame/swift-typesafe)** — Unofficial Swift SDK for TypeSafe
   <sub>`SDK` · ★17 · ainame · `Swift`</sub>
 
+- **[jev-blindspot](https://github.com/jsk4581/jev-blindspot)** — A side-panel assistant that finds the blind spots in your prompts. For Claude Code and Codex CLI.
+  <sub>`Plugin` · ★16 · jsk4581 · `TS`</sub>
+
 - **[jev-studio](https://github.com/utk2103/jev-studio)** — if you're experimenting with jev it will be easier from here
   <sub>`Project` · ★16 · utk2103 · `Py`</sub>
 
 - **[laya-jev-lab](https://github.com/yibie/laya-jev-lab)** — Independent measurements of typed-decision models: Jev (TypeSafe API) vs Laya (open weights), and a local-first cascade that matches Jev's accuracy at 1.8x the speed
   <sub>`Project` · ★16 · yibie · `Py`</sub>
 
-- **[jev-blindspot](https://github.com/jsk4581/jev-blindspot)** — A side-panel assistant that finds the blind spots in your prompts. For Claude Code and Codex CLI.
-  <sub>`Plugin` · ★15 · jsk4581 · `TS`</sub>
+- **[awesome-jev](https://github.com/daftAI2026/awesome-jev)** — TypeSafe System One / Jev community directory — GitHub projects & posts around typed decisions (typesafe.ai)
+  <sub>`Project` · ★15 · daftai2026 · `TS` · ⚠ `no licence`</sub>
 
 - **[jevernetes](https://github.com/sunil-sadasivan/jevernetes)** — Live Kubernetes log analysis, contextual investigation, and agent handoff powered by Jev.
   <sub>`Project` · ★15 · sunil-sadasivan · `Py`</sub>
@@ -537,17 +540,11 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[midscene-jev-runner](https://github.com/KiritoKing/midscene-jev-runner)** — Community-maintained JEV runner integration for Midscene Test
   <sub>`Integration` · ★15 · kiritoking · `TS`</sub>
 
-- **[trade-jev](https://github.com/justinhe16/trade-jev)** — Backtest Jev (TypeSafe) as a BUY/SELL/HOLD trader on NQ L10 order-book data
-  <sub>`Project` · ★15 · justinhe16 · `Py`</sub>
-
 - **[typesafe-ai](https://github.com/Twister915/typesafe-ai)** — Typed TypeSafe AI clients for Rust, with async and blocking backends and observable retries.
   <sub>`SDK` · ★15 · twister915 · `Rs`</sub>
 
 - **[typesafe-playground](https://github.com/kavehmz/typesafe-playground)** — Interactive experiments with TypeSafe Jev, from support routing to 3D driving simulations with real AI decisions and visible sensor inputs.
   <sub>`Project` · ★15 · kavehmz · `JS` · ⚠ `no licence`</sub>
-
-- **[awesome-jev](https://github.com/daftAI2026/awesome-jev)** — TypeSafe System One / Jev community directory — GitHub projects & posts around typed decisions (typesafe.ai)
-  <sub>`Project` · ★14 · daftai2026 · `TS` · ⚠ `no licence`</sub>
 
 - **[Jev_Ontology](https://github.com/dagfinndybvig/Jev_Ontology)** — Trying to combine Jev with ontology
   <sub>`Project` · ★14 · dagfinndybvig · `Py` · ⚠ `no licence`</sub>
@@ -558,14 +555,14 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[snapjudge](https://github.com/Micha0827/snapjudge)** — Typed decisions (choice / score / yes-no) from local Qwen models on Apple Silicon. Probabilities come straight from the logits, no text generation. TypeSafe-compatible HTTP API, runs on MLX.
   <sub>`Jev-like alternative` · ★14 · micha0827 · `Py` · ⚠ `not Jev itself`</sub>
 
+- **[trade-jev](https://github.com/justinhe16/trade-jev)** — Backtest Jev (TypeSafe) as a BUY/SELL/HOLD trader on NQ L10 order-book data
+  <sub>`Project` · ★14 · justinhe16 · `Py`</sub>
+
 - **[hunch](https://github.com/carldaws/hunch)** — Probabilistic control flow for Ruby and Rails - powered by TypeSafe's Jev
   <sub>`SDK` · ★13 · carldaws · `Rb`</sub>
 
 - **[jev-chat-for-twitch](https://github.com/ethanplusai/jev-chat-for-twitch)** — Filter any live Twitch chat with Jev: a bring-your-own-key Chrome extension
   <sub>`Plugin` · ★13 · ethanplusai · `JS`</sub>
-
-- **[jevplayspokemon](https://github.com/anxkhn/JevPlaysPokemon)** — Jev plays Generation 3 Pokémon via Showdown and a real FireRed ROM.
-  <sub>`Project` · ★13 · anxkhn · `TS`</sub>
 
 - **[pi-quiet-ask](https://github.com/HyunjunJeon/pi-quiet-ask)** — TypeSafe Jev as the pi coding agent's quiet decision layer
   <sub>`Project` · ★13 · hyunjunjeon · `TS`</sub>
@@ -578,6 +575,9 @@ Every catalogued example of this decision — 451 of them, official first, then 
 
 - **[jev4k](https://github.com/pambrose/jev4k)** — A Kotlin DSL and client for TypeSafe's Jev model
   <sub>`SDK` · ★12 · pambrose · `Kt`</sub>
+
+- **[jevplayspokemon](https://github.com/anxkhn/JevPlaysPokemon)** — Jev plays Generation 3 Pokémon via Showdown and a real FireRed ROM.
+  <sub>`Project` · ★12 · anxkhn · `TS`</sub>
 
 - **[typesafe-sdk-java](https://github.com/Premo-Cloud/typesafe-sdk-java)** — Community Java client for the TypeSafe System One API (unofficial)
   <sub>`SDK` · ★12 · premo-cloud · `Java`</sub>
@@ -645,6 +645,9 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jev-mcp](https://github.com/arunav25/jev-mcp)** — Connect JEV to MCP clients and compare its judgments against general-purpose LLMs using shared datasets and measurable accuracy.
   <sub>`Plugin` · ★8 · arunav25 · `JS`</sub>
 
+- **[jev-x-kit](https://github.com/Kadihx/jev-x-kit)** — Offline $0 decision layer for coding agents: Choice/Score/Noul primitives, BELKI confidence gatekeeper, ultra-planning, red-teaming, research and RLVR self-improvement -- as an MCP server + CLI + Claude Code skill.
+  <sub>`Project` · ★8 · kadihx · `TS`</sub>
+
 - **[jev_jsonschema](https://github.com/Kiln-AI/jev_jsonschema)** — Run a JSON Schema through TypeSafe's Jev API, and get JSON back.
   <sub>`Project` · ★8 · kiln-ai · `Py`</sub>
 
@@ -674,9 +677,6 @@ Every catalogued example of this decision — 451 of them, official first, then 
 
 - **[jev-t-rex-runner](https://github.com/joshlarsen/jev-t-rex-runner)** — Chrome dino game played by Typesafe AI Jev model
   <sub>`Project` · ★7 · joshlarsen · `JS`</sub>
-
-- **[jev-x-kit](https://github.com/Kadihx/jev-x-kit)** — Offline $0 decision layer for coding agents: Choice/Score/Noul primitives, BELKI confidence gatekeeper, ultra-planning, red-teaming, research and RLVR self-improvement -- as an MCP server + CLI + Claude Code skill.
-  <sub>`Project` · ★7 · kadihx · `TS`</sub>
 
 - **[jev-yt-time-saver](https://github.com/jaibhasin/jev-yt-time-saver)** — A Chrome extension that covers distracting YouTube videos with Jev. Show anyway whenever you want.
   <sub>`Plugin` · ★7 · jaibhasin · `JS` · ⚠ `no licence`</sub>
@@ -762,6 +762,9 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[jev-plays-pokemon](https://github.com/milanboers/jev-plays-pokemon)** — Playing Pokemon Red using TypeSafe Jev
   <sub>`Project` · ★5 · milanboers · `Py`</sub>
 
+- **[jev-resume-disqualifier](https://github.com/AiPersonacademy/jev-resume-disqualifier)** — Jev Resume Disqualifier: Sub-25ms automated resume knockout engine powered by TypeSafe Jev System One decision intelligence. Eliminates 80% of unqualified applicants with deterministic date math & EEOC-safe rejection notices.
+  <sub>`Project` · ★5 · aipersonacademy · `Py`</sub>
+
 - **[jev-system-one](https://github.com/haseeb-heaven/jev-system-one)** — A polished OpenAI + TypeSafe Jev terminal interface for answers with transparent decision reports
   <sub>`Project` · ★5 · haseeb-heaven · `Py`</sub>
 
@@ -798,6 +801,9 @@ Every catalogued example of this decision — 451 of them, official first, then 
 - **[emoji-jev](https://github.com/colinmcdermott/emoji-jev)** — Emoji autocomplete at the speed of typing. TypeSafe AI Jev on a Whop-hosted TanStack Start app.
   <sub>`Project` · ★4 · colinmcdermott · `TS` · ⚠ `no licence`</sub>
 
+- **[hermes-jev-curator](https://github.com/anpicasso/hermes-jev-curator)** — Typed Jev relation governance and safe archive plans for Hermes Curator
+  <sub>`Project` · ★4 · anpicasso · `Py`</sub>
+
 - **[jev-agent-failure-benchmark](https://github.com/TokenTrim/jev-agent-failure-benchmark)** — Benchmarking Jev (Typesafe.ai) against a strong LLM on the Who&When Pro agent-failure-attribution benchmark (text subset).
   <sub>`Benchmark` · ★4 · tokentrim · `Py`</sub>
 
@@ -821,9 +827,6 @@ Every catalogued example of this decision — 451 of them, official first, then 
 
 - **[jev-research](https://github.com/sherajdev/jev-research)** — Practical guide to using TypeSafe Jev with Herdr and Claude, Codex, Hermes, and browser agents.
   <sub>`Tutorial` · ★4 · sherajdev · `TS`</sub>
-
-- **[jev-resume-disqualifier](https://github.com/AiPersonacademy/jev-resume-disqualifier)** — Jev Resume Disqualifier: Sub-25ms automated resume knockout engine powered by TypeSafe Jev System One decision intelligence. Eliminates 80% of unqualified applicants with deterministic date math & EEOC-safe rejection notices.
-  <sub>`Project` · ★4 · aipersonacademy · `Py`</sub>
 
 - **[jev-rs](https://github.com/abeldzan/jev-rs)** — Async-first Rust SDK for the TypeSafe AI API
   <sub>`SDK` · ★4 · abeldzan · `Rs`</sub>
@@ -878,9 +881,6 @@ Every catalogued example of this decision — 451 of them, official first, then 
 
 - **[ha-conversation-jev](https://github.com/luxus/ha-conversation-jev)** — Home Assistant custom component: Conversation agent with Jev fast-path + Grok fallback
   <sub>`Project` · ★3 · luxus · `Py` · ⚠ `no licence`</sub>
-
-- **[hermes-jev-curator](https://github.com/anpicasso/hermes-jev-curator)** — Typed Jev relation governance and safe archive plans for Hermes Curator
-  <sub>`Project` · ★3 · anpicasso · `Py`</sub>
 
 - **[jev-ci-selector](https://github.com/guilhem/jev-ci-selector)** — CI task selection for GitHub Actions with Jev and a pure policy engine; current selection is applied by default, with an explicit shadow mode for observation.
   <sub>`Project` · ★3 · guilhem · `TS`</sub>
@@ -1318,7 +1318,7 @@ Every catalogued example of this decision — 451 of them, official first, then 
   <sub>`Project` · ★0 · aliceroselia · `Py`</sub>
 
 - **[awesome-jev (yibie)](https://github.com/yibie/awesome-jev)** — Currently the most-starred sibling directory in this space.
-  <sub>`Project` · ★2,691 · ⚠ `no licence`</sub>
+  <sub>`Project` · ★2,702 · ⚠ `no licence`</sub>
 
 - **[A new kind of AI model from a ChatGPT inventor is thrilling developers](https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/)** — The only launch coverage with first-hand developer quotes rather than vendor figures, including a caution that interpreting the thresholds is now your job.
   <sub>`Article` · Tim Fernholz</sub>

@@ -16,109 +16,109 @@ _智能体下一步该调用哪个工具或动作。_
   <sub>`官方文档` · `Py`</sub>
 
 - **[ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — 一支 AI 对冲基金团队：多个投资者智能体协作做出交易决策；TypeSafe（Jev）是可选的模型提供方之一。 <sub>(机翻)</sub>
-  <sub>`平台集成` · ★65,133 · virattt · `Py`</sub>
+  <sub>`平台集成` · ★65,250 · virattt · `Py`</sub>
 
 - **[Cua driver: jev-use example](https://github.com/trycua/cua/tree/main/libs/cua-driver/examples/jev-use)** — Python 与 TypeScript 双实现的 computer-use 动作选择：Jev 从不可变候选集里挑下一个浏览器动作，保留 reobserve 和 abstain 两个特殊选项。
-  <sub>`开源项目` · ★36,027 · `Py` · `TS` · `choice`</sub>
+  <sub>`开源项目` · ★36,885 · `Py` · `TS` · `choice`</sub>
 
 - **[claude-code-templates: three Jev plugins](https://github.com/davila7/claude-code-templates)** — 三个可独立安装的 Claude Code 插件 —— 护栏、模型路由、技能推荐 —— 各自带 hook 和测试。
-  <sub>`插件` · ★35,048 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`插件` · ★35,194 · `Py` · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[Composio TypeSafe provider](https://github.com/ComposioHQ/composio/tree/next/python/providers/typesafe)** — 把工具目录编译成问题，再从答案还原出 tool call，并为「弃权」和「需确认」两种情况定义了专门的错误类型。
-  <sub>`开源项目` · ★31,620 · `Py` · `choice`</sub>
+  <sub>`开源项目` · ★31,727 · `Py` · `choice`</sub>
 
 - **[agent-desktop](https://github.com/vercel-labs/agent-desktop)** — 桌面自动化。读系统无障碍树，判断下一步该点哪个按钮、菜单或输入框。
-  <sub>`开源项目` · ★29,129 · `Rs` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★29,469 · `Rs` · `choice` · `noul`</sub>
 
 - **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)** — 两段式 MCP 工具检索：先用一个宽 Choice 对整个目录粗排，再给候选短名单配完整描述，每个候选各配一个 Noul 判断它到底是否胜任。
-  <sub>`开源项目` · ★29,021 · `Py` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★29,093 · `Py` · `choice` · `noul`</sub>
 
 - **[jev-ultrafast](https://github.com/browser-use/jev-ultrafast)** — Browser Use 做的高速浏览器 Agent。Jev 每一步只判断「做什么、点哪个元素」，要打字才叫小模型。
-  <sub>`开源项目` · ★25,078 · Browser Use · `Py` · `choice` · ⚠ `厂商自报数据`</sub>
+  <sub>`开源项目` · ★25,114 · Browser Use · `Py` · `choice` · ⚠ `厂商自报数据`</sub>
 
 - **[json-render](https://github.com/vercel-labs/json-render)** — Vercel Labs 的生成式 UI 框架。实验里 Jev 不逐 token 写 JSON，只负责选组件、属性和布局。
-  <sub>`开源项目` · ★20,128 · Vercel Labs · `TS` · `choice`</sub>
+  <sub>`开源项目` · ★20,192 · Vercel Labs · `TS` · `choice`</sub>
 
 - **[DeepChat: agent tool-permission review](https://github.com/ThinkInAIXYZ/deepchat)** — 从三个维度审查每次工具调用：风险等级、用户是否授权、以及一个显式的提示注入压力检查。
-  <sub>`开源项目` · ★6,445 · `TS` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★6,461 · `TS` · `choice` · `noul`</sub>
 
 - **[jev-trader](https://github.com/jarrodwatts/jev-trader)** — 在 Monad 测试网上做高频做市。Jev 根据价差和成交方向判断下一步买还是卖。
-  <sub>`开源项目` · ★3,174 · `TS` · `choice` · ⚠ `宣称未核实`</sub>
+  <sub>`开源项目` · ★3,183 · `TS` · `choice` · ⚠ `宣称未核实`</sub>
 
 - **[hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)** — 九个 agent 技能加一个 CLI，覆盖模型路由、记忆过滤、对话轮保留、多选一技能选择和下一步动作决策。
-  <sub>`插件` · ★1,395 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`插件` · ★1,409 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[reticle](https://github.com/reticlehq/reticle)** — AI 智能体能生成代码，却仍难以理解自己构建的东西。Reticle 用 TypeSafe Jev 路由验证流程，并由 Jev 驱动对页面的探索。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★1,370 · reticlehq · `TS`</sub>
+  <sub>`开源项目` · ★1,377 · reticlehq · `TS`</sub>
 
 - **[typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use)** — macOS 上的 computer use：OCR 屏幕、分类下一步动作、点击。每步成本不到一分钱的零头。
-  <sub>`开源项目` · ★1,333 · awlevin · `Py`</sub>
+  <sub>`开源项目` · ★1,338 · awlevin · `Py`</sub>
 
 - **[jev-browser-use](https://github.com/wy-coliney/jev-browser-use)** — 把循环拆开：Jev 负责点击，推理模型负责思考与验证。
-  <sub>`开源项目` · ★1,148 · wy-coliney · `JS`</sub>
+  <sub>`开源项目` · ★1,103 · wy-coliney · `JS`</sub>
 
 - **[foreman](https://github.com/thruwire/foreman)** — 一个「软件工厂工头」，用 Jev 决定智能体流水线下一步该做什么。
-  <sub>`开源项目` · ★862 · thruwire · `Py`</sub>
+  <sub>`开源项目` · ★867 · thruwire · `Py`</sub>
 
 - **[tiptour-macos](https://github.com/milind-soni/tiptour-macos)** — 开源的快速本地 computer use。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★770 · milind-soni · `Swift`</sub>
+  <sub>`开源项目` · ★786 · milind-soni · `Swift`</sub>
 
 - **[agent](https://github.com/AgentiLoop/Agent)** — 面向 Mac 的自主智能体 harness。 <sub>(机翻)</sub>
   <sub>`平台集成` · ★663 · agentiloop · `Swift`</sub>
 
 - **[Jev-cu](https://github.com/Sac-Y/Jev-cu)** — 一个 computer-use 智能体：判断该对无障碍树里哪个元素操作，并单独用一个 noul 判断这个动作是否需要用户显式确认。
-  <sub>`开源项目` · ★635 · `JS` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★638 · `JS` · `choice` · `noul`</sub>
 
 - **[omg.dev](https://github.com/BennyKok/omg.dev)** — 用手机远程控制各类编程智能体。 <sub>(机翻)</sub>
-  <sub>`插件` · ★562 · bennykok · `TS`</sub>
+  <sub>`插件` · ★563 · bennykok · `TS`</sub>
 
 - **[jevharness](https://github.com/TianyuCodings/JevHarness)** — 由 LLM 撰写的任务专用 Jev harness，可选全轨迹奖励反思。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★548 · tianyucodings · `Py` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★537 · tianyucodings · `Py` · ⚠ `无许可证`</sub>
 
 - **[mobile-jev](https://github.com/droidrun/mobilerun-agents)** — 移动端 computer use：由 Jev 决定手机屏幕上的下一个动作。
-  <sub>`开源项目` · ★489 · droidrun · `JS`</sub>
+  <sub>`开源项目` · ★491 · droidrun · `JS`</sub>
 
 - **[jevrouter](https://github.com/BillionsBobby/JevRouter)** — 面向模型、工具和子智能体的路由器。
-  <sub>`开源项目` · ★486 · billionsbobby · `TS`</sub>
+  <sub>`开源项目` · ★477 · billionsbobby · `TS`</sub>
 
 - **[typesafe-mario](https://github.com/fhshaik/typesafe-mario)** — 让 Jev 玩《超级马里奥》。不看截图，直接读模拟器 RAM 里的结构化状态，再决定跑、跳、躲。
-  <sub>`开源项目` · ★466 · `Py` · `choice` · `score` · `noul` · ⚠ `代码未实测` `仅一次提交` `无许可证`</sub>
+  <sub>`开源项目` · ★468 · `Py` · `choice` · `score` · `noul` · ⚠ `代码未实测` `仅一次提交` `无许可证`</sub>
 
 - **[wrongstack](https://github.com/WrongStack/WrongStack)** — 一个 AI 编程智能体：读代码、改文件、跑命令、推理 bug。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★464 · wrongstack · `TS`</sub>
+  <sub>`开源项目` · ★468 · wrongstack · `TS`</sub>
 
 - **[jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser)** — 语音驱动的浏览器控制：目标选项每次请求都按当前实时元素列表重建，并且总是包含一个 none 选项。
-  <sub>`开源项目` · ★438 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`开源项目` · ★437 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[jev-browser](https://github.com/jkudish/jev-browser)** — 浏览器自动化，下一步动作由 Jev 选择。
-  <sub>`开源项目` · ★383 · jkudish · `TS`</sub>
+  <sub>`开源项目` · ★386 · jkudish · `TS`</sub>
 
 - **[embodied-jev](https://github.com/FBddcz/embodied-jev)** — EmbodiedJev：基于 MuJoCo 的机器人决策工作台。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★346 · fbddcz · `Py`</sub>
+  <sub>`开源项目` · ★345 · fbddcz · `Py`</sub>
 
 - **[jev-gateway](https://github.com/vinilana/jev-gateway)** — 把 Jev 接进编程智能体，用于工具调用的推理判断。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★328 · vinilana · `TS`</sub>
+  <sub>`开源项目` · ★326 · vinilana · `TS`</sub>
 
 - **[jev-drone](https://github.com/RomanSlack/jev-drone)** — 拿 Jev 控无人机。底层飞控继续负责稳定和安全，Jev 只做爬升、刹车、穿越障碍这类上层判断。
   <sub>`开源项目` · ★307 · `Py` · `choice` · `score` · `noul` · ⚠ `宣称未核实`</sub>
 
 - **[quackd](https://github.com/rokbenko/roboglot)** — 统管所有机器人的 CLI：每台机器人配一个 LLM 作大脑，由 Jev 做决策。 <sub>(机翻)</sub>
-  <sub>`插件` · ★305 · rokbenko · `Py`</sub>
+  <sub>`插件` · ★304 · rokbenko · `Py`</sub>
 
 - **[jev-mem](https://github.com/libingzheren/Jev-Mem)** — Jev-Mem：由 System One 控制的智能体记忆。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★302 · libingzheren · `Py`</sub>
+  <sub>`开源项目` · ★301 · libingzheren · `Py`</sub>
 
 - **[jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision)** — Jev DSH 决策引擎：面向 Agent Harness 的结构化决策插件，原生支持 DeepSeek Harness。 <sub>(机翻)</sub>
-  <sub>`插件` · ★277 · devin-axis · `JS` · ⚠ `无许可证`</sub>
+  <sub>`插件` · ★276 · devin-axis · `JS` · ⚠ `无许可证`</sub>
 
 - **[jev-social](https://github.com/socai-io/jev-social)** — 只读的 Instagram、TikTok 与 LinkedIn 调研：Jev 先路由平台，再从最新浏览器证据中选择受限的 socai CLI 动作；代码校验目标并保留来源链接。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★248 · socai-io · `JS` · `choice` · ⚠ `需第三方密钥`</sub>
+  <sub>`开源项目` · ★249 · socai-io · `JS` · `choice` · ⚠ `需第三方密钥`</sub>
 
 - **[jevpilot](https://github.com/standardagents/jevpilot)** — 驾驶模拟器的自动驾驶，每个 tick 问两个 choice；只剩单一选项的问题直接在本地短路，不花钱发出去。
-  <sub>`开源项目` · ★242 · `JS` · `choice` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★243 · `JS` · `choice` · ⚠ `无许可证`</sub>
 
 - **[fastbrowse](https://github.com/agent-labs-dev/fastbrowse)** — 快速浏览器智能体：Jev 从页面现有内容里挑动作，LLM 负责阅读与规划。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★238 · agent-labs-dev · `Py`</sub>
+  <sub>`开源项目` · ★240 · agent-labs-dev · `Py`</sub>
 
 - **[jev-trade](https://github.com/aowang-ai/jev-trade)** — 在 Hyperliquid 上实盘运行的 Jev 交易机器人。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★234 · aowang-ai · `TS`</sub>
@@ -127,34 +127,34 @@ _智能体下一步该调用哪个工具或动作。_
   <sub>`开源项目` · ★228 · `TS` · `choice` · `noul` · ⚠ `无许可证`</sub>
 
 - **[systemoneharness](https://github.com/HarnessRouter/SystemOneHarness)** — 面向 System One 模型的 harness。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★205 · harnessrouter · `Py`</sub>
+  <sub>`开源项目` · ★207 · harnessrouter · `Py`</sub>
 
 - **[neo4jev](https://github.com/jexp/neo4jev)** — 把 Jev 塞进知识图谱。每走到一个节点，判断下一条最值得走的边，再一路找下去。
-  <sub>`开源项目` · ★193 · `Py` · `choice`</sub>
+  <sub>`开源项目` · ★196 · `Py` · `choice`</sub>
 
 - **[system1-agents](https://github.com/ThinkFlowLab/system1-agents)** — 把 System 1 决策模型（Jev、Laya、Cua-S1）当作智能体的大脑：浏览器操作、电脑操作、游戏与机器人。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★192 · thinkflowlab · `Py`</sub>
+  <sub>`开源项目` · ★186 · thinkflowlab · `Py`</sub>
 
 - **[interlinked-cli](https://github.com/QuentinCody/interlinked-cli)** — 给你的 harness 做的 harness：本地钩子、品味约束与开发者可观测性。 <sub>(机翻)</sub>
   <sub>`插件` · ★185 · quentincody · `TS`</sub>
 
 - **[pi-jev](https://github.com/y0usaf/pi-jev)** — 给编程智能体做的决策层：一个可度量的工具调用闸门，外加一个返回校准答案的类型化提问。
-  <sub>`插件` · ★172 · y0usaf · `TS`</sub>
+  <sub>`插件` · ★170 · y0usaf · `TS`</sub>
 
 - **[macbrow](https://github.com/timpratim/macbrow)** — 由 Gradium 驱动的免手操作 Mac 与浏览器控制。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★164 · timpratim · `Py`</sub>
 
 - **[jev-guard](https://github.com/leepokai/jev-guard)** — 给所有编程智能体做的自动模式：结合会话上下文给每次工具调用打风险分（拒绝／询问／放行）。 <sub>(机翻)</sub>
-  <sub>`插件` · ★161 · leepokai · `JS`</sub>
+  <sub>`插件` · ★162 · leepokai · `JS`</sub>
 
 - **[skillranker](https://github.com/Dicklesworthstone/skillranker)** — 用当前会话上下文给智能体的技能排序以决定下一步，带 Claude Code hook。
   <sub>`插件` · ★154 · dicklesworthstone · `Rs`</sub>
 
+- **[jev-webmcp-extension](https://github.com/sdras/jev-webmcp-extension)** — 一个演示 Jev 与 WebMCP 结合的小扩展。 <sub>(机翻)</sub>
+  <sub>`插件` · ★140 · sdras · `JS`</sub>
+
 - **[jev-browser](https://github.com/Ying-Kai-Liao/jev-browser)** — 浏览器自动化：LLM 负责规划，Jev（TypeSafe System One）负责决策。提供库、CLI 和 MCP 服务器。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★139 · ying-kai-liao · `JS`</sub>
-
-- **[jev-webmcp-extension](https://github.com/sdras/jev-webmcp-extension)** — 一个演示 Jev 与 WebMCP 结合的小扩展。 <sub>(机翻)</sub>
-  <sub>`插件` · ★136 · sdras · `JS`</sub>
 
 - **[jev-use](https://github.com/savka777/jev-use)** — 说出来，Mac 就去做。基于 Jev 的电脑操作框架，通过辅助功能接口读取屏幕，速度快，不需要视觉模型。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★135 · savka777 · `Swift`</sub>
@@ -166,10 +166,10 @@ _智能体下一步该调用哪个工具或动作。_
   <sub>`基准测试` · ★96 · nekuda-ai · `TS`</sub>
 
 - **[jev-use](https://github.com/shitianfang/jev-use)** — 一个智能体插件：把不需要文本输出的步骤交给 Jev，而不是主模型。
-  <sub>`插件` · ★89 · shitianfang · `JS`</sub>
+  <sub>`插件` · ★91 · shitianfang · `JS`</sub>
 
 - **[jev-libero](https://github.com/Dimweaker/jev-libero)** — 精细的机器人控制，带物理预览与可配置的 LIBERO 任务。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★87 · dimweaker · `Py`</sub>
+  <sub>`开源项目` · ★88 · dimweaker · `Py`</sub>
 
 - **[jev-desktop](https://github.com/yikangy873-gif/jev-desktop)** — 在 Codex Computer Use 内部做动作选择。 <sub>(机翻)</sub>
   <sub>`插件` · ★79 · yikangy873-gif · `JS`</sub>
@@ -183,20 +183,26 @@ _智能体下一步该调用哪个工具或动作。_
 - **[robojev](https://github.com/lykycy123/RoboJEV)** — 在 MuJoCo 里对 Franka Panda 做两阶段 JEV 控制。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★64 · lykycy123 · `Py`</sub>
 
+- **[Jev_Star](https://github.com/sc2musa/Jev_Star)** — 星际争霸 II 的宏观运营与微操：由 JEV 选择动作，可选配 LLM 做规划；附论文和完整的获胜对局录像。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★60 · sc2musa · `Py` · ⚠ `无许可证`</sub>
+
 - **[laya-jev-GraphRAG](https://github.com/bodepudimuneendra-netizen/ConsciousDB)** — 一个智能体式 GraphRAG 引擎，可切换 System One 决策模型（本地 Laya 或云端 Jev）。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★59 · bodepudimuneendra-netizen · `Py`</sub>
 
-- **[Jev_Star](https://github.com/sc2musa/Jev_Star)** — 星际争霸 II 的宏观运营与微操：由 JEV 选择动作，可选配 LLM 做规划；附论文和完整的获胜对局录像。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★58 · sc2musa · `Py` · ⚠ `无许可证`</sub>
-
-- **[Jevbridge](https://github.com/tacticocc/Jevbridge)** — 把 TypeSafe Jev 与任意 LLM 连起来的 ACP 与 MCP 适配器：在 Codex、Claude 等旁边提供电脑操作和带类型的决策。 <sub>(机翻)</sub>
+- **[Jevbridge](https://github.com/tacticodotai/Jevbridge)** — 把 TypeSafe Jev 与任意 LLM 连起来的 ACP 与 MCP 适配器：在 Codex、Claude 等旁边提供电脑操作和带类型的决策。 <sub>(机翻)</sub>
   <sub>`插件` · ★53 · gamesonrblx · `TS`</sub>
 
 - **[Jev-as-Policy](https://github.com/YuanKJing/Jev-as-Policy)** — “JEV 作为策略”的开源仓库：一键搭建仿真环境，用 Jev 选择动作。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★50 · yuankjing · `Py`</sub>
 
+- **[jev-harness](https://github.com/TypeSafeAI/jev-harness)** — 为 TypeSafe AI Jev 打造的编码框架：LLM 提出方案，Jev 回答窄问题，代码做决定，每一步都有记录。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★47 · typesafeai · `TS`</sub>
+
 - **[jev-reviewer](https://github.com/choxos/jev-reviewer)** — 系统综述的数据抽取：让 Jev 从论文及其补充材料里按抽取表取值，并附原文引用。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★47 · choxos · `JS`</sub>
+
+- **[browserclaw](https://github.com/GoldenLoaf24h/browserpaw)** — 高效率的 Chrome 浏览器自动化 MCP server。 <sub>(机翻)</sub>
+  <sub>`插件` · ★46 · goldenloaf24h · `TS`</sub>
 
 - **[jev-browser-skill](https://github.com/hqman/jev-browser-skill)** — 由 Jev 驱动的隔离 Playwright Chromium：编码智能体执行一个范围很窄的浏览器目标，由 Jev 选择页面内的操作；默认经 Vercel AI Gateway，也可直接调用 TypeSafe API。 <sub>(机翻)</sub>
   <sub>`插件` · ★46 · hqman · `TS`</sub>
@@ -206,12 +212,6 @@ _智能体下一步该调用哪个工具或动作。_
 
 - **[live-jev](https://github.com/okinaaudio/live-jev)** — 用一句简短的话（日语或英语）控制 Ableton Live。⌘⇧Space 呼出，打字或口述，完成。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★46 · okinaaudio · `Py`</sub>
-
-- **[browserclaw](https://github.com/GoldenLoaf24h/browserpaw)** — 高效率的 Chrome 浏览器自动化 MCP server。 <sub>(机翻)</sub>
-  <sub>`插件` · ★44 · goldenloaf24h · `TS`</sub>
-
-- **[jev-harness](https://github.com/TypeSafeAI/jev-harness)** — 为 TypeSafe AI Jev 打造的编码框架：LLM 提出方案，Jev 回答窄问题，代码做决定，每一步都有记录。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★44 · typesafeai · `TS`</sub>
 
 - **[jev-cua](https://github.com/ronadin2002/jev-cua)** — 用语音和文字控制 macOS：一个悬浮栏，由 Jev 实时选择界面操作，并持续执行“观察—行动—验证”循环。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★42 · ronadin2002 · `Swift` · ⚠ `无许可证`</sub>
@@ -232,13 +232,13 @@ _智能体下一步该调用哪个工具或动作。_
   <sub>`开源项目` · ★34 · jomatsu · `TS`</sub>
 
 - **[jevgpt](https://github.com/Bewinxed/jevgpt)** — 用一个不会生成文本的模型搭的聊天机器人（自回归驱动）。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★32 · bewinxed · `TS`</sub>
+  <sub>`开源项目` · ★33 · bewinxed · `TS`</sub>
 
 - **[CUA-JEV](https://github.com/ZJU-REAL/CUA-JEV)** — 用 Jev 做电脑操作。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★31 · zju-real · `Py`</sub>
+  <sub>`开源项目` · ★32 · zju-real · `Py`</sub>
 
 - **[jev-macos-loop](https://github.com/jcpsimmons/jev-macos-loop)** — 开源的 macOS computer use 与原生 GUI 自动化，运行在 Apple 芯片上。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★31 · jcpsimmons · `JS`</sub>
+  <sub>`开源项目` · ★32 · jcpsimmons · `JS`</sub>
 
 - **[laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)** — 本地开源的 Jev 替代：用 Laya 做浏览器智能体决策。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★30 · chenneyzhuang · `Py` · ⚠ `并非 Jev 本身`</sub>
@@ -252,14 +252,14 @@ _智能体下一步该调用哪个工具或动作。_
 - **[jev-usecases](https://github.com/kenhuangus/jev-usecases)** — 生产级的 Jev 用例 harness，带置信度门控的决策逻辑。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★27 · kenhuangus · `Py`</sub>
 
+- **[jev-reflex-autonomy-lab](https://github.com/khordoo/jev-reflex-autonomy-lab)** — 多无人机自主实验室：展示 Jev 的反射式决策，可选叠加 System 2 战略指导。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★26 · khordoo · `TS`</sub>
+
 - **[smartmoney-cub](https://github.com/myc0576/SmartMoney-Cub)** — 只读的交易日志与复盘 harness：Jev 类型化判断、智能体集成，以及一个可复现的金融基准。 <sub>(机翻)</sub>
   <sub>`基准测试` · ★26 · myc0576 · `Py`</sub>
 
 - **[jev-mail-classifier](https://github.com/parth-kp/jev-mail-classifier)** — 用 Jev 给收件箱分类：打标、移动、标记、通知，全部配置驱动。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★25 · parth-kp · `Py`</sub>
-
-- **[jev-reflex-autonomy-lab](https://github.com/khordoo/jev-reflex-autonomy-lab)** — 多无人机自主实验室：展示 Jev 的反射式决策，可选叠加 System 2 战略指导。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★25 · khordoo · `TS`</sub>
 
 - **[jev-ultrafast-mcp](https://github.com/jiawei686/jev-ultrafast-mcp)** — 把整个浏览器任务一次性交出去：决策模型在服务端驱动页面，一个流程只需一次调用，而不是每次点击一轮。基于 Chrome DevTools 协议，提供基于引用的元素表、代码检查的断言和零模型的宏回放。 <sub>(机翻)</sub>
   <sub>`插件` · ★25 · jiawei686 · `Py`</sub>
@@ -273,14 +273,14 @@ _智能体下一步该调用哪个工具或动作。_
 - **[public-browser](https://github.com/Silbercue/public-browser)** — 让 Claude Code 和 Cursor 驱动 Chrome，使用你真实的浏览器配置，并称能减少 token、成本与工具调用。 <sub>(机翻)</sub>
   <sub>`插件` · ★23 · silbercue · `TS` · ⚠ `宣称未核实`</sub>
 
+- **[jev-bot](https://github.com/bl888m/jev-bot)** — 由 JEV 驱动的股票、加密货币与迷因币市场决策机器人：输入状态，输出 BUY/SELL/HOLD/AVOID，默认模拟交易。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★22 · bl888m · `Py`</sub>
+
 - **[live-jev](https://github.com/vinilana/live-jev)** — 浏览器里的 2D 自动驾驶仿真，由 Jev 决策模型驱动。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★22 · vinilana · `JS` · ⚠ `无许可证`</sub>
 
 - **[OmniJev](https://github.com/shapsider/OmniJev)** — OmniJev：多模态的有限选项决策接口与 MuJoCo 具身工作台，提供轨迹回放与决策概率。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★22 · shapsider · `Py`</sub>
-
-- **[jev-bot](https://github.com/bl888m/jev-bot)** — 由 JEV 驱动的股票、加密货币与迷因币市场决策机器人：输入状态，输出 BUY/SELL/HOLD/AVOID，默认模拟交易。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★21 · bl888m · `Py`</sub>
 
 - **[jev-code](https://github.com/rhighs/jev-code)** — 由 Jev 类型化决策和受约束的 AST 生成驱动的交互式 TypeScript 编码 CLI。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★21 · rhighs · `TS`</sub>
@@ -354,6 +354,9 @@ _智能体下一步该调用哪个工具或动作。_
 - **[jevloop](https://github.com/parkavenue9639/jevloop)** — 由 Jev 驱动的通用智能体框架，追求更快、更低成本的执行，并内置与纯 LLM 智能体的并排对比实验。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★11 · parkavenue9639 · `Py`</sub>
 
+- **[typesafe-jev](https://github.com/gtaras7/typesafe-jev)** — 用 Jev 筛选一整个文件夹的简历：类型化判断、可编辑的策略、免费重新打分。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★11 · gtaras7 · `TS`</sub>
+
 - **[aside-jev](https://github.com/himomohi/aside-jev)** — 让 Aside 智能体用 Jev 做决策（Choice／Score／Noul）。 <sub>(机翻)</sub>
   <sub>`SDK` · ★10 · himomohi · `Py`</sub>
 
@@ -365,9 +368,6 @@ _智能体下一步该调用哪个工具或动作。_
 
 - **[macos-computer-use-kit](https://github.com/Sur-Cai/macos-computer-use-kit)** — 面向 macOS AI 智能体的、以辅助功能为先的电脑操作工具包，可选配 Jev（TypeSafe System One）语义护栏。 <sub>(机翻)</sub>
   <sub>`插件` · ★10 · sur-cai · `Py`</sub>
-
-- **[typesafe-jev](https://github.com/gtaras7/typesafe-jev)** — 用 Jev 筛选一整个文件夹的简历：类型化判断、可编辑的策略、免费重新打分。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★10 · gtaras7 · `TS`</sub>
 
 - **[agent-fastpath](https://github.com/abhishekswe/agent-fastpath)** — Jev MCP server：给编程智能体的决策层。 <sub>(机翻)</sub>
   <sub>`插件` · ★9 · abhishekswe · `TS`</sub>
@@ -390,6 +390,9 @@ _智能体下一步该调用哪个工具或动作。_
 - **[dsh-jev-prune](https://github.com/yangyu666/dsh-jev-prune)** — 给 DeepSeek Harness 的 Jev 判定式上下文压缩：语义化的工具结果裁剪。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★8 · yangyu666 · `JS`</sub>
 
+- **[jev-browser-skill](https://github.com/zurfyx/jev-browser-skill)** — 让约 100 毫秒的 Jev 决策模型驱动你的浏览器 —— 给 Claude Code 和 Codex 的即插即用技能。 <sub>(机翻)</sub>
+  <sub>`插件` · ★8 · zurfyx · `JS`</sub>
+
 - **[jev-frontend-qa](https://github.com/Nainish-Rai/jev-frontend-qa)** — 证据驱动的前端 QA，构建在 Jev Ultrafast 与浏览器 harness 之上。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★8 · nainish-rai · `Py`</sub>
 
@@ -404,6 +407,9 @@ _智能体下一步该调用哪个工具或动作。_
 
 - **[jev-skills](https://github.com/eran-broder/jev-skills)** — 没有“上下文税”的技能：Claude Code 与 Codex 插件，由 TypeSafe 的 Jev 在每一轮决定模型需要哪些技能。 <sub>(机翻)</sub>
   <sub>`插件` · ★8 · eran-broder · `TS`</sub>
+
+- **[jevdroid](https://github.com/antiyro/jevdroid)** — 用 Jev 通过 ADB 控制 Android 的类型化 Python 框架。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★8 · antiyro · `Py`</sub>
 
 - **[slidepilot](https://github.com/harshil1712/slidepilot)** — 给 Slidev 做的语音驱动语义自动翻页，由 Cloudflare Agents 与 Jev 驱动。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★8 · harshil1712 · `TS`</sub>
@@ -425,9 +431,6 @@ _智能体下一步该调用哪个工具或动作。_
 
 - **[jev-voice-control](https://github.com/chris-wozniczek/jev-voice-control)** — 用语音控制 Mac：语音 → Jev 类型化决策 → macOS 自动化。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★7 · chris-wozniczek · `Swift`</sub>
-
-- **[jevdroid](https://github.com/antiyro/jevdroid)** — 用 Jev 通过 ADB 控制 Android 的类型化 Python 框架。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★7 · antiyro · `Py`</sub>
 
 - **[jevshield](https://github.com/lgy1027/jevshield)** — 亚 100 毫秒的智能体工具调用安全闸门。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★7 · lgy1027 · `Py`</sub>
@@ -504,6 +507,9 @@ _智能体下一步该调用哪个工具或动作。_
 - **[jev-starter](https://github.com/hamakyo/jev-starter)** — 基于 Jev 的类型化、策略驱动决策工作流：置信路由、回退与评测。 <sub>(机翻)</sub>
   <sub>`插件` · ★4 · hamakyo · `TS`</sub>
 
+- **[jev-turbo](https://github.com/sightmap/jev-turbo)** — 由 Jev 驱动的语义化浏览器操作。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★4 · sightmap · `Go`</sub>
+
 - **[jevcumber](https://github.com/RubyBrewsday/jevcumber)** — 只写 .feature 文件就能写 Cucumber 测试：无需步骤定义，由 Jev（TypeSafe AI）解析每一个 Gherkin 步骤。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★4 · rubybrewsday · `TS`</sub>
 
@@ -522,9 +528,6 @@ _智能体下一步该调用哪个工具或动作。_
 - **[jev-browser-local](https://github.com/rorshopping/jev-browser-local)** — 在完全本地的 JEV 式决策引擎上运行 jev-browser（不使用云 API），附显存保护和实测基准。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★3 · rorshopping · `Py` · ⚠ `并非 Jev 本身`</sub>
 
-- **[jev-browser-skill](https://github.com/zurfyx/jev-browser-skill)** — 让约 100 毫秒的 Jev 决策模型驱动你的浏览器 —— 给 Claude Code 和 Codex 的即插即用技能。 <sub>(机翻)</sub>
-  <sub>`插件` · ★3 · zurfyx · `JS`</sub>
-
 - **[jev-browser-skill](https://github.com/ChenYCL/jev-browser-skill)** — 为编码智能体提供浏览器与电脑操作，由 TypeSafe Jev 驱动：来自 System One 模型的校准判断。 <sub>(机翻)</sub>
   <sub>`插件` · ★3 · chenycl · `JS`</sub>
 
@@ -536,9 +539,6 @@ _智能体下一步该调用哪个工具或动作。_
 
 - **[jev-physical-ai](https://github.com/robokrunch/jev-physical-ai)** — 把 Jev 用在机器人、机群与边缘硬件上 —— 附真实实测数字。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · robokrunch · `Py`</sub>
-
-- **[jev-turbo](https://github.com/sightmap/jev-turbo)** — 由 Jev 驱动的语义化浏览器操作。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3 · sightmap · `Go`</sub>
 
 - **[jevex](https://github.com/jvsteiner/jevex)** — 一个最小化的智能体：由 Jev 主导循环，LangChain 聊天模型只负责填写参数和最终回复；背后是三个本地 MCP 服务器、十二个可用工具。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · jvsteiner · `Py`</sub>

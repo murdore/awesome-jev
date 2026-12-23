@@ -7,13 +7,13 @@ _介绍模型或整个领域，而非单一模式。_
 这个决策的全部已收录例子 —— 共 451 条，官方优先，其次是含代码的，再按 star 排序。同样这些行及其警示也在[索引](../../README.zh-CN.md#总览)里；[站点](https://kydlikebtc.github.io/awesome-jev/?p=overview&lang=zh)还能按语言、原语和形态进一步筛选。
 
 - **[Official agent skill for Claude Code](https://docs.typesafe.ai/agent-skill)** ⭐ — 把 TypeSafe 官方技能装进 Claude Code，让智能体自己写出正确的 Jev 调用，不必每次手动贴 API 结构。
-  <sub>`官方文档` · ★2,954 · `sh`</sub>
+  <sub>`官方文档` · ★2,955 · `sh`</sub>
 
 - **[typesafe-ai/skills](https://github.com/typesafe-ai/skills)** ⭐ — Claude Code 插件背后的官方技能仓库，里面的 SKILL.md 教会智能体如何使用 System One API。
-  <sub>`插件` · ★2,954 · `sh`</sub>
+  <sub>`插件` · ★2,955 · `sh`</sub>
 
 - **[system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python)** ⭐ — 一个可直接替换 TypeSafeClient 的适配器，底层走普通 LLM API —— 没有 Jev 权限也能跑 Jev 形状的代码。
-  <sub>`SDK` · ★410 · `Py`</sub>
+  <sub>`SDK` · ★413 · `Py`</sub>
 
 - **[typesafe-sdk (Python)](https://github.com/typesafe-ai/typesafe-sdk-python)** ⭐ — 官方 Python 客户端。含同步与异步客户端、支持 retry-after 的重试策略，以及 Choice/Score/Noul 辅助类。
   <sub>`SDK` · ★323 · `Py` · `choice` · `score` · `noul`</sub>
@@ -40,118 +40,118 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`官方文档`</sub>
 
 - **[OpenCode Zen: Jev resale](https://github.com/anomalyco/opencode)** — 一个编程智能体，其托管网关转售 Jev，还提供一个免费档位的模型 id。
-  <sub>`平台集成` · ★233,527 · `TS`</sub>
+  <sub>`平台集成` · ★235,500 · `TS`</sub>
 
 - **[langchain](https://github.com/langchain-ai/langchain)** — 智能体工程平台。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★150,872 · langchain-ai · `Py`</sub>
+  <sub>`开源项目` · ★151,128 · langchain-ai · `Py`</sub>
 
 - **[litellm](https://github.com/BerriAI/litellm)** — 高性能 AI 网关：Rust 内核加 Python SDK，以 OpenAI 或原生格式调用上百种 LLM API。 <sub>(机翻)</sub>
-  <sub>`平台集成` · ★65,149 · berriai · `Py`</sub>
+  <sub>`平台集成` · ★65,591 · berriai · `Py`</sub>
 
 - **[oh-my-pi](https://github.com/can1357/oh-my-pi)** — 深度整合 IDE 的编程智能体。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★41,256 · can1357 · `TS`</sub>
+  <sub>`开源项目` · ★41,848 · can1357 · `TS`</sub>
 
 - **[laya](https://github.com/NandhaKishorM/laya)** — 非自回归的 System 1 决策引擎：一次前向传播即可对任意文本给出 choice、score 与是非判断，支持 100 多种语言，并按请求路由到合适的检查点。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★36,393 · nandhakishorm · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★36,487 · nandhakishorm · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[ai](https://github.com/vercel/ai)** — TypeScript 的 AI 工具包，来自 Next.js 的作者们。 <sub>(机翻)</sub>
-  <sub>`SDK` · ★28,594 · vercel · `TS`</sub>
+  <sub>`SDK` · ★28,704 · vercel · `TS`</sub>
 
 - **[openwork](https://github.com/different-ai/openwork)** — 某协作工具的开源替代品。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★24,796 · different-ai · `TS` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★24,861 · different-ai · `TS` · ⚠ `并非 Jev 本身`</sub>
 
 - **[Opik TypeSafe tracker](https://github.com/comet-ml/opik/blob/main/sdks/python/src/opik/integrations/typesafe/opik_tracker.py)** — 包装同步与异步客户端，把每次 system_one 调用记录成一个可追踪的 span。
-  <sub>`开源项目` · ★23,644 · `Py`</sub>
+  <sub>`开源项目` · ★23,698 · `Py`</sub>
 
 - **[pydantic-ai](https://github.com/pydantic/pydantic-ai)** — Python 做 AI 的方式：智能体、实时语音、图像生成、嵌入。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★21,731 · pydantic · `Py`</sub>
+  <sub>`开源项目` · ★21,891 · pydantic · `Py`</sub>
 
 - **[eliza](https://github.com/elizaOS/eliza)** — 开源的智能体操作系统。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★19,991 · elizaos · `TS`</sub>
+  <sub>`开源项目` · ★20,007 · elizaos · `TS`</sub>
 
 - **[@effect/ai-typesafe](https://github.com/Effect-TS/effect)** — 在 Jev 之上实现 Effect 的 DecisionModel 接口，并罕见地坦白说明取整行为尚未核实。
-  <sub>`平台集成` · ★17,971 · `TS` · `choice` · `score` · `noul`</sub>
+  <sub>`平台集成` · ★18,023 · `TS` · `choice` · `score` · `noul`</sub>
 
 - **[kev](https://github.com/jaredpalmer/kev)** — 一套可训练、可自托管的 Jev-like 决策模型，API 与 System One 兼容 —— 官方 SDK 可以直接指向你自己的服务。
-  <sub>`Jev 替代实现` · ★10,830 · Jared Palmer · `Py` · `choice` · `score` · `noul` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★10,950 · Jared Palmer · `Py` · `choice` · `score` · `noul` · ⚠ `并非 Jev 本身`</sub>
 
 - **[Bifrost TypeSafe gateway route](https://github.com/maximhq/bifrost/tree/dev/core/providers/typesafe)** — 一个 Go 网关 provider，对原生 API 做一比一透传 —— 官方 SDK 只需改 base URL 即可使用。
-  <sub>`开源项目` · ★10,478 · `Go`</sub>
+  <sub>`开源项目` · ★10,629 · `Go`</sub>
 
 - **[rig-typesafeai](https://github.com/0xPlaygrounds/rig)** — Rust 集成，选项数量在编译期检查 —— 超过 255 个选项的 Choice 会编译失败，而不是运行时才报错。
-  <sub>`平台集成` · ★9,472 · `Rs` · `choice` · `score` · `noul`</sub>
+  <sub>`平台集成` · ★9,529 · `Rs` · `choice` · `score` · `noul`</sub>
 
 - **[deep-searcher](https://github.com/zilliztech/deep-searcher)** — 开源的深度研究替代方案，在私有数据上推理与检索。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★8,420 · zilliztech · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★8,422 · zilliztech · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[laya-mlx](https://github.com/mizorewww/laya-mlx)** — 给 Laya 类型化决策模型的原生 MLX 运行时：短决策 7–14 毫秒，不生成文本。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★7,154 · mizorewww · `Py`</sub>
+  <sub>`开源项目` · ★7,163 · mizorewww · `Py`</sub>
 
 - **[Kiln: Jev adapter](https://github.com/Kiln-AI/Kiln)** — 一个接进 adapter registry 的「JSON Schema 转问题」编译器，并诚实说明了它无法支持的场景。
-  <sub>`平台集成` · ★5,341 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`平台集成` · ★5,357 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[SemIf](https://github.com/TheoLeeCJ/SemIf-OpenJev)** — 一个独立的「语义 if」实现，开门见山声明与 Jev 和 TypeSafe 无隶属关系。
-  <sub>`Jev 替代实现` · ★5,039 · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★5,049 · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[ruby_llm: TypeSafe provider](https://github.com/crmne/ruby_llm)** — 带专门 System One 协议的 Ruby provider，是 Ruby 侧接入 Jev 的主要路径。
-  <sub>`平台集成` · ★4,540 · `Rb` · `choice` · `score` · `noul`</sub>
+  <sub>`平台集成` · ★4,549 · `Rb` · `choice` · `score` · `noul`</sub>
 
 - **[memsearch](https://github.com/zilliztech/memsearch)** — 面向多个 AI 编程智能体的持久化统一记忆层。 <sub>(机翻)</sub>
-  <sub>`插件` · ★3,070 · zilliztech · `Py`</sub>
+  <sub>`插件` · ★3,102 · zilliztech · `Py`</sub>
 
 - **[ax](https://github.com/ax-llm/ax)** — TypeScript 版的 DSPy 框架。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3,012 · ax-llm · `TS`</sub>
+  <sub>`开源项目` · ★3,013 · ax-llm · `TS`</sub>
 
 - **[NanoJev](https://github.com/TianyuCodings/NanoJev)** — 自称 Jev 的「nano 复刻版」，用途是拿来读，不是拿来上生产。
-  <sub>`Jev 替代实现` · ★2,636 · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★2,627 · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[celesto](https://github.com/CelestoAI/celesto)** — 给 AI 智能体的安全持久化计算环境。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★2,140 · celestoai · `Py`</sub>
+  <sub>`开源项目` · ★2,141 · celestoai · `Py`</sub>
 
 - **[vellum-assistant](https://github.com/vellum-ai/vellum-assistant)** — 易于配置的 AI 助手：全天候工作、了解你的偏好。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★1,536 · vellum-ai · `TS`</sub>
+  <sub>`开源项目` · ★1,546 · vellum-ai · `TS`</sub>
 
 - **[jevlike](https://github.com/vinnylarouge/jevlike)** — 一个独立可训练的模型，输入输出形状与 Jev 相同：文本加 N 个选项进，每个选项一个概率出，单次前向完成。
-  <sub>`Jev 替代实现` · ★1,375 · vinnylarouge · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★1,376 · vinnylarouge · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[laya](https://github.com/receptron/laya)** — 通过 ONNX Runtime 从 Node.js／TypeScript 运行开源的 Jev 兼容 System-1 决策模型。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★1,136 · receptron · `TS`</sub>
+  <sub>`开源项目` · ★1,143 · receptron · `TS`</sub>
 
 - **[awesome-jev (heyjunpenn)](https://github.com/heyjunpenn/awesome-jev)** — 覆盖最广的同类目录：数百个项目、六种语言，且它的 README 本身就是被解析的数据源。
-  <sub>`开源项目` · ★1,119 · heyjunpenn · `TS`</sub>
+  <sub>`开源项目` · ★1,122 · heyjunpenn · `TS`</sub>
 
 - **[kody](https://github.com/kody-hq/kody)** — 你的助手之家：AI 智能体所需的记忆、密钥、代码与自动化。 <sub>(机翻)</sub>
-  <sub>`插件` · ★1,078 · kentcdodds · `TS`</sub>
+  <sub>`插件` · ★1,100 · kentcdodds · `TS`</sub>
 
 - **[decider](https://github.com/Mapika/decider)** — 一族 System One 风格的模型，从开源基座微调而来，做单次类型化决策。
   <sub>`Jev 替代实现` · ★1,045 · mapika · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow)** — Jev 的开源本地版：由 LLM 产出类型化决策，且不生成任何 token。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★983 · rizzo-ai-academy · `Py` · ⚠ `并非 Jev 本身`</sub>
-
-- **[von](https://github.com/wfzyx/von)** — 开源的 System One 决策模型：非自回归、15 毫秒以内，可在本地替换 TypeSafe Jev。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★919 · wfzyx · `Py` · ⚠ `并非 Jev 本身` `已归档`</sub>
+  <sub>`Jev 替代实现` · ★989 · rizzo-ai-academy · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jev-chat-windows](https://github.com/jev-chat/jev-chat-windows)** — 微信（Windows）旁挂回复辅助：截图加本地 OCR 读消息，Jev 判断意图，生成候选，发送永远手动。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★917 · jev-chat · `Py`</sub>
+  <sub>`开源项目` · ★923 · jev-chat · `Py`</sub>
+
+- **[von](https://github.com/wfzyx/von)** — 开源的 System One 决策模型：非自回归、15 毫秒以内，可在本地替换 TypeSafe Jev。 <sub>(机翻)</sub>
+  <sub>`Jev 替代实现` · ★920 · wfzyx · `Py` · ⚠ `并非 Jev 本身` `已归档`</sub>
 
 - **[localjev](https://github.com/githubnext/localjev)** — GitHub Next 用 TypeScript 写的本地 Jev 兼容 POST /v1/systemone 接口：在打过补丁的 vLLM 上，通过一步式结构化读取从 DiffusionGemma 模型得到概率。它重新实现的是协议，而不是模型。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★852 · githubnext · `TS` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★851 · githubnext · `TS` · ⚠ `并非 Jev 本身`</sub>
 
 - **[openjev](https://github.com/razorback16/openjev)** — 基于开源扩散模型的 Jev 兼容决策服务。
-  <sub>`Jev 替代实现` · ★814 · razorback16 · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★820 · razorback16 · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[distill](https://github.com/samuelfaj/distill)** — 用远更少的 token 完成远更多的事。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★791 · samuelfaj · `Rs`</sub>
+  <sub>`开源项目` · ★793 · samuelfaj · `Rs`</sub>
 
 - **[awesome-jev-projects](https://github.com/logicrw/awesome-jev-projects)** — 一个同类目录，主打生态广度：来源锚定到具体 commit、四语 README、以及一个生成式站点。
-  <sub>`开源项目` · ★754 · logicrw · `JS`</sub>
+  <sub>`开源项目` · ★756 · logicrw · `JS`</sub>
 
 - **[jev-docs-zh](https://github.com/datawhalechina/jev-cookbook)** — Jev 官方使用文档的非官方中文翻译。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★735 · bald0wang · `Py`</sub>
+  <sub>`开源项目` · ★741 · bald0wang · `Py`</sub>
 
 - **[aiavatarkit](https://github.com/uezo/aiavatarkit)** — 快速构建基于 AI 的对话式虚拟形象。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★713 · uezo · `Py`</sub>
+  <sub>`开源项目` · ★716 · uezo · `Py`</sub>
 
 - **[jev-skill](https://github.com/wuyoscar/jev-skill)** — 一个 agent 技能加 CLI：校验三种原语、在产生计费调用前要求明确同意、并禁止在模拟时编造输出。
   <sub>`插件` · ★693 · `Py` · `choice` · `score` · `noul`</sub>
@@ -160,49 +160,49 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`Jev 替代实现` · ★666 · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[req_llm](https://github.com/agentjido/req_llm)** — 基于 Req 和 Finch 的可组合 Elixir LLM 交互库。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★614 · agentjido · `Ex`</sub>
+  <sub>`开源项目` · ★615 · agentjido · `Ex`</sub>
 
 - **[jev-chat-jarvis-mac](https://github.com/jev-chat/jev-chat-jarvis-mac)** — 微信消息意图识别悬浮窗（macOS）：看屏加本地小模型判断意图与风险，再生成回复候选。纯只读。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★554 · jev-chat · `Py`</sub>
+  <sub>`开源项目` · ★557 · jev-chat · `Py`</sub>
 
 - **[smithers](https://github.com/smithersai/smithers)** — Smithers：用简单 TypeScript 配置定义工作流的智能体工作流框架。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★469 · smithersai · `TS`</sub>
+  <sub>`开源项目` · ★472 · smithersai · `TS`</sub>
 
 - **[Open-Jev](https://github.com/Zefan-Cai/Open-Jev)** — Open-Jev-27B：开放权重模型，针对给定的上下文、问题和候选项直接返回带类型的概率，而不生成答案——一个可以自己运行的 Jev 式决策模型。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★458 · zefan-cai · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★459 · zefan-cai · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jev-experiments](https://github.com/dabit3/jev-experiments)** — Nader Dabit 的一组 Jev 小实验，每个目录一个：提交审查、shell 防护、发送防护、日志哨兵、即时搜索、重排、语音轮次检测等。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★416 · dabit3 · `TS` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★417 · dabit3 · `TS` · ⚠ `无许可证`</sub>
 
 - **[third-hand](https://github.com/shhivv/third-hand)** — 由决策模型驱动的 computer-use 助手。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★406 · shhivv · `Swift`</sub>
+  <sub>`开源项目` · ★407 · shhivv · `Swift`</sub>
 
 - **[pi-fabric](https://github.com/fabric-runtime/pi-fabric)** — 给 Pi 的可编程工具与智能体运行时。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★374 · monotykamary · `TS`</sub>
+  <sub>`开源项目` · ★378 · monotykamary · `TS`</sub>
 
 - **[jevbench](https://github.com/fstandhartinger/jevbench)** — JevBench v1 —— 面向 Jev 这类类型化决策模型的基准。 <sub>(机翻)</sub>
   <sub>`基准测试` · ★370 · fstandhartinger · `Py`</sub>
 
 - **[typesafe-mcp](https://github.com/itsmostafa/system-one-connector)** — 最适合刚拿到 API 的人。把 Jev 接进 Claude Code、Claude Desktop、Codex 和 Pi，随时做 Choice / Score / Noul。
-  <sub>`插件` · ★367 · `Go` · `choice` · `score` · `noul`</sub>
+  <sub>`插件` · ★368 · `Go` · `choice` · `score` · `noul`</sub>
 
 - **[openwhisper](https://github.com/Knuckles92/OpenWhisper)** — 基于 Whisper 的本地语音转写、听写与会议记录。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★350 · knuckles92 · `Py`</sub>
+  <sub>`开源项目` · ★360 · knuckles92 · `Py`</sub>
 
 - **[crush-monitor](https://github.com/FerryCorleone/crush-monitor)** — 用 Jev 分析微信聊天的情绪、意图与回复表现，本机部署、自带密钥。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★341 · ferrycorleone · `TS`</sub>
+  <sub>`开源项目` · ★339 · ferrycorleone · `TS`</sub>
 
 - **[openjev-sglang](https://github.com/ekzhang/openjev-sglang)** — 用开源模型提供的 Jev 兼容端点，仅做 prefill。
-  <sub>`Jev 替代实现` · ★334 · ekzhang · `Py` · ⚠ `并非 Jev 本身` `无许可证` `已归档`</sub>
+  <sub>`Jev 替代实现` · ★333 · ekzhang · `Py` · ⚠ `并非 Jev 本身` `无许可证` `已归档`</sub>
+
+- **[orchestkit](https://github.com/yonatangross/orchestkit)** — 面向 Claude Code 的完整 AI 开发工具包：106 个技能、36 个智能体、171 个钩子。 <sub>(机翻)</sub>
+  <sub>`插件` · ★324 · yonatangross · `TS`</sub>
 
 - **[jeff](https://github.com/logan-markewich/jeff)** — 自托管的 Jev 直接替代品，底层由 GliFormer 驱动。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★323 · logan-markewich · `Py` · ⚠ `并非 Jev 本身`</sub>
 
-- **[orchestkit](https://github.com/yonatangross/orchestkit)** — 面向 Claude Code 的完整 AI 开发工具包：106 个技能、36 个智能体、171 个钩子。 <sub>(机翻)</sub>
-  <sub>`插件` · ★322 · yonatangross · `TS`</sub>
-
 - **[laya-ultrafast](https://github.com/ipenywis/laya-ultrafast)** — 与 jev-ultrafast 相同，但换成 Laya。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★282 · ipenywis · `Py`</sub>
+  <sub>`开源项目` · ★281 · ipenywis · `Py`</sub>
 
 - **[awesome-jev (fatwang2)](https://github.com/fatwang2/awesome-jev)** — 一个同类目录，提交由 Jev 自己审核，其多语言社区客户端清单相当完整。
   <sub>`开源项目` · ★235 · fatwang2 · `JS`</sub>
@@ -211,10 +211,10 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`开源项目` · ★220 · mmastrac · `TS` · ⚠ `无许可证`</sub>
 
 - **[OpenJev](https://github.com/SiliconLabAI/OpenJev)** — 开源版 Jev。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★188 · siliconlabai · `TS` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★189 · siliconlabai · `TS` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jevk5](https://github.com/allebee/jevk5)** — JevK5：TypeSafe Jev 的开放权重替代品，一次前向传播即给出带概率的类型化决策，权重采用 Apache-2.0。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★174 · allebee · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★175 · allebee · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[Jevmind](https://github.com/dealerdefi/Jevmind)** — 把智能体的决策从它的文字中抽离出来集中管理：带置信度的类型化答案，经过用代码写的关卡，封存进账本，被评分并用于学习。默认在本地规则大脑上离线运行，一个开关即可换成 Jev。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★174 · dealerdefi · `Py`</sub>
@@ -223,10 +223,10 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`插件` · ★173 · avinash-jetwani · `TS`</sub>
 
 - **[runline](https://github.com/shift-labs-ai/codemode)** — 给智能体的代码模式。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★171 · michaelliv · `TS` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★173 · michaelliv · `TS` · ⚠ `无许可证`</sub>
 
 - **[JevAny](https://github.com/SimpleJev/JevAny)** — JevAny：面向强化学习、智能体与模型框架的校准决策层，一次预填充即可返回带类型的答案和选项概率——一个基于 Qwen 骨干的开放 27B 模型，并不是 Jev。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★170 · weitianxin · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★171 · weitianxin · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[webctl](https://github.com/dorkitude/webctl)** — 给智能体用的智能网页搜索 CLI，由 Jev 支撑，大幅省 token。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★168 · dorkitude · `Go`</sub>
@@ -235,19 +235,19 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`开源项目` · ★148 · wquguru · `JS` · ⚠ `无许可证`</sub>
 
 - **[Jev](https://github.com/cobusgreyling/Jev)** — 非官方的 TypeSafe Jev 展示：System One 决策，而不是聊天。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★145 · cobusgreyling · `Py`</sub>
+  <sub>`开源项目` · ★144 · cobusgreyling · `Py`</sub>
 
 - **[jev-voice](https://github.com/kevinbadi/jev-voice)** — 对你的 Mac 说话：本地 whisper.cpp + 每条命令一次 Jev 调用 + macOS 自动化。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★142 · kevinbadi · `Py`</sub>
+  <sub>`开源项目` · ★143 · kevinbadi · `Py`</sub>
 
 - **[open-jev](https://github.com/daseinlabs/open-jev)** — 带自定义微调的开源 Jev 实现。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★138 · daseinlabs · `Py` · ⚠ `并非 Jev 本身`</sub>
+  <sub>`Jev 替代实现` · ★137 · daseinlabs · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jev-foundation-models](https://github.com/peterfriese/system-one-foundation-models)** — 轻量的原生 Swift 6 桥接，把 Jev 接入 Apple 的 Foundation Models。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★135 · peterfriese · `Swift`</sub>
 
 - **[agent-router](https://github.com/nidhi-singh02/agent-router)** — CLI：为一个任务挑选编程智能体与模型／推理强度，然后启动它。 <sub>(机翻)</sub>
-  <sub>`插件` · ★125 · nidhi-singh02 · `TS`</sub>
+  <sub>`插件` · ★126 · nidhi-singh02 · `TS`</sub>
 
 - **[djev](https://github.com/mmastrac/djev)** — 在 DiffusionGemma 上做 Jev 式结构化决策的示例服务。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★120 · mmastrac · `Py` · ⚠ `并非 Jev 本身`</sub>
@@ -268,16 +268,16 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`插件` · ★110 · akashpriyadarshii · `Rs`</sub>
 
 - **[advocaat](https://github.com/pithings/advocaat)** — 一个小巧的类型化客户端，用来对你自己的数据提问。
-  <sub>`SDK` · ★109 · pithings · `TS`</sub>
+  <sub>`SDK` · ★108 · pithings · `TS`</sub>
 
 - **[jevchat](https://github.com/kyle-pena-nlp/jevchat)** — 把 Jev 变成聊天机器人。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★104 · kyle-pena-nlp · `Py` · ⚠ `无许可证`</sub>
 
 - **[jevcore](https://github.com/PerryLink/jevcore)** — 面向 DeepSeek Harness、MCP 与原生 Node 的 TypeSafe Jev 封装：返回带类型的判断而非文字，默认离线。 <sub>(机翻)</sub>
-  <sub>`SDK` · ★98 · perrylink · `TS`</sub>
+  <sub>`SDK` · ★93 · perrylink · `TS`</sub>
 
 - **[jev-trades](https://github.com/zadescoxp/Jev-Trades)** — 用 Jev 驱动的交易机器人。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★91 · zadescoxp · `Py`</sub>
+  <sub>`开源项目` · ★92 · zadescoxp · `Py`</sub>
 
 - **[jev-leftpad](https://github.com/f/jev-leftpad)** — 用 Jev 给字符串做左填充。就是想试试。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★84 · f · `JS`</sub>
@@ -289,7 +289,7 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`开源项目` · ★76 · captaincore · `Go`</sub>
 
 - **[jev-playground](https://github.com/mizchi/jev-playground)** — 一个从 MoonBit 调用 Jev 的演练场：每种问题类型（score、choice、noul）各有一个命令行入口，并附有哪种组合模式更好的实测报告。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★74 · mizchi · `TS` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★75 · mizchi · `TS` · ⚠ `无许可证`</sub>
 
 - **[openthai-systemone](https://github.com/iapp-technology/openthai-systemone)** — OpenThai-SystemOne：开源的泰语加英语 System One 决策模型。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★72 · iapp-technology · `Py`</sub>
@@ -306,17 +306,17 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jeview](https://github.com/andududu/jeview)** — 非官方的本地可视化工具：实时查看你的代码发出的每一次 Jev 调用。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★69 · andududu · `JS`</sub>
 
+- **[dspy-typesafeify](https://github.com/typesafeainate/dspy-typesafeify)** — 给 dspy Signature 加一个装饰器，在合适处自动改用 TypeSafe。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★68 · typesafeainate · `Py`</sub>
+
 - **[jev-rules](https://github.com/EliaAlberti/jev-rules)** — 由 Jev 挑出哪些规则适用于当前提示，让模型只看到相关的那些。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★68 · eliaalberti · `JS`</sub>
-
-- **[dspy-typesafeify](https://github.com/typesafeainate/dspy-typesafeify)** — 给 dspy Signature 加一个装饰器，在合适处自动改用 TypeSafe。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★67 · typesafeainate · `Py`</sub>
 
 - **[sys1](https://github.com/alvarobartt/sys1)** — 用 Rust 编写、兼容 System One 的 API，面向 Laya 等开放决策模型。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★63 · alvarobartt · `Rs` · ⚠ `并非 Jev 本身`</sub>
 
 - **[ruby_decision_model](https://github.com/obie/ruby_decision_model)** — 面向 Jev 这类决策模型的 Ruby 客户端。 <sub>(机翻)</sub>
-  <sub>`SDK` · ★61 · obie · `Rb`</sub>
+  <sub>`SDK` · ★62 · obie · `Rb`</sub>
 
 - **[jevify](https://github.com/fidecastro/jevify)** — 把任意 LLM 以类 Jev 端点形式提供服务的极简方案。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★60 · fidecastro · `Py` · ⚠ `并非 Jev 本身`</sub>
@@ -333,14 +333,14 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jevify](https://github.com/altryne/jevify)** — 一个 agent 技能：发现适合用 Jev 的场景、设计类型化问题，并从近期社区实验中学习。 <sub>(机翻)</sub>
   <sub>`插件` · ★54 · altryne · `Py`</sub>
 
-- **[jev-cli](https://github.com/shaharia-lab/jev-cli)** — TypeSafe AI Jev 模型的命令行工具：对任意文本提出是非题、多选题和评分题，并得到校准后的答案。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★50 · shaharia-lab · `Rs`</sub>
-
 - **[jev-judge-mcp](https://github.com/PyModel/jev-judge-mcp)** — 面向 MCP 智能体的带类型判断工具：把 TypeSafe Jev 模型包装成 verify、screen、find、classify、rerank、decide、compare 等工具。 <sub>(机翻)</sub>
   <sub>`插件` · ★50 · pymodel · `Py`</sub>
 
 - **[edgejev](https://github.com/yzfly/edgejev)** — 离线可用的本地类型化决策：4 核 CPU 单题 15.6 毫秒，ONNX 加 INT8。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★49 · yzfly · `Py`</sub>
+
+- **[jev-cli](https://github.com/shaharia-lab/jev-cli)** — TypeSafe AI Jev 模型的命令行工具：对任意文本提出是非题、多选题和评分题，并得到校准后的答案。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★49 · shaharia-lab · `Rs`</sub>
 
 - **[OpenSourceJev](https://github.com/sabeel111/OpenSourceJev)** — 把 LLM 变成类 Jev 系统。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★49 · sabeel111 · `Py` · ⚠ `并非 Jev 本身`</sub>
@@ -370,7 +370,7 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`开源项目` · ★43 · pinecone-io · `Py`</sub>
 
 - **[clash-jev](https://github.com/bytelabs-oss/clash-jev)** — 没有训练策略的皇室战争机器人：每个决策都由 Jev 现场做出。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★41 · bytelabs-oss · `Py`</sub>
+  <sub>`开源项目` · ★42 · bytelabs-oss · `Py`</sub>
 
 - **[ask-jev-skill](https://github.com/shantanugoel/ask-jev-skill)** — 给 Hermes 及其他智能体用的技能，用来向 Jev 提问。 <sub>(机翻)</sub>
   <sub>`插件` · ★40 · shantanugoel · `Py`</sub>
@@ -397,7 +397,10 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`Jev 替代实现` · ★37 · albionahoti · `TS` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jevvy](https://github.com/PanAchy/jevvy)** — 给编程智能体的 Jev 插件集。 <sub>(机翻)</sub>
-  <sub>`插件` · ★35 · panachy · `TS`</sub>
+  <sub>`插件` · ★36 · panachy · `TS`</sub>
+
+- **[jev-skill-suggester](https://github.com/win4r/jev-skill-suggester)** — 用 Jev 做有界的已安装技能推荐，含 Python CLI。 <sub>(机翻)</sub>
+  <sub>`插件` · ★35 · win4r · `Py`</sub>
 
 - **[st-jeved](https://github.com/mossyfield/ST-jeved)** — SillyTavern 扩展：度量每条回复，并在规则命中时指导叙述者。 <sub>(机翻)</sub>
   <sub>`插件` · ★35 · mossyfield · `JS`</sub>
@@ -407,9 +410,6 @@ _介绍模型或整个领域，而非单一模式。_
 
 - **[is-jeven](https://github.com/wobsoriano/is-jeven)** — 它是偶数吗？问 Jev。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★34 · wobsoriano · `JS`</sub>
-
-- **[jev-skill-suggester](https://github.com/win4r/jev-skill-suggester)** — 用 Jev 做有界的已安装技能推荐，含 Python CLI。 <sub>(机翻)</sub>
-  <sub>`插件` · ★34 · win4r · `Py`</sub>
 
 - **[Jev-Quantum](https://github.com/karminski/Jev-Quantum)** — 兼容 Jev 协议的随机基线：讲 noul、choice、score，但不读提示词，答案来自高速伪随机数——可以当 mock，也可以作为路由评测的下界。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★33 · karminski · `Rs` · ⚠ `并非 Jev 本身`</sub>
@@ -423,17 +423,14 @@ _介绍模型或整个领域，而非单一模式。_
 - **[laya-vs-jev-arena](https://github.com/PromptEngineer48/laya-vs-jev-arena)** — Laya（开源本地）对比 Jev（API）：两个模型比赛贪吃蛇。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★32 · promptengineer48 · `JS`</sub>
 
+- **[typesafe-playground](https://github.com/TypeSafeAI/typesafe-playground)** — 社区版 TypeSafe AI 演练场：110 个用例、游戏、两难问题和模型挑战，可编辑提示、做 A/B 对比，并适配移动端。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★30 · typesafeai · `TS`</sub>
+
 - **[jpp](https://github.com/Towow-ai/jpp)** — J++：一门实验性语言，拥有独立源码和 Rust 运行时，可以组合问题与方法。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★29 · towow-ai · `Rs`</sub>
 
 - **[tinyjev](https://github.com/ankit-aglawe/tinyjev)** — 一个微型类 Jev 模型：一次前向传播回答 Choice、Score 与 Noul 问题并返回校准概率。支持 MLX 或 PyTorch，完全离线，兼容 System One 接口。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★29 · ankit-aglawe · `Py` · ⚠ `并非 Jev 本身`</sub>
-
-- **[typesafe-playground](https://github.com/TypeSafeAI/typesafe-playground)** — 社区版 TypeSafe AI 演练场：110 个用例、游戏、两难问题和模型挑战，可编辑提示、做 A/B 对比，并适配移动端。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★29 · typesafeai · `TS`</sub>
-
-- **[llm-typesafe](https://github.com/simonw/llm-typesafe)** — 为 LLM 命令行工具访问 Jev 及其他 TypeSafe AI 模型的插件。 <sub>(机翻)</sub>
-  <sub>`插件` · ★28 · simonw · `Py`</sub>
 
 - **[loki](https://github.com/wundercorp/loki)** — 与你一同演进的智能体。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★28 · wundercorp · `Py`</sub>
@@ -444,6 +441,12 @@ _介绍模型或整个领域，而非单一模式。_
 - **[fastjev](https://github.com/chengyongru/fastjev)** — 以 SDK 为先、独立维护的 SemIf 分支，用于快速的自托管语义决策。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★27 · chengyongru · `Py` · ⚠ `并非 Jev 本身`</sub>
 
+- **[llm-typesafe](https://github.com/simonw/llm-typesafe)** — 为 LLM 命令行工具访问 Jev 及其他 TypeSafe AI 模型的插件。 <sub>(机翻)</sub>
+  <sub>`插件` · ★27 · simonw · `Py`</sub>
+
+- **[jev-canvas](https://github.com/gaborishka/jev-canvas)** — 用语音加手指指向在 tldraw 画布上作画：由 Jev 决定动作与目标。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★26 · gaborishka · `JS`</sub>
+
 - **[jev-trip](https://github.com/liaoyuhua/jev-trip)** — 两个大脑，一次旅行。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★26 · liaoyuhua · `TS`</sub>
 
@@ -453,14 +456,14 @@ _介绍模型或整个领域，而非单一模式。_
 - **[open-spark-jev](https://github.com/abhishek085/open-spark-jev)** — 受 Jev 与 System One 启发、基于 Qwen3 的开源本地决策模型。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★26 · abhishek085 · `Py`</sub>
 
-- **[jev-canvas](https://github.com/gaborishka/jev-canvas)** — 用语音加手指指向在 tldraw 画布上作画：由 Jev 决定动作与目标。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★25 · gaborishka · `JS`</sub>
-
 - **[learn-jev-end-to-end](https://github.com/harshithsunku/learn-jev-end-to-end)** — 端到端学习 Jev 的免费实践课程：用“快脑”（Jev）加“慢脑”（LLM）构建 13 个智能体用例，只需一个 OpenRouter key。 <sub>(机翻)</sub>
   <sub>`教程` · ★25 · harshithsunku · `Py`</sub>
 
 - **[notjev](https://github.com/9pings/notjev)** — 超快的类 Jev 服务器，与模型无关，可对接任何 OpenAI 兼容端点。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★25 · 9pings · `JS` · ⚠ `并非 Jev 本身`</sub>
+
+- **[jev-skill-router](https://github.com/shimo4228/jev-skill-router)** — Claude Code 插件：询问 Jev 哪个已安装技能适配当前提示，并记录答案（先影子运行）。 <sub>(机翻)</sub>
+  <sub>`插件` · ★24 · shimo4228 · `Py`</sub>
 
 - **[jev-to-answer](https://github.com/csskrtao/jev-to-answer)** — 答案之书jev
   <sub>`开源项目` · ★24 · csskrtao · `JS` · ⚠ `无许可证`</sub>
@@ -471,23 +474,17 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jev-cli](https://github.com/tumf/jev-cli)** — 小巧的零依赖 Jev 命令行工具。 <sub>(机翻)</sub>
   <sub>`SDK` · ★23 · tumf · `Py`</sub>
 
-- **[jev-skill-router](https://github.com/shimo4228/jev-skill-router)** — Claude Code 插件：询问 Jev 哪个已安装技能适配当前提示，并记录答案（先影子运行）。 <sub>(机翻)</sub>
-  <sub>`插件` · ★23 · shimo4228 · `Py`</sub>
+- **[jev-tetris](https://github.com/trungdq88/jev-tetris)** — 让 Jev 实时与其他 AI 模型对战俄罗斯方块。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★22 · trungdq88 · `JS` · ⚠ `无许可证`</sub>
 
 - **[kojev](https://github.com/ItisNoMatter/kojev)** — Jev 的 Kotlin 多平台客户端：返回你自己的枚举／密封类型，而不是字符串。 <sub>(机翻)</sub>
   <sub>`SDK` · ★22 · itisnomatter · `Kt`</sub>
-
-- **[jev-tetris](https://github.com/trungdq88/jev-tetris)** — 让 Jev 实时与其他 AI 模型对战俄罗斯方块。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★21 · trungdq88 · `JS` · ⚠ `无许可证`</sub>
 
 - **[Jev](https://github.com/mayank953/Jev)** — 六个实时并排的演示：Jev 负责决策，LLM 负责写字，代码掌控流程；LLM 一侧可在 Claude 与 Kimi 模型之间切换。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★20 · mayank953 · `JS`</sub>
 
 - **[jev-vs-ml](https://github.com/QuicqDev/Jev-vs-ML)** — Jev 与传统机器学习的对比。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★20 · quicqdev · `Py` · ⚠ `无许可证`</sub>
-
-- **[jevper](https://github.com/zhulinchng/jevper)** — 形似 Jev（TypeSafe System One）的分类封装，基于类 OpenAI 客户端：给出概率与置信度，而不是文本。 <sub>(机翻)</sub>
-  <sub>`Jev 替代实现` · ★20 · zhulinchng · `Py` · ⚠ `并非 Jev 本身`</sub>
 
 - **[jot](https://github.com/runta-dev/jot)** — 第一个面向 Jev 的通用 System One 智能体。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★20 · runta-dev · `TS` · ⚠ `无许可证`</sub>
@@ -501,14 +498,17 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jev_stock](https://github.com/sosopop/jev_stock)** — 实验性框架：从结构化市场数据预测短期股价方向。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★19 · sosopop · `Py` · ⚠ `无许可证`</sub>
 
+- **[jevper](https://github.com/zhulinchng/jevper)** — 形似 Jev（TypeSafe System One）的分类封装，基于类 OpenAI 客户端：给出概率与置信度，而不是文本。 <sub>(机翻)</sub>
+  <sub>`Jev 替代实现` · ★19 · zhulinchng · `Py` · ⚠ `并非 Jev 本身`</sub>
+
 - **[ruby_llm-typesafe](https://github.com/kieranklaassen/ruby_llm-typesafe)** — 给某个 Ruby LLM 库做的结构化输出 provider。
   <sub>`平台集成` · ★19 · kieranklaassen · `Rb`</sub>
 
+- **[jev-cookbook](https://github.com/paramjeetn/jev-cookbook)** — TypeSafe AI Jev 的完整食谱：120 多个用例、10 个可运行示例、4 种组合模式。 <sub>(机翻)</sub>
+  <sub>`教程` · ★18 · paramjeetn · `Py`</sub>
+
 - **[switchboard](https://github.com/ruban-24/switchboard)** — 开源、模型无关的决策路由器，面向 Claude Code 和 Codex。 <sub>(机翻)</sub>
   <sub>`插件` · ★18 · ruban-24 · `TS` · ⚠ `已归档`</sub>
-
-- **[jev-cookbook](https://github.com/paramjeetn/jev-cookbook)** — TypeSafe AI Jev 的完整食谱：120 多个用例、10 个可运行示例、4 种组合模式。 <sub>(机翻)</sub>
-  <sub>`教程` · ★17 · paramjeetn · `Py`</sub>
 
 - **[jevthoven](https://github.com/cocktailpeanut/jevthoven)** — 由 Jev 驱动的 AI 音乐（MIDI）生成器。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★17 · cocktailpeanut · `TS`</sub>
@@ -522,14 +522,17 @@ _介绍模型或整个领域，而非单一模式。_
 - **[swift-typesafe](https://github.com/ainame/swift-typesafe)** — 非官方 Swift SDK。 <sub>(机翻)</sub>
   <sub>`SDK` · ★17 · ainame · `Swift`</sub>
 
+- **[jev-blindspot](https://github.com/jsk4581/jev-blindspot)** — 一个侧边栏助手，帮你找出提示词中的盲点。适用于 Claude Code 与 Codex CLI。 <sub>(机翻)</sub>
+  <sub>`插件` · ★16 · jsk4581 · `TS`</sub>
+
 - **[jev-studio](https://github.com/utk2103/jev-studio)** — 如果你在试用 Jev，从这里开始会更省事。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★16 · utk2103 · `Py`</sub>
 
 - **[laya-jev-lab](https://github.com/yibie/laya-jev-lab)** — 类型化决策模型的独立实测：Jev 对比开源权重的 Laya。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★16 · yibie · `Py`</sub>
 
-- **[jev-blindspot](https://github.com/jsk4581/jev-blindspot)** — 一个侧边栏助手，帮你找出提示词中的盲点。适用于 Claude Code 与 Codex CLI。 <sub>(机翻)</sub>
-  <sub>`插件` · ★15 · jsk4581 · `TS`</sub>
+- **[awesome-jev](https://github.com/daftAI2026/awesome-jev)** — System One / Jev 社区目录：围绕类型化决策的 GitHub 项目与文章。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★15 · daftai2026 · `TS` · ⚠ `无许可证`</sub>
 
 - **[jevernetes](https://github.com/sunil-sadasivan/jevernetes)** — 由 Jev 驱动的 Kubernetes 实时日志分析、上下文调查与智能体交接。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★15 · sunil-sadasivan · `Py`</sub>
@@ -537,17 +540,11 @@ _介绍模型或整个领域，而非单一模式。_
 - **[midscene-jev-runner](https://github.com/KiritoKing/midscene-jev-runner)** — 社区维护的 Midscene Test JEV 运行器集成。 <sub>(机翻)</sub>
   <sub>`平台集成` · ★15 · kiritoking · `TS`</sub>
 
-- **[trade-jev](https://github.com/justinhe16/trade-jev)** — 在 NQ 十档盘口数据上回测 Jev 作为买／卖／持有交易者的表现。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★15 · justinhe16 · `Py`</sub>
-
 - **[typesafe-ai](https://github.com/Twister915/typesafe-ai)** — Rust 的类型化客户端，含异步与阻塞后端，以及可观测的重试。 <sub>(机翻)</sub>
   <sub>`SDK` · ★15 · twister915 · `Rs`</sub>
 
 - **[typesafe-playground](https://github.com/kavehmz/typesafe-playground)** — 围绕 Jev 的交互式实验，从工单路由到带真实 AI 决策的 3D 驾驶仿真。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★15 · kavehmz · `JS` · ⚠ `无许可证`</sub>
-
-- **[awesome-jev](https://github.com/daftAI2026/awesome-jev)** — System One / Jev 社区目录：围绕类型化决策的 GitHub 项目与文章。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★14 · daftai2026 · `TS` · ⚠ `无许可证`</sub>
 
 - **[Jev_Ontology](https://github.com/dagfinndybvig/Jev_Ontology)** — 尝试把 Jev 与本体论结合起来。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★14 · dagfinndybvig · `Py` · ⚠ `无许可证`</sub>
@@ -558,14 +555,14 @@ _介绍模型或整个领域，而非单一模式。_
 - **[snapjudge](https://github.com/Micha0827/snapjudge)** — 在 Apple Silicon 上用本地 Qwen 模型给出带类型的决策（choice / score / 是非），概率直接来自模型。 <sub>(机翻)</sub>
   <sub>`Jev 替代实现` · ★14 · micha0827 · `Py` · ⚠ `并非 Jev 本身`</sub>
 
+- **[trade-jev](https://github.com/justinhe16/trade-jev)** — 在 NQ 十档盘口数据上回测 Jev 作为买／卖／持有交易者的表现。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★14 · justinhe16 · `Py`</sub>
+
 - **[hunch](https://github.com/carldaws/hunch)** — 面向 Ruby 与 Rails 的概率化控制流，由 TypeSafe Jev 驱动。 <sub>(机翻)</sub>
   <sub>`SDK` · ★13 · carldaws · `Rb`</sub>
 
 - **[jev-chat-for-twitch](https://github.com/ethanplusai/jev-chat-for-twitch)** — 用 Jev 过滤任意 Twitch 直播聊天的自带密钥 Chrome 扩展。 <sub>(机翻)</sub>
   <sub>`插件` · ★13 · ethanplusai · `JS`</sub>
-
-- **[jevplayspokemon](https://github.com/anxkhn/JevPlaysPokemon)** — 让 Jev 通过 Showdown 和真实 ROM 玩第三世代宝可梦。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★13 · anxkhn · `TS`</sub>
 
 - **[pi-quiet-ask](https://github.com/HyunjunJeon/pi-quiet-ask)** — 把 Jev 作为 pi 编程智能体的安静决策层。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★13 · hyunjunjeon · `TS`</sub>
@@ -578,6 +575,9 @@ _介绍模型或整个领域，而非单一模式。_
 
 - **[jev4k](https://github.com/pambrose/jev4k)** — Jev 的 Kotlin DSL 与客户端。 <sub>(机翻)</sub>
   <sub>`SDK` · ★12 · pambrose · `Kt`</sub>
+
+- **[jevplayspokemon](https://github.com/anxkhn/JevPlaysPokemon)** — 让 Jev 通过 Showdown 和真实 ROM 玩第三世代宝可梦。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★12 · anxkhn · `TS`</sub>
 
 - **[typesafe-sdk-java](https://github.com/Premo-Cloud/typesafe-sdk-java)** — 社区维护的 Java 客户端（非官方）。 <sub>(机翻)</sub>
   <sub>`SDK` · ★12 · premo-cloud · `Java`</sub>
@@ -645,6 +645,9 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jev-mcp](https://github.com/arunav25/jev-mcp)** — 把 JEV 接入 MCP 客户端，并用共享数据集和可衡量的指标，将它的判断与通用 LLM 进行对比。 <sub>(机翻)</sub>
   <sub>`插件` · ★8 · arunav25 · `JS`</sub>
 
+- **[jev-x-kit](https://github.com/Kadihx/jev-x-kit)** — 面向编码智能体的离线决策层：Choice/Score/Noul 原语、置信度守门与超规划，另可接入 TypeSafe 原生提供方。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★8 · kadihx · `TS`</sub>
+
 - **[jev_jsonschema](https://github.com/Kiln-AI/jev_jsonschema)** — 把一份 JSON Schema 丢给 Jev API，拿回 JSON。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★8 · kiln-ai · `Py`</sub>
 
@@ -674,9 +677,6 @@ _介绍模型或整个领域，而非单一模式。_
 
 - **[jev-t-rex-runner](https://github.com/joshlarsen/jev-t-rex-runner)** — 由 Jev 模型来玩 Chrome 恐龙小游戏。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★7 · joshlarsen · `JS`</sub>
-
-- **[jev-x-kit](https://github.com/Kadihx/jev-x-kit)** — 面向编码智能体的离线决策层：Choice/Score/Noul 原语、置信度守门与超规划，另可接入 TypeSafe 原生提供方。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★7 · kadihx · `TS`</sub>
 
 - **[jev-yt-time-saver](https://github.com/jaibhasin/jev-yt-time-saver)** — Chrome 扩展：用 Jev 遮住让人分心的 YouTube 视频，想看随时可展开。 <sub>(机翻)</sub>
   <sub>`插件` · ★7 · jaibhasin · `JS` · ⚠ `无许可证`</sub>
@@ -762,6 +762,9 @@ _介绍模型或整个领域，而非单一模式。_
 - **[jev-plays-pokemon](https://github.com/milanboers/jev-plays-pokemon)** — 用 Jev 玩《宝可梦红》。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★5 · milanboers · `Py`</sub>
 
+- **[jev-resume-disqualifier](https://github.com/AiPersonacademy/jev-resume-disqualifier)** — 亚 25 毫秒的简历自动淘汰引擎。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★5 · aipersonacademy · `Py`</sub>
+
 - **[jev-system-one](https://github.com/haseeb-heaven/jev-system-one)** — 打磨过的终端界面，输出答案的同时给出透明的决策报告。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★5 · haseeb-heaven · `Py`</sub>
 
@@ -798,6 +801,9 @@ _介绍模型或整个领域，而非单一模式。_
 - **[emoji-jev](https://github.com/colinmcdermott/emoji-jev)** — 跟得上打字速度的 emoji 自动补全。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★4 · colinmcdermott · `TS` · ⚠ `无许可证`</sub>
 
+- **[hermes-jev-curator](https://github.com/anpicasso/hermes-jev-curator)** — 为 Hermes Curator 提供带类型的 Jev 关系治理与安全的归档计划。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★4 · anpicasso · `Py`</sub>
+
 - **[jev-agent-failure-benchmark](https://github.com/TokenTrim/jev-agent-failure-benchmark)** — 在一个智能体失败归因基准上，把 Jev 与一个强 LLM 做对比测试。 <sub>(机翻)</sub>
   <sub>`基准测试` · ★4 · tokentrim · `Py`</sub>
 
@@ -821,9 +827,6 @@ _介绍模型或整个领域，而非单一模式。_
 
 - **[jev-research](https://github.com/sherajdev/jev-research)** — 把 TypeSafe Jev 与 Herdr 以及 Claude、Codex、Hermes 和浏览器智能体结合使用的实用指南。 <sub>(机翻)</sub>
   <sub>`教程` · ★4 · sherajdev · `TS`</sub>
-
-- **[jev-resume-disqualifier](https://github.com/AiPersonacademy/jev-resume-disqualifier)** — 亚 25 毫秒的简历自动淘汰引擎。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★4 · aipersonacademy · `Py`</sub>
 
 - **[jev-rs](https://github.com/abeldzan/jev-rs)** — 以异步为先的 TypeSafe AI API Rust SDK。 <sub>(机翻)</sub>
   <sub>`SDK` · ★4 · abeldzan · `Rs`</sub>
@@ -878,9 +881,6 @@ _介绍模型或整个领域，而非单一模式。_
 
 - **[ha-conversation-jev](https://github.com/luxus/ha-conversation-jev)** — Home Assistant 自定义组件：Jev 快路径加大模型兜底的对话智能体。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · luxus · `Py` · ⚠ `无许可证`</sub>
-
-- **[hermes-jev-curator](https://github.com/anpicasso/hermes-jev-curator)** — 为 Hermes Curator 提供带类型的 Jev 关系治理与安全的归档计划。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★3 · anpicasso · `Py`</sub>
 
 - **[jev-ci-selector](https://github.com/guilhem/jev-ci-selector)** — 为 GitHub Actions 做 CI 任务选择：Jev 加一个纯策略引擎；当前默认实际应用选择，可显式开启影子模式观察。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★3 · guilhem · `TS`</sub>
@@ -1318,7 +1318,7 @@ _介绍模型或整个领域，而非单一模式。_
   <sub>`开源项目` · ★0 · aliceroselia · `Py`</sub>
 
 - **[awesome-jev (yibie)](https://github.com/yibie/awesome-jev)** — 目前这个领域里 star 数最高的同类目录。
-  <sub>`开源项目` · ★2,691 · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★2,702 · ⚠ `无许可证`</sub>
 
 - **[A new kind of AI model from a ChatGPT inventor is thrilling developers](https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/)** — 唯一一篇引用了开发者一手说法（而非厂商数字）的发布报道，其中还提醒：解释阈值的责任现在落在你自己头上。
   <sub>`文章` · Tim Fernholz</sub>

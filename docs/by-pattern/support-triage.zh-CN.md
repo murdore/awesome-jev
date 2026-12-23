@@ -10,7 +10,7 @@ _按意图和紧急度路由支持工单与会话。_
   <sub>`官方文档` · `Py` · `TS` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[ai-cookbook: Jev track](https://github.com/daveebbelaar/ai-cookbook)** — 一套循序渐进的课程：从第一次调用、逐个原语、state 形状与 criteria，一直到工单分拣和多步工作流，并对应了全部四个官方模式。
-  <sub>`教程` · ★4,748 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`教程` · ★4,758 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[spring-ai-typesafe](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment)** — 社区维护的 Spring AI starter，把类型化决策带到 Java，用 builder API 封装三种问题类型。
   <sub>`平台集成` · ★67 · `Java` · `choice` · `score` · `noul` · ⚠ `已归档`</sub>
