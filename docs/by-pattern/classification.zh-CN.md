@@ -19,64 +19,64 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
   <sub>`官方文档` · `Py`</sub>
 
 - **[worldmonitor: news threat classification](https://github.com/koala73/worldmonitor)** — 用两个 Choice 判断威胁等级与类别；盲测发现 Jev 只是与原有模型打平，于是一直保持影子运行。
-  <sub>`基准测试` · ★96,078 · `TS` · `choice` · ⚠ `仅影子运行`</sub>
+  <sub>`基准测试` · ★96,524 · `TS` · `choice` · ⚠ `仅影子运行`</sub>
 
 - **[json-render](https://github.com/vercel-labs/json-render)** — Vercel Labs 的生成式 UI 框架。实验里 Jev 不逐 token 写 JSON，只负责选组件、属性和布局。
-  <sub>`开源项目` · ★20,192 · Vercel Labs · `TS` · `choice`</sub>
+  <sub>`开源项目` · ★20,267 · Vercel Labs · `TS` · `choice`</sub>
 
 - **[Inbox Zero: seven email decisions](https://github.com/elie222/inbox-zero)** — 七个互不相同的邮件决策，每个都有自己单独设定的阈值，任何出错都回落到普通 LLM。
-  <sub>`开源项目` · ★13,437 · `TS` · `choice` · `noul`</sub>
+  <sub>`开源项目` · ★13,485 · `TS` · `choice` · `noul`</sub>
 
 - **[pg-jev](https://github.com/realZachi/pg-jev)** — 一个真正的 PostgreSQL 扩展，把三个原语暴露成 SQL 函数 —— 语义判断可以直接写进任意行类型的 WHERE 子句。
-  <sub>`开源项目` · ★1,396 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`开源项目` · ★1,397 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)** — 现成的 Agent 判断工具箱：事实核验、内容筛查、语义排序、分类和信息提取，各自独立成工具。
-  <sub>`插件` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`插件` · ★612 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[docjev](https://github.com/jerryjliu/docjev)** — 非常快的文档分类与切分器。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★568 · jerryjliu · `Py`</sub>
+  <sub>`开源项目` · ★570 · jerryjliu · `Py`</sub>
 
 - **[tax-doc-classifier](https://github.com/kyotofin/tax-doc-classifier)** — 基于 Jev 决策的税务文档分页分类器，在 261 种 IRS 表单上达到严格全对，每页约 $0.001。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★522 · kyotofin · `TS`</sub>
+  <sub>`开源项目` · ★523 · kyotofin · `TS`</sub>
 
 - **[classifier-dev](https://github.com/mrmps/classifier-dev)** — 基于纯 HTTP 的零样本文本分类 —— 不需要密钥、不需要账号，一个 Cloudflare Worker。 <sub>(机翻)</sub>
-  <sub>`插件` · ★443 · mrmps · `TS`</sub>
+  <sub>`插件` · ★445 · mrmps · `TS`</sub>
 
 - **[unclutter](https://github.com/kitze/unclutter)** — 一个浏览器扩展，用可复用的模板规则清除页面杂物。
-  <sub>`开源项目` · ★398 · kitze · `TS`</sub>
+  <sub>`开源项目` · ★399 · kitze · `TS`</sub>
 
 - **[perch: semantic code linting](https://github.com/lakeday-org/perch)** — 先用 tree-sitter 找出并排序方法，再把用户自写的 YAML 规则编译成 noul；严重度取评分量表的期望值，而不是概率最高的那一档。
   <sub>`开源项目` · ★307 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[Jev-X-Sentiment-Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis)** — 按需使用的加密市场情报终端：选定币种和推文样本数量，Jev 结合行情、资金费率与社交情绪给出买入、卖出、持有或止盈的决策卡片，不会自动下单。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★243 · brainstormity · `Py`</sub>
+  <sub>`开源项目` · ★245 · brainstormity · `Py`</sub>
 
 - **[Probing Jev's behaviour with repeated API calls](https://github.com/ahastudio/til)** — 独立的韩语实测笔记，报告仅仅把选项顺序倒过来，就能让概率移动到足以翻转 0.9 阈值的程度。
-  <sub>`基准测试` · ★200 · `Py` · ⚠ `无许可证` `宣称未核实`</sub>
+  <sub>`基准测试` · ★201 · `Py` · ⚠ `无许可证` `宣称未核实`</sub>
 
 - **[332_lab-jev-chat](https://github.com/Liyucheng1997/332_lab-jev-chat)** — 电脑版微信助手：由 Jev 判断每条消息的意图，DeepSeek 给出建议回复。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★176 · liyucheng1997 · `Kt`</sub>
 
 - **[taskuary](https://github.com/ldbumble/taskuary)** — 本地优先的 AI 任务中枢：把邮件、Teams、Slack 与报表汇成一条时间线。 <sub>(机翻)</sub>
-  <sub>`插件` · ★159 · ldbumble · `Py`</sub>
+  <sub>`插件` · ★162 · ldbumble · `Py`</sub>
 
 - **[Prism](https://github.com/irfndi/prism-liquidity-agent)** — 不直接让 Jev 下单。它判断 toxic flow、市场压力、均值回归之类的状态，再交给原来的策略。
-  <sub>`开源项目` · ★136 · `TS` · `choice` · `score`</sub>
+  <sub>`开源项目` · ★137 · `TS` · `choice` · `score`</sub>
 
 - **[jev-arena](https://github.com/NanmiCoder/jev-arena)** — Jev 模型介绍与实测：通过 Choice / Score / Noul 将自然语言转为带类型的判断与概率，用于分类、评分和路由；支持与 DeepSeek 等模型对比评论打标、速度与结果，含 CSV/Excel 导入、原速回放与离线报告。
-  <sub>`基准测试` · ★128 · nanmicoder · `JS`</sub>
+  <sub>`基准测试` · ★127 · nanmicoder · `JS`</sub>
 
 - **[youtube-sponsor-detection](https://github.com/trungdq88/youtube-sponsor-detection)** — 结合实时音频与字幕检测 YouTube 视频里的赞助片段。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★118 · trungdq88 · `JS` · ⚠ `无许可证`</sub>
 
 - **[Blink](https://github.com/ellipsis-dev/blink)** — 把 Jev 当代码库导航器。每走到一层目录，就判断哪些文件和当前问题最相关，再继续往下找。
-  <sub>`开源项目` · ★107 · `TS` · `choice` · ⚠ `无许可证`</sub>
+  <sub>`开源项目` · ★108 · `TS` · `choice` · ⚠ `无许可证`</sub>
 
 - **[typesafe-adblock](https://github.com/realZachi/typesafe-adblock)** — 一个 Chrome 扩展，逐个询问 DOM 元素是不是广告。
-  <sub>`开源项目` · ★95 · realzachi · `JS`</sub>
+  <sub>`开源项目` · ★96 · realzachi · `JS`</sub>
 
 - **[ha-jev](https://github.com/AboveColin/HA-Jev)** — 一个 Home Assistant 集成：把类型化答案变成传感器，并提供可用于自动化的动作。
-  <sub>`平台集成` · ★93 · abovecolin · `Py`</sub>
+  <sub>`平台集成` · ★92 · abovecolin · `Py`</sub>
 
 - **[SemDecide](https://github.com/sharziki/semdecide)** — 把 Jev 做成命令行。Shell 里直接分类、打分、过滤，适合接爬虫、CI 和数据流水线。
   <sub>`插件` · ★89 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
@@ -85,7 +85,7 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
   <sub>`开源项目` · ★73 · nisaka520 · `Java`</sub>
 
 - **[jev-code](https://github.com/FrancoisChastel/jev-code)** — 把 Jev 作为工具接入多个编程智能体。 <sub>(机翻)</sub>
-  <sub>`插件` · ★64 · francoischastel · `TS`</sub>
+  <sub>`插件` · ★66 · francoischastel · `TS`</sub>
 
 - **[jgrep (npm: jevgrep)](https://github.com/kyu1204/jgrep)** — 按代码的作用来 grep：对每个代码块、diff 块或 CSV 行问一个 Noul，输出带概率的 file:line 命中。--diff 用一条英文规则在 CI 里为 PR 把关（退出码 0 命中 / 1 干净 / 2 出错）；--tests 列出一次 diff 可能影响的测试文件。
   <sub>`开源项目` · ★64 · kyu1204 · `TS` · `noul` · `choice` · `score` · ⚠ `宣称未核实`</sub>
@@ -123,6 +123,9 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[jev-gmail-ai-spam-filter-and-labeling](https://github.com/ilyamk/jev-gmail-ai-spam-filter-and-labeling)** — 自托管的 Gmail AI 邮件分类器，由 Jev 驱动：创建自定义标签、整理收件箱、过滤垃圾邮件。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★27 · ilyamk · `JS`</sub>
 
+- **[jevlogs](https://github.com/reachjalil/jevlogs)** — 面向 OpenTelemetry 的开源 Jev 日志分拣：在昂贵的 LLM 分析之前先给信号打分。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★26 · reachjalil · `JS`</sub>
+
 - **[x-scanner](https://github.com/oso95/x-scanner)** — Chrome 扩展：给你在 X 上滑过的每条帖子打上类型化 Jev 判断与实时评分。 <sub>(机翻)</sub>
   <sub>`插件` · ★26 · oso95 · `TS`</sub>
 
@@ -134,9 +137,6 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 
 - **[jev-mcp](https://github.com/blakestone-x/jev-mcp)** — 一个 MCP server，把分类、打分、检查、匹配、筛选暴露给任意智能体。
   <sub>`插件` · ★25 · blakestone-x · `Py`</sub>
-
-- **[jevlogs](https://github.com/reachjalil/jevlogs)** — 面向 OpenTelemetry 的开源 Jev 日志分拣：在昂贵的 LLM 分析之前先给信号打分。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★24 · reachjalil · `JS`</sub>
 
 - **[dsh-jev-interceptor](https://github.com/AskTheWay/dsh-jev-interceptor)** — 为 DeepSeek Harness 中的每一次工具调用提供毫秒级 System-1 判断——由 Jev 驱动的风险分类与证据检查。 <sub>(机翻)</sub>
   <sub>`插件` · ★22 · asktheway · `TS`</sub>
@@ -150,11 +150,14 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[JevBystander](https://github.com/Nisaka520/JevBystander)** — 安卓无障碍版微信判读：只读屏、只弹 3 条 Toast（意图 / 情绪 / 着急 / 建议），不生成回复文案、不发送 · 零第三方依赖，APK 861 KB
   <sub>`开源项目` · ★17 · nisaka520 · `Kt`</sub>
 
-- **[duckdb-jev](https://github.com/prasanthj/duckdb-jev)** — 高吞吐的原生 DuckDB 扩展，支持批量与流式的分类、打分与筛选。 <sub>(机翻)</sub>
-  <sub>`插件` · ★16 · prasanthj · `C++`</sub>
-
 - **[jev-agent-browser](https://github.com/forvela/jev-agent-browser)** — 由 Jev 驱动的快速有界浏览器智能体：类型化动作、调研、分类与安全编排。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★16 · forvela · `JS`</sub>
+
+- **[duckdb-jev](https://github.com/prasanthj/duckdb-jev)** — 高吞吐的原生 DuckDB 扩展，支持批量与流式的分类、打分与筛选。 <sub>(机翻)</sub>
+  <sub>`插件` · ★15 · prasanthj · `C++`</sub>
+
+- **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)** — 给 Spring WebFlux 的非阻塞 Starter，实现一个语义熔断器来检测静默故障。 <sub>(机翻)</sub>
+  <sub>`插件` · ★14 · vicente-md · `Java`</sub>
 
 - **[lkclean](https://github.com/stefw/lkclean)** — 清理 LinkedIn 信息流的 Chrome 扩展：用 TypeSafe 的 Jev 隐藏流量诱饵、自我推销和跑题的帖子。 <sub>(机翻)</sub>
   <sub>`插件` · ★14 · stefw · `TS`</sub>
@@ -165,14 +168,14 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[augustus](https://github.com/24601/Augustus)** — 面向决策模型这一类别的 agent 技能：分类器、编解码器、专用 AR 头、System One。 <sub>(机翻)</sub>
   <sub>`插件` · ★12 · 24601 · `Py`</sub>
 
-- **[jev-resilience](https://github.com/Vicente-MD/jev-resilience)** — 给 Spring WebFlux 的非阻塞 Starter，实现一个语义熔断器来检测静默故障。 <sub>(机翻)</sub>
-  <sub>`插件` · ★12 · vicente-md · `Java`</sub>
+- **[hunch](https://github.com/steven-shoemaker/hunch)** — 对数据列向 Jev 提问：封闭集合的问题，带缓存，并把结果连接回原表。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★12 · steven-shoemaker · `Py`</sub>
 
 - **[jev-ultralightspeed](https://github.com/collapseindex/jev-ultralightspeed)** — 对一大堆文本（工单、评论、日志）批量回答同一个问题：把多个条目打包进每次请求，并称吞吐量是逐条请求的 32 倍、成本低 41%。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★12 · collapseindex · `Py` · ⚠ `宣称未核实`</sub>
 
-- **[hunch](https://github.com/steven-shoemaker/hunch)** — 对数据列向 Jev 提问：封闭集合的问题，带缓存，并把结果连接回原表。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★11 · steven-shoemaker · `Py`</sub>
+- **[jev-skip](https://github.com/valentynkit/jev-skip)** — 读字幕、在观看时判断，从而跳过视频里的赞助段落。
+  <sub>`开源项目` · ★10 · valentynkit · `TS`</sub>
 
 - **[jev-tree](https://github.com/reachjalil/jev-tree)** — 在分类体系上做递归 Jev choice —— 在不突破 255 选项上限的前提下，从更多选项中做选择。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★10 · reachjalil · `TS`</sub>
@@ -183,9 +186,6 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[jev-dsl](https://github.com/inanna-malick/jev-dsl)** — 面向智能体的 Haskell DSL：类型化数据包、类型推断，答案与问题同构。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★9 · inanna-malick · `Hs`</sub>
 
-- **[jev-skip](https://github.com/valentynkit/jev-skip)** — 读字幕、在观看时判断，从而跳过视频里的赞助段落。
-  <sub>`开源项目` · ★9 · valentynkit · `TS`</sub>
-
 - **[jlink](https://github.com/keltokhy/jlink)** — 给经济学家用的记录链接：用自然语言写匹配规则，对每一对记录得到一个概率，可审计、可引用。支持 Python、CLI、Stata 和 R。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★9 · keltokhy · `Py`</sub>
 
@@ -195,11 +195,11 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[twitter-jev-guard](https://github.com/qs-lll/twitter-jev-guard)** — 使用 TypeSafe Jev 在 X/Twitter 时间线上识别低质量、垃圾和广告帖子，并在文字区域显示醒目的半透明水印。
   <sub>`插件` · ★9 · qs-lll · `JS` · ⚠ `无许可证`</sub>
 
+- **[n8n-nodes-jev-classification](https://github.com/khmuhtadin/n8n-nodes-jev-classification)** — Jev 的 n8n 社区节点：带校准概率的文本分类、打分与检查。 <sub>(机翻)</sub>
+  <sub>`开源项目` · ★8 · khmuhtadin · `TS`</sub>
+
 - **[jev-for-engineers](https://github.com/Foadsf/jev-for-engineers)** — 八个最小可运行示例：把 Jev 用在机械与电气工程场景。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★7 · foadsf · `Py`</sub>
-
-- **[n8n-nodes-jev-classification](https://github.com/khmuhtadin/n8n-nodes-jev-classification)** — Jev 的 n8n 社区节点：带校准概率的文本分类、打分与检查。 <sub>(机翻)</sub>
-  <sub>`开源项目` · ★7 · khmuhtadin · `TS`</sub>
 
 - **[Jev by Example](https://github.com/ReallyArtificial/jev-by-example)** — 十个可运行的 JavaScript 智能体决策，一个文件一个：新记忆与旧记忆冲突时该改还是该留、工具返回 200 是否真的完成了任务、写入超时后该重试还是该对账、上下文分块在预算内如何取舍、压缩后的交接是否丢掉了某条禁令。Jev 只回答带类型的问题，阈值和最终提案由普通代码决定。
   <sub>`开源项目` · ★6 · Really Artificial · `JS` · `choice` · `score` · `noul` · ⚠ `仅一次提交` `疑似 AI 生成`</sub>
@@ -285,6 +285,9 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 - **[jev-secret-detection](https://github.com/teyhouse/jev-secret-detection)** — 衡量 Jev 在文件片段中识别真实密钥凭据的能力。 <sub>(机翻)</sub>
   <sub>`基准测试` · ★2 · teyhouse · `Py` · ⚠ `无许可证`</sub>
 
+- **[jevmod](https://github.com/ohernandezdev/jevmod)** — 面向社区和应用的内容审核，由 Jev（TypeSafe）驱动：按类别给出概率，阈值由你掌控。支持 Discord。 <sub>(机翻)</sub>
+  <sub>`插件` · ★2 · ohernandezdev · `Py`</sub>
+
 - **[jevticktrouter](https://github.com/GhrezaKh74/JevTicktRouter)** — 用 .NET 10 与 React 19 做的快速结构化工单分拣。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★2 · ghrezakh74 · `C#` · ⚠ `无许可证`</sub>
 
@@ -320,9 +323,6 @@ _把条目归入分类体系，包括用概率遍历的深层层级。_
 
 - **[Jevatar](https://github.com/AppChainAI/Jevatar)** — 一个只用面部表情回复的 AI 伙伴：Jev（TypeSafe System One）判断你的消息，并挑选一个表情。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★1 · appchainai · `TS`</sub>
-
-- **[jevmod](https://github.com/ohernandezdev/jevmod)** — 面向社区和应用的内容审核，由 Jev（TypeSafe）驱动：按类别给出概率，阈值由你掌控。支持 Discord。 <sub>(机翻)</sub>
-  <sub>`插件` · ★1 · ohernandezdev · `Py`</sub>
 
 - **[progressgate](https://github.com/AshutoshVJTI/progressgate)** — 检测 AI 智能体循环中的语义停滞。 <sub>(机翻)</sub>
   <sub>`开源项目` · ★1 · ashutoshvjti · `TS`</sub>

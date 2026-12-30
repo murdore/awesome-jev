@@ -77,11 +77,11 @@ Declared licences across the catalog's linked repositories:
 <!-- licences:start -->
 | Licence | Repositories |
 | --- | --- |
-| MIT | 747 |
-| None declared | 189 |
+| MIT | 746 |
+| None declared | 188 |
 | Apache-2.0 | 131 |
-| NOASSERTION (non-standard terms) | 48 |
-| AGPL-3.0 | 7 |
+| NOASSERTION (non-standard terms) | 49 |
+| AGPL-3.0 | 8 |
 | GPL-3.0 | 6 |
 | BSD-3-Clause | 2 |
 | CC0-1.0 | 2 |
@@ -90,7 +90,7 @@ Declared licences across the catalog's linked repositories:
 | LGPL-3.0 | 1 |
 <!-- licences:end -->
 
-In all, <!--n:no_licence-->189<!--/n--> linked projects declare no licence. If you
+In all, <!--n:no_licence-->188<!--/n--> linked projects declare no licence. If you
 plan to reuse code from one, that is a blocker, not a detail — check before you
 copy.
 

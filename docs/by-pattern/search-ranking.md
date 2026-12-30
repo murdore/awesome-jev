@@ -16,70 +16,70 @@ Every catalogued example of this decision — 64 of them, official first, then r
   <sub>`Official docs` · `Py`</sub>
 
 - **[AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe)** — Seven production blocks — choice, score, yes/no, ask-many, route, pick-best, filter — with a UTF-8 byte budget, verbatim wire capture and eleven test files.
-  <sub>`Project` · ★188,682 · `Py` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★188,826 · `Py` · `choice` · `score` · `noul`</sub>
 
 - **[OpenViking: retrieval reranking](https://github.com/volcengine/OpenViking)** — One Noul per candidate document in a single batched request, with the yes-probability used directly as the relevance score.
-  <sub>`Project` · ★44,011 · `Py` · `noul`</sub>
+  <sub>`Project` · ★44,299 · `Py` · `noul`</sub>
 
 - **[FastMCP jev_search transform](https://github.com/PrefectHQ/fastmcp/blob/main/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py)** — Two-stage MCP tool search: a wide Choice coarse-ranks the whole catalogue, then a shortlist gets full descriptions plus one Noul each to decide whether it does the job at all.
-  <sub>`Project` · ★29,093 · `Py` · `choice` · `noul`</sub>
+  <sub>`Project` · ★29,180 · `Py` · `choice` · `noul`</sub>
 
 - **[jcode: memory recall without embeddings](https://github.com/1jehuang/jcode)** — Replaces the whole retrieval stack for memory recall — no embeddings, no BM25, no reranker — with one batched Noul per candidate memory.
-  <sub>`Project` · ★23,863 · `Rs` · `noul`</sub>
+  <sub>`Project` · ★24,283 · `Rs` · `noul`</sub>
 
 - **[LanceDB TypeSafeReranker](https://github.com/lancedb/lancedb/blob/main/python/python/lancedb/rerankers/typesafe.py)** — A vector-database reranker that asks one Noul per result and uses the yes-probability as an absolute relevance score, comparable across queries.
-  <sub>`Project` · ★12,126 · `Py` · `noul`</sub>
+  <sub>`Project` · ★12,172 · `Py` · `noul`</sub>
 
 - **[no-mistakes: Jev review pre-brief, measured and retired](https://github.com/kunchenguid/no-mistakes/pull/1165)** — One Score per candidate file to pre-brief code review — measured twice, then removed: more billed input for essentially no wall-clock gain, and offline replay showed the candidate list could not reach where review findings land.
-  <sub>`Benchmark` · ★9,449 · `Go` · `score`</sub>
+  <sub>`Benchmark` · ★9,472 · `Go` · `score`</sub>
 
 - **[jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)** — An Android reply co-pilot that judges intent, timing and risk from on-screen text, while separate models handle OCR and drafting.
-  <sub>`Project` · ★8,727 · `Java` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★8,755 · `Java` · `choice` · `score` · `noul`</sub>
 
 - **[pg-jev](https://github.com/realZachi/pg-jev)** — A real PostgreSQL extension exposing the primitives as SQL functions, so a semantic decision can appear in a WHERE clause over any row type.
-  <sub>`Project` · ★1,396 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
+  <sub>`Project` · ★1,397 · `Py` · `sh` · `choice` · `score` · `noul`</sub>
 
 - **[hippo-memory](https://github.com/kitfunso/hippo-memory)** — Biologically-inspired memory for AI agents. Decay, retrieval strengthening, consolidation. Zero runtime deps, SQLite, MCP. Benchmarked retrieval with an opt-in TypeSafe Jev reranker.
-  <sub>`Benchmark` · ★809 · kitfunso · `TS`</sub>
+  <sub>`Benchmark` · ★811 · kitfunso · `TS`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)** — A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.
-  <sub>`Plugin` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★612 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[jev-search](https://github.com/superagents-lab/jev-search)** — Jev-driven web search: chooses the recency window and the best query rewrite, then reranks results in batches with one noul each.
-  <sub>`Project` · ★571 · `TS` · `choice` · `noul`</sub>
+  <sub>`Project` · ★572 · `TS` · `choice` · `noul`</sub>
 
 - **[vector-graph-rag](https://github.com/zilliztech/vector-graph-rag)** — Graph RAG with pure vector search, achieving SOTA performance in multi-hop reasoning scenarios.
-  <sub>`Project` · ★351 · zilliztech · `Py`</sub>
+  <sub>`Project` · ★353 · zilliztech · `Py`</sub>
 
 - **[neo4jev](https://github.com/jexp/neo4jev)** — Puts Jev inside a knowledge graph traversal: at each node it decides which edge is most worth following.
-  <sub>`Project` · ★196 · `Py` · `choice`</sub>
+  <sub>`Project` · ★198 · `Py` · `choice`</sub>
 
 - **[neurolink](https://github.com/juspay/neurolink)** — The pipe layer of an AI nervous system: one interface connecting provider neurons to an application, across three inference types — generate, stream, and decide. Decide returns typed, calibrated judgments (boolean/choice/score) via TypeSafe Jev, not text.
-  <sub>`Plugin` · ★184 · juspay · `TS`</sub>
+  <sub>`Plugin` · ★183 · juspay · `TS`</sub>
 
 - **[jev-semgrep](https://github.com/uehaj/sys1grep)** — grep by meaning, across languages. TypeSafe Jev scores every line against a meaning; combine meanings with AND/OR/NOT. 意味で探す grep。日本語で英語を、英語で日本語を検索できる
   <sub>`Project` · ★158 · uehaj · `JS`</sub>
 
 - **[skillranker](https://github.com/Dicklesworthstone/skillranker)** — Ranks an agent's skills for the next step using live session context, with Claude Code hooks.
-  <sub>`Plugin` · ★154 · dicklesworthstone · `Rs`</sub>
+  <sub>`Plugin` · ★155 · dicklesworthstone · `Rs`</sub>
 
 - **[jgrep](https://github.com/keltokhy/jgrep)** — grep, but the pattern is a description. Filters lines by meaning with TypeSafe's Jev decision model: ~200 ms and a thousandth of a cent per line.
-  <sub>`Project` · ★142 · keltokhy · `Py`</sub>
+  <sub>`Project` · ★143 · keltokhy · `Py`</sub>
 
 - **[jegrep](https://github.com/can1357/jegrep)** — Semantic grep: find code by describing what you're looking for, powered by Jev.
-  <sub>`Project` · ★130 · can1357 · `Rs`</sub>
+  <sub>`Project` · ★132 · can1357 · `Rs`</sub>
 
 - **[jev-shell-history](https://github.com/mrnugget/jev-shell-history)** — Fish-style zsh history autosuggestions, ranked by Jev rather than by recency.
   <sub>`Project` · ★121 · mrnugget · `TS` · ⚠ `no licence`</sub>
 
 - **[jevgrep](https://github.com/nassim-arifette/jevgrep)** — Jev-powered semantic code search for coding agents — find behavior across repositories via CLI or MCP, with exact source excerpts and line numbers.
-  <sub>`Plugin` · ★119 · nassim-arifette · `TS`</sub>
-
-- **[warrenduffer](https://github.com/arimanyus/warrenduffer)** — AI-driven intraday trading bot for Indian stocks. Jev ranks the Nifty 50 every 15s; code sizes each trade and places the stop; orders go live through Zerodha Kite or Kotak Neo. Day replay, kill switch, daily loss halt, terminal dashboard.
-  <sub>`Project` · ★108 · arimanyus · `TS`</sub>
+  <sub>`Plugin` · ★120 · nassim-arifette · `TS`</sub>
 
 - **[Blink](https://github.com/ellipsis-dev/blink)** — Uses Jev as a codebase navigator: at each directory level it decides which files are most relevant to the question, then descends.
-  <sub>`Project` · ★107 · `TS` · `choice` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★108 · `TS` · `choice` · ⚠ `no licence`</sub>
+
+- **[warrenduffer](https://github.com/arimanyus/warrenduffer)** — AI-driven intraday trading bot for Indian stocks. Jev ranks the Nifty 50 every 15s; code sizes each trade and places the stop; orders go live through Zerodha Kite or Kotak Neo. Day replay, kill switch, daily loss halt, terminal dashboard.
+  <sub>`Project` · ★107 · arimanyus · `TS`</sub>
 
 - **[hermes-jev](https://github.com/keeltrace/hermes-nerve)** — Typed System One decisions, ranking, verification, and an opt-in Hermes tool gate using TypeSafe Jev.
   <sub>`Project` · ★66 · keeltrace · `Py`</sub>
@@ -88,10 +88,10 @@ Every catalogued example of this decision — 64 of them, official first, then r
   <sub>`Project` · ★64 · kyu1204 · `TS` · `noul` · `choice` · `score` · ⚠ `unverified claims`</sub>
 
 - **[milvus-model](https://github.com/milvus-io/milvus-model)** — A library integrating embedding and reranker models from OpenAI, SentenceTransformers etc for semantic search in vector database.
-  <sub>`Integration` · ★63 · milvus-io · `Py`</sub>
+  <sub>`Integration` · ★64 · milvus-io · `Py`</sub>
 
 - **[jev-reranker](https://github.com/hotchpotch/jev-reranker)** — Jev-powered relevance filtering and reranking for RAG in Python.
-  <sub>`Project` · ★60 · hotchpotch · `Py`</sub>
+  <sub>`Project` · ★61 · hotchpotch · `Py`</sub>
 
 - **[laya-jev-GraphRAG](https://github.com/bodepudimuneendra-netizen/ConsciousDB)** — Agentic GraphRAG engine using swappable System One decision models (local Laya / cloud Jev). Features a complete 4-phase pipeline (Ingestion, Pre-Retrieval, Traversal, Post-Retrieval) and evaluation across Neo4j, Memgraph, Apache AGE, and Kùzu driven by a custom A* traversal algorithm.
   <sub>`Project` · ★59 · bodepudimuneendra-netizen · `Py`</sub>
@@ -115,7 +115,7 @@ Every catalogued example of this decision — 64 of them, official first, then r
   <sub>`Project` · ★17 · sensahin · `TS`</sub>
 
 - **[jevql](https://github.com/kylemclaren/jevql)** — Semantic SQL for Postgres, powered by Jev
-  <sub>`Project` · ★15 · kylemclaren · `Go`</sub>
+  <sub>`Project` · ★16 · kylemclaren · `Go`</sub>
 
 - **[pi-jev](https://github.com/madeye/pi-jev)** — Jev-assisted file retrieval and request caching for faster Pi workflows
   <sub>`Plugin` · ★14 · madeye · `TS`</sub>

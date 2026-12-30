@@ -13,43 +13,43 @@ Every catalogued example of this decision — 134 of them, official first, then 
   <sub>`Official docs` · `Py` · `noul` · `score`</sub>
 
 - **[latitude-llm](https://github.com/latitude-dev/latitude-llm)** — Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.
-  <sub>`Project` · ★4,780 · latitude-dev · `TS`</sub>
+  <sub>`Project` · ★4,781 · latitude-dev · `TS`</sub>
 
 - **[reticle](https://github.com/reticlehq/reticle)** — AI agents can generate code, but still struggle to understand what they build. Reticle brings Jev-style machine-native runtime perception to web & desktop applications.
-  <sub>`Project` · ★1,377 · reticlehq · `TS`</sub>
+  <sub>`Project` · ★1,381 · reticlehq · `TS`</sub>
 
 - **[atomic](https://github.com/bastani-inc/atomic)** — The verifiable coding agent runtime. Define your coding agent's process in natural language with stages, checks, and approval gates instead of hoping it follows your instructions.
-  <sub>`Project` · ★898 · bastani-inc · `TS`</sub>
+  <sub>`Project` · ★904 · bastani-inc · `TS`</sub>
 
 - **[JevRev](https://github.com/Alex314618-create/JevRev)** — The decision layer beside an LLM: Jev filters plans, checks progress and keeps attention on work worth continuing, while the LLM supplies breadth and implementation.
   <sub>`Project` · ★706 · alex314618-create · `TS`</sub>
 
 - **[abide](https://github.com/coldteadotai/abide)** — Make your coding agent abide by all your project rules
-  <sub>`Plugin` · ★639 · coldteadotai · `TS`</sub>
+  <sub>`Plugin` · ★641 · coldteadotai · `TS`</sub>
 
 - **[jev-mcp](https://github.com/jkudish/jev-mcp)** — A ready-made judgement toolbox for agents: fact verification, content screening, semantic ranking, classification and extraction as separate tools.
-  <sub>`Plugin` · ★608 · `JS` · `choice` · `score` · `noul`</sub>
+  <sub>`Plugin` · ★612 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[vexjoy-agent](https://github.com/notque/vexjoy-agent)** — VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop.
-  <sub>`Project` · ★457 · notque · `Py`</sub>
+  <sub>`Project` · ★459 · notque · `Py`</sub>
 
 - **[perch: semantic code linting](https://github.com/lakeday-org/perch)** — Tree-sitter finds and ranks methods, then user-authored YAML rules compile into nouls, with severity read as the rubric's expected value rather than the top band.
   <sub>`Project` · ★307 · `JS` · `choice` · `score` · `noul`</sub>
 
 - **[jev-review](https://github.com/NiazMorshed2007/jev-review)** — A local-first MCP plugin for continuous code-quality review by coding agents.
-  <sub>`Plugin` · ★263 · niazmorshed2007 · `TS`</sub>
+  <sub>`Plugin` · ★265 · niazmorshed2007 · `TS`</sub>
 
 - **[fastbrowse](https://github.com/agent-labs-dev/fastbrowse)** — A fast browser agent: Jev picks each action from what is on the page, an LLM reads and plans, and every claim in an answer cites a quote from the page.
   <sub>`Project` · ★240 · agent-labs-dev · `Py`</sub>
 
 - **[supercov](https://github.com/supercorp-ai/supercov)** — Code quality and coverage judgements for coding agents, in Rust.
-  <sub>`Project` · ★186 · supercorp-ai · `Rs`</sub>
+  <sub>`Project` · ★188 · supercorp-ai · `Rs`</sub>
 
 - **[jev-guard](https://github.com/leepokai/jev-guard)** — Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP.
   <sub>`Plugin` · ★162 · leepokai · `JS`</sub>
 
 - **[jev-lint](https://github.com/mizchi/jev-lint)** — lint text in code by jev scorerer
-  <sub>`Project` · ★146 · mizchi · `TS`</sub>
+  <sub>`Project` · ★148 · mizchi · `TS`</sub>
 
 - **[Canny](https://github.com/qkal/Canny)** — Guards against a coding agent claiming it finished: reads tool output, the diff and test results, then judges whether the completion claim holds.
   <sub>`Project` · ★137 · `TS` · `noul` · `score`</sub>
@@ -58,10 +58,10 @@ Every catalogued example of this decision — 134 of them, official first, then 
   <sub>`Project` · ★114 · vinilana · `TS` · ⚠ `no licence`</sub>
 
 - **[formanator](https://github.com/timrogers/formanator)** — Submit Forma <https://joinforma.com> benefit claims from the command line and Model Context Protocol (MCP) clients, with support for AI-powered receipt analysis with an LLM or Jev
-  <sub>`Plugin` · ★111 · timrogers · `Rs`</sub>
+  <sub>`Plugin` · ★112 · timrogers · `Rs`</sub>
 
 - **[oxlint-plugin-jev](https://github.com/wobsoriano/oxlint-plugin-jev)** — An oxlint rule that is a yes/no question about a function, call, JSX element or file: each match goes to Jev, and the plugin reports an error when the yes-probability clears your cutoff.
-  <sub>`Plugin` · ★100 · wobsoriano · `TS`</sub>
+  <sub>`Plugin` · ★101 · wobsoriano · `TS`</sub>
 
 - **[jev-libero](https://github.com/Dimweaker/jev-libero)** — Fine-grained robot control with Jev, physics previews, and configurable LIBERO tasks.
   <sub>`Project` · ★88 · dimweaker · `Py`</sub>
@@ -70,7 +70,7 @@ Every catalogued example of this decision — 134 of them, official first, then 
   <sub>`Project` · ★66 · keeltrace · `Py`</sub>
 
 - **[jev-code](https://github.com/FrancoisChastel/jev-code)** — Jev, TypeSafe's System One classifier, as a tool inside Claude Code, Codex, Pi, and OpenCode: typed classify, check, score, rank, and ask, plus one-command setup.
-  <sub>`Plugin` · ★64 · francoischastel · `TS`</sub>
+  <sub>`Plugin` · ★66 · francoischastel · `TS`</sub>
 
 - **[jgrep (npm: jevgrep)](https://github.com/kyu1204/jgrep)** — grep for what code does: one Noul per code chunk, diff hunk or CSV row, printed as file:line hits with probabilities. --diff gates a PR in CI on a rule written in English (exit 0 match / 1 clean / 2 error); --tests lists the test files a diff can affect.
   <sub>`Project` · ★64 · kyu1204 · `TS` · `noul` · `choice` · `score` · ⚠ `unverified claims`</sub>
@@ -112,7 +112,7 @@ Every catalogued example of this decision — 134 of them, official first, then 
   <sub>`Plugin` · ★23 · commandcodeai · `TS`</sub>
 
 - **[jev-feels](https://github.com/Qew7/jev-feels)** — Semantic decisions as ordinary Ruby — feels?, decide, score, Rails validations and pattern matching powered by Jev
-  <sub>`Project` · ★21 · qew7 · `Rb`</sub>
+  <sub>`Project` · ★22 · qew7 · `Rb`</sub>
 
 - **[jev-rag-benchmark](https://github.com/erendikmenn/jev-rag-benchmark)** — Reproducible benchmark for measuring Jev reranking quality, latency, and cost in RAG
   <sub>`Benchmark` · ★21 · erendikmenn · `Py`</sub>
@@ -138,14 +138,14 @@ Every catalogued example of this decision — 134 of them, official first, then 
 - **[jevlint](https://github.com/iamtoomas/JevLint)** — Configurable semantic linting powered by Jev, with file-level NOUL judgments and a magic-strings plugin.
   <sub>`Plugin` · ★15 · huntedman · `TS`</sub>
 
+- **[hermes-jev-plugin](https://github.com/ajensenwaud/hermes-jev-plugin)** — TypeSafe Jev (System One) decision tools for Hermes Agent: jev_check / jev_route / jev_score / jev_evaluate
+  <sub>`Plugin` · ★14 · ajensenwaud · `Py`</sub>
+
 - **[pi-heed](https://github.com/Nyarlathoteppppp/pi-heed)** — Runtime constraints for the pi coding agent: checks every side-effecting tool call against what you said, before it runs. Powered by TypeSafe Jev.
   <sub>`Project` · ★14 · nyarlathoteppppp · `TS`</sub>
 
 - **[dsh-jev-tools](https://github.com/HorusJiang/dsh-jev-tools)** — Jev judgment, not generation: prune long tool output, screen fetched pages for injected instructions, and gate completion claims inside DeepSeek Harness.
   <sub>`Plugin` · ★13 · horusjiang · `TS`</sub>
-
-- **[hermes-jev-plugin](https://github.com/ajensenwaud/hermes-jev-plugin)** — TypeSafe Jev (System One) decision tools for Hermes Agent: jev_check / jev_route / jev_score / jev_evaluate
-  <sub>`Plugin` · ★13 · ajensenwaud · `Py`</sub>
 
 - **[jev-browser](https://github.com/polku-learning/jev-browser)** — One grounded Jev/Playwright core: typed SDK, persistent CLI, and MCP server with native browser operations and deterministic assertions.
   <sub>`Project` · ★13 · tontoko · `JS`</sub>
@@ -156,23 +156,23 @@ Every catalogued example of this decision — 134 of them, official first, then 
 - **[lintus](https://github.com/virolea/lintus)** — A linter whose rules are written in plain language.
   <sub>`Project` · ★13 · virolea · `Rs`</sub>
 
+- **[taste-lint](https://github.com/mblode/taste-lint)** — Catch AI slop before you ship.
+  <sub>`Project` · ★13 · mblode · `TS`</sub>
+
 - **[augustus](https://github.com/24601/Augustus)** — Agent skill for the decision-model class (classifiers, encoders/decoders, specialized AR heads, System One). TypeSafe Jev is the dominant exemplar. Composition algebra, question design, validation gates. MIT.
   <sub>`Plugin` · ★12 · 24601 · `Py`</sub>
 
 - **[citation-verifier](https://github.com/MarissaFamularo/citation-verifier)** — Check whether each cited paper supports the sentence citing it. Claude proves the quote, TypeSafe's Jev scores it, a human decides.
   <sub>`Project` · ★12 · marissafamularo · `JS`</sub>
 
-- **[taste-lint](https://github.com/mblode/taste-lint)** — Catch AI slop before you ship.
-  <sub>`Project` · ★12 · mblode · `TS`</sub>
+- **[riff](https://github.com/scale-venture-partners/riff)** — A small, fast prose linter: ruff-style rule codes for writing, backed by TypeSafe's Jev model
+  <sub>`Project` · ★12 · scale-venture-partners · `Py`</sub>
 
 - **[jev-auto-router](https://github.com/miniLV/Jev-Auto-Router)** — Jev Auto Router (Jev Router): experimental per-call GPT model routing for Codex via TypeSafe Jev and a local Responses proxy, with independent task verification.
   <sub>`Plugin` · ★11 · minilv · `TS`</sub>
 
 - **[jev-security-scan](https://github.com/win4r/jev-security-scan)** — 使用 TypeSafe Jev 审查 Skill 与 MCP 可疑行为 \| Review Agent Skills and MCP code with Jev, static evidence, and explicit coverage gaps
   <sub>`Plugin` · ★11 · win4r · `Py`</sub>
-
-- **[riff](https://github.com/scale-venture-partners/riff)** — A small, fast prose linter: ruff-style rule codes for writing, backed by TypeSafe's Jev model
-  <sub>`Project` · ★11 · scale-venture-partners · `Py`</sub>
 
 - **[diffjury](https://github.com/raihankhan-rk/diffjury)** — DiffJury — TypeSafe Jev PR risk router + code review coach
   <sub>`Project` · ★10 · raihankhan-rk · `TS` · ⚠ `no licence`</sub>
@@ -186,11 +186,14 @@ Every catalogued example of this decision — 134 of them, official first, then 
 - **[jevgate](https://github.com/Tech-Byte-Frontier/jevgate)** — Code-review gate for CI and coding agents: asks TypeSafe Jev small typed questions about functions, files, tests and docs, and reports findings with locations and probabilities
   <sub>`Project` · ★9 · tech-byte-frontier · `Rs`</sub>
 
+- **[limpet](https://github.com/noplan-inc/limpet)** — A Stop hook that stops your coding agent from stopping too early. Plain-language rules, judged by jev.
+  <sub>`Plugin` · ★9 · noplan-inc · `Py`</sub>
+
 - **[jev-block-android-ad](https://github.com/ufec/jev-block-android-ad)** — JevNoiseGate filters unwanted notifications and SMS on Android. Rather than matching keywords, an LLM decides what's noise — and only what it explicitly flags is blocked. Verification codes are matched on-device and never uploaded; anything uncertain passes through.
   <sub>`Project` · ★8 · ufec · `Kt`</sub>
 
-- **[limpet](https://github.com/noplan-inc/limpet)** — A Stop hook that stops your coding agent from stopping too early. Plain-language rules, judged by jev.
-  <sub>`Plugin` · ★8 · noplan-inc · `Py`</sub>
+- **[n8n-nodes-jev-classification](https://github.com/khmuhtadin/n8n-nodes-jev-classification)** — n8n community node for Jev by TypeSafe AI: classify, score and check text with calibrated probabilities. Parallel requests and multi-item batching.
+  <sub>`Project` · ★8 · khmuhtadin · `TS`</sub>
 
 - **[pytest-jev](https://github.com/allebee/pytest-jev)** — Semantic assertions for pytest: test what your LLM app's output means, judged by TypeSafe's Jev.
   <sub>`Plugin` · ★8 · allebee · `Py`</sub>
@@ -210,14 +213,14 @@ Every catalogued example of this decision — 134 of them, official first, then 
 - **[jev-lm](https://github.com/y0usaf/jev-lm)** — A word-level language model whose output layer is Jev: n-gram drafter, Noul chunk verification, bits-per-token eval
   <sub>`Project` · ★7 · y0usaf · `TS`</sub>
 
-- **[n8n-nodes-jev-classification](https://github.com/khmuhtadin/n8n-nodes-jev-classification)** — n8n community node for Jev by TypeSafe AI: classify, score and check text with calibrated probabilities. Parallel requests and multi-item batching.
-  <sub>`Project` · ★7 · khmuhtadin · `TS`</sub>
-
 - **[dinostomp](https://github.com/collapseindex/dinostomp)** — A verification layer for AI evaluations. Checks the instrument, not just the score: data, scorer, runs, numbers, claims, and itself.
   <sub>`Project` · ★6 · collapseindex · `Py`</sub>
 
 - **[hunch](https://github.com/Kelbie/hunch)** — Semantic code review with Jev, plain-English rules and Agent Skills.
   <sub>`Project` · ★6 · kelbie · `TS`</sub>
+
+- **[jackalope](https://github.com/Jackalope-Dev/jackalope)** — A desktop workspace for coding agents, parallel Git worktrees, and code review.
+  <sub>`Project` · ★6 · jackalope-dev · `Rs`</sub>
 
 - **[Jev by Example](https://github.com/ReallyArtificial/jev-by-example)** — Ten runnable JavaScript agent decisions, one file each: reconciling a new memory against a stored one, gating whether an HTTP 200 really satisfied the task, retry vs. reconcile after an uncertain write, scoring context against a budget, checking a handoff for dropped prohibitions.
   <sub>`Project` · ★6 · Really Artificial · `JS` · `choice` · `score` · `noul` · ⚠ `one commit` `AI-written`</sub>
@@ -227,9 +230,6 @@ Every catalogued example of this decision — 134 of them, official first, then 
 
 - **[jev-scout](https://github.com/AkashPriyadarshii/jev-scout)** — Zero-hallucination open-source repo and crate scout powered by TypeSafe AI Jev System One scoring
   <sub>`Project` · ★6 · akashpriyadarshii · `Rs`</sub>
-
-- **[jackalope](https://github.com/Jackalope-Dev/jackalope)** — A desktop workspace for coding agents, parallel Git worktrees, and code review.
-  <sub>`Project` · ★5 · jackalope-dev · `Rs`</sub>
 
 - **[jev-codes](https://github.com/Kushwho/jev-codes)** — Audit your git diff against YAML coding-standards packs using TypeSafe's Jev model, from a CLI or your AI agent's command/skill.
   <sub>`Project` · ★5 · kushwho · `TS`</sub>
@@ -315,6 +315,9 @@ Every catalogued example of this decision — 134 of them, official first, then 
 - **[jevibe-check](https://github.com/sriganesh/jevibe-check)** — A live tone labeler for Bluesky posts and drafts, using TypeSafe's Jev API.
   <sub>`Project` · ★2 · sriganesh · `JS`</sub>
 
+- **[profanity-checker](https://github.com/4rays/profanity-checker)** — Cloudflare Worker to check for profanity using TypeSafe Jev
+  <sub>`Project` · ★2 · 4rays · `TS`</sub>
+
 - **[typesafe-ai-firewall](https://github.com/AnshChoudhary/typesafe-ai-firewall)** — Shadow-mode validation harness for a pre-execution firewall on AI agent tool calls (TypeSafe/Jev). Real run, findings in report.md.
   <sub>`Project` · ★2 · anshchoudhary · `Py` · ⚠ `no licence`</sub>
 
@@ -337,7 +340,7 @@ Every catalogued example of this decision — 134 of them, official first, then 
   <sub>`Project` · ★1 · smlayero · `TS`</sub>
 
 - **[jev-reasoning-navigator](https://github.com/AndreuVM/praxeon)** — JEV Reasoning Navigator: Cognitive supervision, loop prevention, and anti-hallucination engine for autonomous LLM agents using TypeSafe AI
-  <sub>`Project` · ★1 · andreuvm · `Py` · ⚠ `no licence`</sub>
+  <sub>`Project` · ★1 · andreuvm · `Py`</sub>
 
 - **[jev-review](https://github.com/thiago-ss/jev-review)** — Autonomous Jev pull-request review with typed decisions, calibrated approval gates, and trusted-owner escalation
   <sub>`Project` · ★1 · thiago-ss · `Py` · ⚠ `no licence`</sub>
@@ -353,9 +356,6 @@ Every catalogued example of this decision — 134 of them, official first, then 
 
 - **[plotveil](https://github.com/Dearest/plotveil)** — A quiet spoiler blocker for YouTube comments. One typed Jev (TypeSafe System One) Noul decision per comment; covered while checked, still covered if the check fails.
   <sub>`Project` · ★1 · dearest · `TS`</sub>
-
-- **[profanity-checker](https://github.com/4rays/profanity-checker)** — Cloudflare Worker to check for profanity using TypeSafe Jev
-  <sub>`Project` · ★1 · 4rays · `TS`</sub>
 
 - **[stepwarden](https://github.com/getexcited/stepwarden)** — Every tool call your agent makes, checked before it runs. A Claude Code plugin that uses TypeSafe AI's Jev to verify each pending tool call against the session plan, then allows it, asks you, or blocks it. Proof of concept
   <sub>`Plugin` · ★1 · getexcited · `TS`</sub>
